@@ -84,3 +84,28 @@ Perfil personal: sin datos por API; según Samuel, la Ficha #4 sacó 14.956 impr
 - Instagram dejó de mostrar los Reels a gente nueva desde el 23-nov: los 6 tuvieron 2–12 vistas. 5 de 6 usaron el celular como objeto; los formatos que antes llegaron a 100+ (cómic, 3D de objeto distinto) no se usaron.
 - Quien sí los ve, los repite (17–19 s promedio en Reels de 10,5 s): el contenido gusta, falla el primer segundo y la variedad.
 - LinkedIn: la página casi no tiene alcance; el motor es el perfil personal de Samuel.
+
+### Corrección con capturas de Samuel (29-nov)
+LinkedIn — PERFIL PERSONAL (Samuel Sánchez C), 23–29 nov:
+| Métrica | Valor |
+|---|---|
+| Impresiones | 32.565 (+16.950 % vs. semana anterior) |
+| Miembros alcanzados | 23.383 (98 % fuera de su red) |
+| Reacciones / comentarios | 249 / 17 |
+| Guardados / envíos / compartidos | 102 / 18 / 2 |
+| Seguidores | 301 (+105 %) |
+| Visitas al perfil (90 días) | 87 |
+
+| Publicación (perfil) | Impresiones | Reacciones | Comentarios |
+|---|---|---|---|
+| Ficha #4 bomba ("cerrar una válvula… tu factura de energía") | 31.846 | 240 | 14 |
+| Ficha #2 factor de potencia | 213 | 3 | 0 |
+| Ficha #6 Pt100 (2 h) | 136 | 1 | 1 |
+| Ficha #5 estrella-triángulo | 112 | 1 | 1 |
+| Ficha #3 Modbus RS-485 | 66 | 3 | 1 |
+| Ficha #1 4-20 mA | 55 | 2 | 1 |
+Público: 41 % sin experiencia, 15 % petróleo y gas, 14 % empresas de +10.001 empleados, 4 % Lima, 2 % jefes de mantenimiento.
+
+YouTube Shorts (mismos videos): triángulo de potencia 148, amigo secreto 138, Pt100 100, sticker 67, Gemini celular sencillo 49, dictado 33. En Instagram esos Reels sacaron 2–12: el contenido sirve; Instagram no lo está repartiendo.
+
+Errores del informe automático: tomó solo la página de LinkedIn (54 impresiones) como si fuera todo LinkedIn; usó una cifra vieja de la Ficha #4 (14.956); dijo "0 comentarios por responder" cuando el perfil tiene 17; dio por causa el celular repetido sin comparar con YouTube.
