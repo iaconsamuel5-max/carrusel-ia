@@ -6,3 +6,4 @@
 2026-11-25 | ficha | Ficha de campo #3: Modbus RTU por RS-485 (trama de lectura animada, maestro y 3 esclavos) | página: publicada (urn:li:share:7531323556635541504)
 2026-11-26 | ficha | Ficha de campo #4: punto de operación de una bomba centrífuga (curva bomba vs sistema, válvula que estrangula, caudal animado) | página: publicada (urn:li:share:7531686141402677251)
 2026-11-28 | ficha | Ficha de campo #5: arranque estrella-triángulo (eléctrica; contactores KM1/KM2/KM3 que cierran, temporizador, curva de corriente Y vs directo) | página: publicada (urn:li:share:7532410781481627648)
+2026-11-29 | ficha | Ficha de campo #6: Pt100 y error por cable en 2, 3 y 4 hilos (instrumentación; fluido que calienta, cables con corriente, curva R-T y display con error) | página: publicada (urn:li:share:7532773412369448960)
