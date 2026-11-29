@@ -1,0 +1,15 @@
+Ficha de campo #6: la Pt100 y sus cables 🌡️
+
+Una Pt100 sube ~0,385 Ω por °C (IEC 60751). A 100 °C da 138,51 Ω.
+Con 2 hilos y 25 m de cobre de 1 mm², el cable suma 0,86 Ω y el equipo lee 102,3 °C: +2,3 °C de error, casi el triple de la tolerancia clase B (±0,8 °C).
+
+✅ 3 hilos iguales en calibre y largo: el transmisor descuenta el cable.
+✅ 4 hilos: para calibración y laboratorio.
+⚠️ 2 hilos: solo con cables muy cortos.
+
+🤖 Prompt IA: "Tengo una Pt100 a [m] de cable de [mm²] en [2/3/4] hilos. Calcula el error por cable a [°C] y compáralo con la tolerancia clase A y B."
+
+Guárdala para el taller 📌
+¿Cuál es el error de temperatura más raro que te ha tocado rastrear hasta el cableado?
+
+#Instrumentacion #Pt100 #Mantenimiento #InteligenciaArtificial

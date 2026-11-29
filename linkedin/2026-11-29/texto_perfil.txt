@@ -1,0 +1,22 @@
+¿Sabías que una Pt100 bien instalada puede "mentir" más de 2 °C solo por cómo la cableaste?
+
+La Pt100 vale 100 Ω a 0 °C y sube unos 0,385 Ω por cada grado (IEC 60751). A 100 °C debe dar 138,51 Ω.
+
+El detalle está en el cable. En conexión de 2 hilos, el transmisor mide la Pt100 MÁS la resistencia de los dos conductores. Con 25 m de cobre de 1 mm² son unos 0,43 Ω por hilo: 0,86 Ω de más. El equipo lee 139,37 Ω y muestra 102,3 °C cuando el proceso está en 100 °C.
+
+Para ponerlo en contexto: la tolerancia de una Pt100 clase B a 100 °C es ±0,8 °C (clase A: ±0,35 °C). El cable solo ya mete casi el triple de esa tolerancia.
+
+Lo que he aplicado en campo:
+• 3 hilos como estándar en planta, con los tres conductores del mismo calibre y largo (así el transmisor descuenta el cable).
+• 4 hilos cuando calibro o necesito la mejor exactitud.
+• 2 hilos solo con cables muy cortos o transmisor en cabezal.
+
+Ángulo IA: pásale a ChatGPT, Copilot o Gemini la longitud, el calibre y el tipo de conexión, y pídele el error por cable comparado con la tolerancia clase A y B. En un minuto sabes si el problema es el sensor o la instalación.
+
+Guárdalo para el taller 📌
+
+¿En tu planta qué es más común: Pt100 a 3 hilos o transmisor montado en el cabezal?
+
+Si te sirven estas fichas, sigue la página IA con Samuel: cada día publico una nueva.
+
+#Instrumentacion #Pt100 #Mantenimiento #Calibracion #InteligenciaArtificial
