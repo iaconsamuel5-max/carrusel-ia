@@ -44,3 +44,43 @@ Perfil personal de Samuel: sin datos por API.
 - Solo el Reel 3D llegó a no seguidores; desde el 17-nov la cuenta casi no sale del círculo de seguidores (1–25 no seguidores al día).
 - Cero guardados/compartidos/comentarios pese a los llamados a la acción.
 - LinkedIn: la presentación personal superó 6 veces al post de datos; la página depende de que Samuel la comparta.
+
+## Semana 2026-11-23 → 2026-11-29
+
+### Instagram — resumen de cuenta
+| Métrica | Esta semana | Semana anterior (16–22 nov) |
+|---|---|---|
+| Vistas totales | 277 | 612 (−55 %) |
+| Vistas de no seguidores | 149 | 318 (−53 %) |
+| Interacciones totales | 7 (me gusta) | 2 |
+| Guardados / compartidos / comentarios | 0 / 0 / 0 | 0 / 0 / 0 |
+| Seguidores | 76 (sin cambio) | 76 |
+| Publicaciones | 6 Reels (el carrusel del 28-nov no aparece en los datos) | 13 |
+
+### Instagram — por publicación (ordenado por vistas)
+| Fecha | Tipo | Tema | Vistas | Alcance | Me gusta | Guard. | Comp. | Prom. visto | Omisión |
+|---|---|---|---|---|---|---|---|---|---|
+| 26-nov | Reel 3D (celular) | Sticker de WhatsApp con voz | 12 | 8 | 1 | 0 | 0 | 7,7 s | 88 % |
+| 23-nov | Reel 3D (celular) | ChatGPT Dictado en vivo | 11 | 8 | 1 | 0 | 0 | 6,8 s | 78 % |
+| 28-nov | Reel postal (celular) | Gemini en celular sencillo | 6 | 3 | 1 | 0 | 0 | 12,7 s | 33 % |
+| 25-nov | Reel 3D (TV) | ¿El −40 % es real? Black Friday | 5 | 3 | 2 | 0 | 0 | 18,7 s | 67 % |
+| 24-nov | Reel neón (celular) | Voz clonada: palabra clave | 3 | 3 | 0 | 0 | 0 | 17,4 s | 67 % |
+| 27-nov | Reel blueprint (celular) | WhatsApp mensajes programados | 2 | 1 | 1 | 0 | 0 | 8,6 s | 0 % |
+Referencia: 22-nov cómic "Amigo secreto" 111 vistas / 100 personas (último Reel que llegó a gente nueva).
+Por categoría (vistas promedio): tutorial 9,7 · vida diaria 4 · negocio 2. Comentarios recibidos: 0.
+
+### LinkedIn — página "IA con Samuel"
+| Fecha | Tema | Impresiones | Alcanzados | Clics | Reacc. | Coment. | Compart. | % interacción |
+|---|---|---|---|---|---|---|---|---|
+| 29-nov | Ficha #6 Pt100 2/3/4 hilos | 21 | 13 | 0 | 0 | 0 | 0 | 0 % (de hoy) |
+| 25-nov | Ficha #3 Modbus RTU RS-485 | 10 | 2 | 0 | 0 | 0 | 0 | 0 % |
+| 28-nov | Ficha #5 Estrella-triángulo | 10 | 2 | 1 | 0 | 0 | 0 | 10 % |
+| 26-nov | Ficha #4 Bomba centrífuga | 7 | 2 | 0 | 0 | 0 | 0 | 0 % |
+| 24-nov | Ficha #2 Triángulo de potencia | 6 | 2 | 0 | 0 | 0 | 0 | 0 % |
+Total: 54 impresiones (semana anterior: 103 con 2 posts, −48 %). Seguidores de la página: 1 (sin cambio). Vistas de página: 0.
+Perfil personal: sin datos por API; según Samuel, la Ficha #4 sacó 14.956 impresiones, 10.971 alcanzados, 48 guardados, 24 compartidos y 30 seguidores en su perfil.
+
+### Conclusiones
+- Instagram dejó de mostrar los Reels a gente nueva desde el 23-nov: los 6 tuvieron 2–12 vistas. 5 de 6 usaron el celular como objeto; los formatos que antes llegaron a 100+ (cómic, 3D de objeto distinto) no se usaron.
+- Quien sí los ve, los repite (17–19 s promedio en Reels de 10,5 s): el contenido gusta, falla el primer segundo y la variedad.
+- LinkedIn: la página casi no tiene alcance; el motor es el perfil personal de Samuel.
