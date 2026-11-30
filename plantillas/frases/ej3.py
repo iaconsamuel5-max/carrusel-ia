@@ -1,4 +1,5 @@
-import asyncio
+import asyncio, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from base import page
 from render import stills
 CSS = """<style>

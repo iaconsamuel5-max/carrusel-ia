@@ -1,11 +1,10 @@
 # Bitácora de ideas de contenido (referencias de Samuel)
 
-> ## ⚠️ REGLA PRIORITARIA (DECISIÓN DE SAMUEL 2026-11-29) — SIN REFERENCIAS A INSTAGRAM/FACEBOOK
-> Samuel va a cambiar el nombre y el @ de Instagram y de la página de Facebook (pasarán a una cuenta de frases/humor). Por eso, desde hoy:
-> - NUNCA escribas "@samuelsanchez1407", "instagram.com/...", "ig.me/...", ni el enlace o nombre de la página de Facebook en NINGÚN video, imagen, carrusel, historia, descripción, texto o correo. Esto prevalece sobre cualquier otra instrucción de esta guía o de la tarea (incluidas las plantillas viejas que muestran el @ en pantalla: reemplázalo por "IA con Samuel").
-> - YouTube Shorts: la descripción termina solo con "IA con Samuel" y hashtags; sin línea de Instagram. En pantalla: "IA con Samuel".
-> - LinkedIn: igual que hasta ahora (solo "Samuel Sánchez · IA con Samuel").
-> - Firma permitida en todas partes: "IA con Samuel" o "#IAconSamuel".
+> ## ⚠️ REGLAS PRIORITARIAS (DECISIONES DE SAMUEL 2026-11-29) — PREVALECEN SOBRE TODO LO DEMÁS DE ESTA GUÍA
+> 1. **Instagram (@telomandoasi) y la página de Facebook ahora son "Te lo mando así"**: frases, humor de la vida real, ellas / ellos / pareja, con personajes dibujados y animados. YA NO se publica contenido de IA en Instagram ni en Facebook. Todo lo que esta guía dice más abajo sobre Reels/carruseles de IA, estilo Bitácora, 3D, etc. aplica SOLO a YouTube Shorts y LinkedIn. Reglas completas: sección "TE LO MANDO ASÍ" al final de este archivo.
+> 2. **Sin referencias cruzadas**: NUNCA escribas "@samuelsanchez1407", "@telomandoasi", "instagram.com/...", "ig.me/..." ni la página de Facebook en piezas de YouTube o LinkedIn (descripción, pantalla, texto). En YouTube/LinkedIn la firma es solo "IA con Samuel" o "#IAconSamuel". En "Te lo mando así" nunca se menciona IA con Samuel, LinkedIn ni YouTube.
+> 3. **YouTube Shorts siguen siendo de IA** ("IA con Samuel": tutoriales y "IA en la vida diaria"), hechos aparte, y se entregan por correo como paquete para que Samuel los suba.
+> 4. **LinkedIn**: sin cambios (fichas diarias).
 
 Samuel compartió estas publicaciones porque los Reels con este tipo de contenido tienen muchas visualizaciones. Las capturas están en `referencias/2026-11-15/` (solo como inspiración de TEMA y FORMATO).
 
@@ -233,3 +232,49 @@ LinkedIn:
 - Banco HVAC/REFRIGERACIÓN: ciclo de refrigeración con presiones y temperaturas, superheat y subcooling, carta psicrométrica, cálculo de carga térmica, chiller vs expansión directa, COP/EER/SEER, torre de enfriamiento y aproximación, VAV y ductos, filtros MERV y presión diferencial, refrigerantes y su GWP, variadores en ventiladores (ley de afinidad), detección de fugas, mantenimiento predictivo HVAC con IA.
 - INNOVAR EN CADA FICHA (no repetir el mismo formato visual dos días seguidos). Rotar recursos: (1) animación de proceso (fluido/corriente/señal que circula); (2) "antes vs después" con un control deslizante que se mueve solo; (3) mito vs realidad (sello "FALSO/CIERTO" que cae); (4) caso de falla real típico y su causa (sin nombres de empresas), con línea de tiempo; (5) "¿Qué está mal en este esquema?" (error que se resalta a mitad del video); (6) zoom/corte de un equipo que se desarma en capas; (7) mini serie numerada de 2-3 partes sobre un tema grande ("Protección catódica 1/3"); (8) gráfica que se dibuja con valores reales; (9) checklist de campo que se va marcando. Anotar en linkedin_registro.md el recurso usado para no repetirlo seguido.
 - Mantener lo que ya funciona: número de ficha consecutivo, gancho "¿Sabías que…?", ejemplo resuelto verificado con Python, "Prompt IA", "Guárdalo para el taller", pregunta genuina para expertos ("Los que trabajan en PC: ¿qué valor de off-potential manejan como alerta?").
+
+
+---
+
+# TE LO MANDO ASÍ — Instagram @telomandoasi + página de Facebook (desde 2026-11-30)
+
+## Qué es
+Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". Bio: "Frases y momentos que nos pasan a todos 💛 / Para ellas, para ellos y para la pareja. / Si te identificas… mándaselo a alguien 📩". Objetivo: ENVÍOS por DM (que la gente se lo mande a alguien), luego comentarios y guardados.
+
+## Reglas de contenido (obligatorias)
+- 100 % ORIGINAL: frases y situaciones escritas por ti desde cero. Prohibido copiar o parafrasear frases de otras cuentas, libros, canciones, películas o autores famosos. Nada de citas atribuidas.
+- NUNCA repetir: antes de escribir, lee `plantillas/frases/registro_frases.md` y descarta cualquier frase, situación o remate igual o muy parecido. Al publicar, añade la línea al registro (fecha, tipo, frase, escena).
+- Temas: pareja, amor cotidiano, ellas, ellos, familia (mamá, abuela, hermanos), amistad, trabajo, dinero del día a día, cansancio, autoestima, humor de situaciones reales colombianas.
+- Evitar: contenido sexual o insinuaciones explícitas, salud/medicina/psicología clínica, política, religión, pelea "hombres contra mujeres", insultos, burlas a grupos o a personas mayores, tragedias. Las frases reconocen a alguien, no atacan a nadie.
+- Una frase se entiende en 2 segundos (máx. ~22 palabras). Una palabra clave destacada con *asteriscos* (color de acento).
+- Llamado legítimo: "Envíaselo a…", "Etiqueta a…", "¿Te pasa?". Nada de botones falsos.
+
+## Formato visual (plantillas en `plantillas/frases/`)
+- Reel 1080×1920, 30 fps, 7-11 s, música propia de `plantillas/estilos/music.py` ('romantic' para frases, 'funky' para humor) + pops (`render.py` ya lo hace).
+- Primer segundo: el personaje ya está en pantalla y la frase empieza a aparecer a los 0,1 s.
+- Personajes recurrentes (`personajes.py`): ELLA (piel #C68B64, pelo #3A2418, blusa #E2574C), ÉL (piel #8D5A3B, pelo/barba #1E1E1E, camisa #2F5D8A), LA PAREJA (ella #E3B48E/#6B3B22/#D9622B y él #B97A52/#2A1F1A/#4C8C6A), LA ABUELA (ej2.py). Siempre los mismos para que la gente los reconozca. Cada pieza lleva una MINI HISTORIA animada que remata la frase (como las notas pegadas, el tubo que gotea con la pila al 2 %, la torta partida en dos). Inventa una escena nueva cada vez.
+- Tipografías: Fraunces 900 (frase), Caveat 700 (manuscrita), Nunito (textos). Fondos pastel por tipo: ellas #F9D9D3, ellos #D5E2EE, pareja #FFE9C7, humor #BFE3E0, frase-dibujo degradado #FFF6EA→#FFE3D1.
+- Pie: "Te lo mando así · @telomandoasi" (ya está en base.py).
+- Referencias aprobadas: ej5.py (frases con personajes: ellas/ellos/pareja), ej2.py (humor abuela), ej1.py (frase con objeto animado: el celular que se carga), ej3.py (carrusel 6 láminas 1080×1350).
+- Instalar fuentes la primera vez: `cd plantillas/frases && npm i`.
+- Revisa SIEMPRE 2-3 cuadros fijos (stills) antes del render final: nada cortado, nada encimado, texto legible.
+
+## Calendario semanal (Reel diario ~6 p. m.)
+- Lunes, miércoles y viernes: UNA FRASE con personajes (rotar ellas → ellos → pareja; no repetir el mismo tipo dos veces seguidas).
+- Martes y jueves: HUMOR de la vida real (abuela, mamá, el grupo de la familia, el jefe, el bus, la quincena…), estilo ej2.
+- Domingo: frase con objeto/dibujo animado, estilo ej1.
+- Sábado 8:30 a. m.: CARRUSEL de frases (6 láminas, estilo ej3) + el Reel de la tarde sigue (tipo humor).
+
+## Publicación
+- Instagram (cuenta 17841444215512298): Reel con create_video_post; luego historia con el mismo video (create_story video_url) y una segunda historia-imagen con una pregunta ("¿A quién se lo mandarías?").
+- Facebook (página 1499660986554774): create_reel con el mismo video y el mismo texto.
+- Texto (caption): 1-2 líneas que inviten a enviar + una pregunta + 4-6 hashtags en español (#frases #pareja #amor #humor #parati #telomandoasi, según el tipo). Sin mencionar IA ni a Samuel.
+
+## Correo de ideas (cómo leer la respuesta de Samuel)
+- El correo de ideas sale cada noche con asunto exacto: "Ideas para mañana – AAAA-MM-DD" donde la fecha es la del DÍA SIGUIENTE (el día del Reel).
+- La tarea de la tarde DEBE: buscar en Gmail `subject:"Ideas para mañana – <FECHA DE HOY>" from:capital692001@gmail.com` (las respuestas llegan a sasanchez00@uan.edu.co), abrir el hilo con get_thread (no confiar en la vista previa) y tomar el mensaje MÁS RECIENTE de capital692001@gmail.com. La primera línea antes de "El … escribió:" es la elección: "1", "2", "3", o un texto libre = idea propia de Samuel (úsala tal cual, adaptada al formato). Si no hay respuesta → la recomendada ★.
+- En el correo de la tarde, la primera línea dice qué se usó: "Hoy publiqué tu opción 3" / "No recibí respuesta: usé la ★".
+- Si la respuesta incluye algo para YouTube (ej. "YT: …"), úsalo para el Short de IA.
+
+## Informe semanal
+- Desde 2026-11-30 Instagram/Facebook cambiaron de tema y de nombre: compara la semana nueva contra la línea base de la última semana de IA (no esperes las mismas cifras al inicio) y mide sobre todo ENVÍOS, alcance a no seguidores, seguidores nuevos y retención de los primeros 3 s.

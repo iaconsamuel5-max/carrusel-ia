@@ -1,5 +1,5 @@
 import asyncio, subprocess, sys, os, numpy as np
-sys.path.insert(0, "/home/claude/carrusel-ia/plantillas/estilos")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estilos"))
 from playwright.async_api import async_playwright
 import music
 FPS = 30

@@ -1,7 +1,8 @@
-F = "file:///home/claude/frases/node_modules/@fontsource"
-B = "file:///home/claude/bitacora/node_modules/@fontsource"
-BRAND = "Así nos pasa"
-HANDLE = "@asinospasa"
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
+F = "file://" + HERE + "/node_modules/@fontsource"
+BRAND = "Te lo mando así"
+HANDLE = "@telomandoasi"
 CSS = f"""
 @font-face{{font-family:Fr;src:url({F}/fraunces/files/fraunces-latin-900-normal.woff2);font-weight:900}}
 @font-face{{font-family:Fr;src:url({F}/fraunces/files/fraunces-latin-700-normal.woff2);font-weight:700}}
