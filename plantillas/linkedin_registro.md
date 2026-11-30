@@ -7,3 +7,4 @@
 2026-11-26 | ficha | Ficha de campo #4: punto de operación de una bomba centrífuga (curva bomba vs sistema, válvula que estrangula, caudal animado) | página: publicada (urn:li:share:7531686141402677251)
 2026-11-28 | ficha | Ficha de campo #5: arranque estrella-triángulo (eléctrica; contactores KM1/KM2/KM3 que cierran, temporizador, curva de corriente Y vs directo) | página: publicada (urn:li:share:7532410781481627648)
 2026-11-29 | ficha | Ficha de campo #6: Pt100 y error por cable en 2, 3 y 4 hilos (instrumentación; fluido que calienta, cables con corriente, curva R-T y display con error) | página: publicada (urn:li:share:7532773412369448960)
+2026-11-30 | ficha | Ficha de campo #7: caída IR e instant OFF en protección catódica (protección catódica / gas; recurso: ¿qué está mal en esta medición? + gráfica que se dibuja; gancho: lectura ON marca 'protegido' y el tubo se corroe, 1 A ≈ 9,1 kg de acero/año → fuga) | página: publicada (urn:li:share:7533135638918008832)
