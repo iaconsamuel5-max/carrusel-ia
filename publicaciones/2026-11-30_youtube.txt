@@ -1,0 +1,14 @@
+TÍTULO:
+Tienda falsa en Cyber Monday: cómo revisarla con IA antes de pagar #Shorts
+
+DESCRIPCIÓN:
+¿Esa tienda con -70 % es real? Hoy es Cyber Monday y lo que más se repite son tiendas falsas que copian logos, catálogos y hasta el pago de tiendas reales (Impacto TIC, 13-nov-2026).
+Señales de alerta (Portafolio, 17-nov-2026): precio demasiado bajo, "últimas unidades", perfil nuevo o con pocos seguidores, reseñas todas iguales, sin dirección ni teléfono, dominio con letras cambiadas y pago solo por transferencia. Ojo: el candado "https" no prueba que sea real.
+Prompt para ChatGPT, Gemini o Claude (pega la captura del anuncio): "Te paso la captura de este anuncio. Revisa si esta tienda parece falsa con estas señales: precio muy bajo, urgencia, perfil nuevo, reseñas iguales, sin dirección ni teléfono, dominio raro y solo transferencia. Dime qué debo verificar yo antes de pagar."
+La IA te ayuda a revisar, pero no garantiza nada: escribe tú la dirección oficial de la tienda y paga por medios con respaldo.
+Envíaselo a quien va a comprar hoy.
+IA con Samuel
+#IAconSamuel #InteligenciaArtificial #Shorts #CyberMonday #ComprasSeguras #ChatGPT
+
+ETIQUETAS:
+tienda falsa, cyber monday 2026, cyber monday colombia, como saber si una tienda es real, estafas compras online, compras seguras por internet, chatgpt para revisar tiendas, gemini, inteligencia artificial en la vida diaria, IA con Samuel
