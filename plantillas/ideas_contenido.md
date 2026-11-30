@@ -1,5 +1,12 @@
 # Bitácora de ideas de contenido (referencias de Samuel)
 
+> ## ⚠️ REGLA PRIORITARIA (DECISIÓN DE SAMUEL 2026-11-29) — SIN REFERENCIAS A INSTAGRAM/FACEBOOK
+> Samuel va a cambiar el nombre y el @ de Instagram y de la página de Facebook (pasarán a una cuenta de frases/humor). Por eso, desde hoy:
+> - NUNCA escribas "@samuelsanchez1407", "instagram.com/...", "ig.me/...", ni el enlace o nombre de la página de Facebook en NINGÚN video, imagen, carrusel, historia, descripción, texto o correo. Esto prevalece sobre cualquier otra instrucción de esta guía o de la tarea (incluidas las plantillas viejas que muestran el @ en pantalla: reemplázalo por "IA con Samuel").
+> - YouTube Shorts: la descripción termina solo con "IA con Samuel" y hashtags; sin línea de Instagram. En pantalla: "IA con Samuel".
+> - LinkedIn: igual que hasta ahora (solo "Samuel Sánchez · IA con Samuel").
+> - Firma permitida en todas partes: "IA con Samuel" o "#IAconSamuel".
+
 Samuel compartió estas publicaciones porque los Reels con este tipo de contenido tienen muchas visualizaciones. Las capturas están en `referencias/2026-11-15/` (solo como inspiración de TEMA y FORMATO).
 
 ## Reglas al usarlas
