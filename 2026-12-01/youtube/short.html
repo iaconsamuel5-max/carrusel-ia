@@ -1,0 +1,144 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bang;src:url(node_modules/@fontsource/bangers/files/bangers-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:700;src:url(node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+html,body{margin:0;background:#1E2A33;overflow:hidden;width:1080px;height:1920px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div style="position:absolute;opacity:0;font-family:Bang">a<span style="font-family:Inter;font-weight:900">b</span><span style="font-family:Inter;font-weight:800">c</span><span style="font-family:Kalam;font-weight:700">d</span></div>
+<script>
+// Short "Gemini Live con la cámara: lee la letra pequeña por ti" · IA con Samuel · 2026-12-01
+const c=document.getElementById('c'),x=c.getContext('2d');
+const BG='#1E2A33',YE='#FFE14D',CY='#00E5FF',INK='#141414',CR='#FFF8E7',RED='#FF5A4E',GR='#3DDC97';
+const D=28;
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=cl(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const back=t=>{t=cl(t);const s=1.7;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+const win=(t,a,b,f=.25)=>cl((t-a)/f)*cl((b-t)/f);
+const IM={};let ready=0;
+['m_wow','m_point','m_thumbs'].forEach(n=>{const i=new Image();i.onload=()=>{ready++};i.src=n+'.svg';IM[n]=i;});
+window.isReady=()=>ready===3&&document.fonts.status==='loaded';
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r);}
+function T(s,X,Y,size,col,font='Bang',sw=12,al='center',stroke=INK){
+  x.font=(font==='Bang'?'':font==='Kalam'?'700 ':'900 ')+size+'px '+font;x.textAlign=al;x.textBaseline='middle';
+  if(sw>0){x.lineJoin='round';x.lineWidth=sw;x.strokeStyle=stroke;x.strokeText(s,X,Y);}x.fillStyle=col;x.fillText(s,X,Y);}
+function card(X,Y,w,h,fill=CR,r=26){x.fillStyle='rgba(0,0,0,.35)';rr(X+12,Y+12,w,h,r);x.fill();x.fillStyle=fill;rr(X,Y,w,h,r);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();}
+function mascot(name,X,Y,s,rot=0){const i=IM[name];if(!i||!i.complete)return;x.save();x.translate(X,Y);x.rotate(rot);x.drawImage(i,-300*s,-390*s,600*s,782*s);x.restore();}
+function bg(t){
+  x.fillStyle=BG;x.fillRect(0,0,1080,1920);
+  x.strokeStyle='rgba(0,229,255,.07)';x.lineWidth=2;
+  for(let i=0;i<=1080;i+=60){x.beginPath();x.moveTo(i,0);x.lineTo(i,1920);x.stroke();}
+  for(let j=0;j<=1920;j+=60){x.beginPath();x.moveTo(0,j);x.lineTo(1080,j);x.stroke();}
+}
+// etiqueta de electrodoméstico (objeto real) con letra pequeña
+function label(X,Y,s,zoom,t){
+  x.save();x.translate(X,Y);x.scale(s,s);
+  card(-300,-200,600,400,'#D9DEE3',18);
+  x.fillStyle=INK;x.font='900 44px Inter';x.textAlign='left';x.textBaseline='middle';x.fillText('NEVERA · MOD. 2X',-260,-140);
+  x.fillStyle='#9AA5AE';x.fillRect(-260,-100,520,6);
+  const lines=['Voltaje: 120 V ~ 60 Hz','Potencia: 150 W','Corriente: 1,5 A','No obstruir la ventilación','Conectar a tomacorriente con polo a tierra'];
+  const fs=14+zoom*22;x.font='800 '+fs+'px Inter';x.fillStyle='#333';
+  lines.forEach((l,i)=>x.fillText(l,-260,-60+i*(fs*1.45)));
+  x.restore();
+}
+function phone(X,Y,s){x.save();x.translate(X,Y);x.scale(s,s);x.fillStyle='#0D1418';rr(-190,-380,380,760,54);x.fill();x.lineWidth=10;x.strokeStyle=INK;x.stroke();x.restore();}
+function viewfinder(X,Y,w,h,t,col=CY){
+  x.save();x.strokeStyle=col;x.lineWidth=10;const L=60;
+  [[X,Y,1,1],[X+w,Y,-1,1],[X,Y+h,1,-1],[X+w,Y+h,-1,-1]].forEach(([a,b,dx,dy])=>{x.beginPath();x.moveTo(a,b+dy*L);x.lineTo(a,b);x.lineTo(a+dx*L,b);x.stroke();});
+  x.restore();
+}
+function bubble(X,Y,w,h,txt,size,fill='#fff',tail=1){
+  card(X,Y,w,h,fill,34);
+  x.fillStyle=fill;x.beginPath();x.moveTo(X+60,Y+h-4);x.lineTo(X+30,Y+h+50);x.lineTo(X+130,Y+h-4);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.beginPath();x.moveTo(X+60,Y+h);x.lineTo(X+30,Y+h+50);x.lineTo(X+130,Y+h);x.stroke();
+  const ls=txt.split('\n');ls.forEach((l,i)=>T(l,X+w/2,Y+h/2+(i-(ls.length-1)/2)*size*1.15,size,INK,'Inter',0));
+}
+function step(n,t0,t){const a=back((t-t0)/.4);if(a<=0)return;x.save();x.translate(120,330);x.scale(a,a);x.fillStyle=YE;x.beginPath();x.arc(0,0,70,0,7);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();T(n,0,6,90,INK,'Bang',0);x.restore();}
+
+window.draw=function(t){
+  bg(t);
+  // ---------- 0–3.6 GANCHO ----------
+  if(t<3.8){
+    const a=win(t,0,3.6,.15);x.globalAlpha=a;
+    const sh=Math.sin(t*40)*(t<1.2?6:2);
+    T('¿NO ALCANZAS',540+sh,230,130,YE,'Bang',16);
+    T('A LEER ESTO?',540-sh,370,130,YE,'Bang',16);
+    const z=ease((t-2.2)/1);label(540,820,1.25,0,t);
+    // lupa
+    x.save();x.translate(760+Math.sin(t*3)*30,880);x.lineWidth=16;x.strokeStyle=CY;x.beginPath();x.arc(0,0,90,0,7);x.stroke();x.beginPath();x.moveTo(64,64);x.lineTo(150,150);x.stroke();x.restore();
+    mascot('m_wow',300,1450,.75,Math.sin(t*6)*.04);
+    T('letra pequeña 😩',720,1330,64,CR,'Kalam',0);
+    x.globalAlpha=1;
+  }
+  // ---------- 3.6–8 PRESENTACIÓN ----------
+  if(t>3.4&&t<8.2){
+    const a=win(t,3.6,8,.25);x.globalAlpha=a;
+    T('GEMINI LIVE',540,260,150,CY,'Bang',16);
+    T('LA LEE POR TI',540,410,120,YE,'Bang',16);
+    const p=back((t-3.9)/.5);x.save();x.translate(540,1000);x.scale(p,p);phone(0,0,1.15);
+    // pantalla: etiqueta vista por cámara
+    x.save();rr(-200,-420,400,840,40);x.clip();x.fillStyle='#2b3a44';x.fillRect(-220,-440,440,880);label(0,-40,.62,ease((t-5)/1.2),t);x.restore();
+    viewfinder(-180,-200,360,330,t);
+    x.restore();
+    card(90,1530,900,120,YE,30);T('“Guía visual” · cámara en vivo',540,1592,50,INK,'Inter',0);
+    T('Android 9+ y ahora iPhone',540,1730,54,CR,'Inter',0);
+    x.globalAlpha=1;
+  }
+  // ---------- 8–19 TUTORIAL ----------
+  if(t>7.8&&t<19.2){
+    const a=win(t,8,19,.25);x.globalAlpha=a;
+    T('CÓMO SE USA',600,170,100,YE,'Bang',14);
+    let s=1;if(t>11.2)s=2;if(t>15.2)s=3;
+    step(String(s),s==1?8:s==2?11.2:15.2,t);
+    const tx=['Abre Gemini y toca Live','Toca la cámara y apunta','Pregúntale en voz alta'][s-1];
+    T(tx,600,330,58,CR,'Inter',0);
+    // escena: etiqueta "real" con visor
+    label(540,830,1.2,0,t);
+    if(s==1){
+      // botón Live
+      const p=back((t-8.6)/.5);x.save();x.translate(540,1300);x.scale(p,p);x.fillStyle=CY;rr(-230,-80,460,160,80);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();T('● LIVE',0,6,84,INK,'Bang',0);x.restore();
+      const tap=((t-9.5)%1);if(t>9.5){x.strokeStyle='rgba(255,225,77,'+(1-tap)+')';x.lineWidth=8;x.beginPath();x.arc(540,1300,90+tap*120,0,7);x.stroke();}
+      mascot('m_point',190,1560,.55);
+    }
+    if(s==2){
+      const off=t<13.4?140*(1-ease((t-12.4)/1)):0;
+      const ok=t>13.4;
+      viewfinder(200+off,600,680,460,t,ok?GR:CY);
+      if(!ok){bubble(420,1250,560,170,'“Mueve la cámara\nun poco a la izquierda”',44,'#fff');
+        // flecha
+        x.save();x.translate(300,1170);x.fillStyle=YE;x.beginPath();x.moveTo(-90,0);x.lineTo(-20,-55);x.lineTo(-20,-22);x.lineTo(80,-22);x.lineTo(80,22);x.lineTo(-20,22);x.lineTo(-20,55);x.closePath();x.fill();x.lineWidth=6;x.strokeStyle=INK;x.stroke();x.restore();}
+      else{T('✓ Bien encuadrado',540,1200,64,GR,'Inter',0);}
+      T('Te guía para que la foto salga bien',540,1700,46,CR,'Inter',0);
+    }
+    if(s==3){
+      viewfinder(200,600,680,460,t,GR);
+      const q=ease((t-15.5)/.5);x.globalAlpha=a*q;bubble(110,1180,860,150,'“¿Cuántos vatios gasta?”',54,YE);
+      const r=ease((t-16.8)/.5);x.globalAlpha=a*r;card(110,1420,860,230,'#fff',34);
+      T('Gemini: “Dice 150 W',540,1490,52,INK,'Inter',0);T('y funciona a 120 V”',540,1560,52,INK,'Inter',0);
+      T('(etiqueta de ejemplo)',540,1620,34,'#666','Inter',0);
+      x.globalAlpha=a;
+    }
+    x.globalAlpha=1;
+  }
+  // ---------- 19–23.5 USOS ----------
+  if(t>18.8&&t<23.7){
+    const a=win(t,19,23.5,.25);x.globalAlpha=a;
+    T('ÚSALO PARA LEER',540,250,110,YE,'Bang',14);
+    const it=[['🏷️','La etiqueta de la nevera'],['🫙','La letra pequeña de un empaque'],['🧺','Los botones de la lavadora'],['🇺🇸','Instrucciones en inglés']];
+    it.forEach(([e,l],i)=>{const p=back((t-19.4-i*.5)/.4);if(p<=0)return;x.save();x.translate(540,520+i*250);x.scale(p,p);card(-470,-95,940,190,i%2?CR:'#fff',30);
+      x.font='90px Noto Color Emoji';x.textAlign='center';x.textBaseline='middle';x.fillText(e,-370,6);T(l,-290,4,44,INK,'Inter',0,'left');x.restore();});
+    x.globalAlpha=1;
+  }
+  // ---------- 23.5–28 CIERRE ----------
+  if(t>23.3){
+    const a=cl((t-23.5)/.25);x.globalAlpha=a;
+    card(90,170,900,300,RED,34);T('OJO',540,250,100,'#fff','Bang',12);T('Puede equivocarse: revisa',540,345,50,'#fff','Inter',0);T('lo importante tú mismo',540,410,50,'#fff','Inter',0);
+    T('Llega por fases: si no te sale, actualiza la app',540,560,40,CR,'Inter',0);
+    mascot('m_thumbs',540,1060,.85,Math.sin(t*4)*.03);
+    const b=ease((t-24.6)/.5);x.globalAlpha=a*b;
+    card(90,1430,900,190,YE,34);T('Envíaselo a quien',540,1495,58,INK,'Inter',0);T('ya no alcanza a leer 👓',540,1565,58,INK,'Inter',0);
+    T('IA con Samuel',540,1740,80,CY,'Bang',12);
+    x.globalAlpha=1;
+  }
+};
+</script></body></html>
