@@ -1,5 +1,7 @@
 Ficha de campo #9 · Estrella-triángulo: ¿cuándo no sirve?
 
+¿Sabías que el estrella-triángulo baja la corriente a 1/3… pero con una carga pesada el motor no arranca y el pico vuelve casi completo al pasar a triángulo?
+
 Esta ficha responde la pregunta de @Vicente Salvador Basset en la Ficha #5. ¡Gracias por la idea! 🙌
 (Al pegar el texto, escribe @Vicente y elígelo de la lista para que le llegue la mención.)
 
@@ -12,5 +14,7 @@ Regla práctica: sirve si el par de la carga queda por debajo de la curva en est
 (Curvas típicas: para tu caso usa las del fabricante de tu motor.)
 
 ¿Qué carga te ha dado problemas al arrancar en estrella?
+
+Guárdala para el taller 📌 y sigue la página IA con Samuel para la próxima ficha.
 
 #Mantenimiento #MotoresEléctricos #ArranqueDeMotores #Electricidad #Automatización #IAconSamuel
