@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Inter;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Kalam;src:url(node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1440px;overflow:hidden;background:#0B0E13;font-family:Inter;color:#F2F4F7;position:relative}
+#cv{position:absolute;left:0;top:0;width:1080px;height:1440px}
+.top{position:absolute;left:60px;right:60px;top:52px}
+.tag{display:inline-block;font:700 24px Inter;letter-spacing:3px;color:#FF8A4C;border:2px solid #FF8A4C;border-radius:30px;padding:8px 20px}
+.num{position:absolute;right:0;top:6px;font:900 30px Inter;color:#9AA4B2}
+h1{font:900 64px/1.05 Inter;margin-top:22px;letter-spacing:-1px}
+h1 span{color:#FFD34D}
+.sub{font:400 30px Inter;color:#B8C1CC;margin-top:12px}
+.sim{position:absolute;right:60px;top:420px;font:700 18px Inter;color:#9AA4B2;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:6px 14px}
+.lab{position:absolute;font:700 25px Inter;color:#fff;background:rgba(11,14,19,.78);border:2px solid #FFD34D;border-radius:12px;padding:6px 14px;white-space:nowrap;transform:translate(-50%,-50%)}
+svg#lines{position:absolute;left:0;top:0}
+.panel{position:absolute;left:60px;right:60px;bottom:120px;background:rgba(20,25,33,.88);border:2px solid rgba(255,255,255,.12);border-radius:22px;padding:26px 32px}
+.panel .k{font:700 22px Inter;letter-spacing:2px;color:#FF8A4C}
+.panel .t{font:900 40px/1.15 Inter;margin-top:8px}
+.panel .b{font:400 28px/1.3 Inter;color:#C9D1DB;margin-top:10px}
+.meter{position:absolute;font:700 26px Inter;background:rgba(20,25,33,.9);border-radius:14px;padding:10px 18px;border:2px solid rgba(255,255,255,.18)}
+.meter small{display:block;font:400 18px Inter;color:#9AA4B2}
+.foot{position:absolute;left:60px;right:60px;bottom:48px;display:flex;justify-content:space-between;font:700 26px Inter;color:#9AA4B2}
+.foot b{color:#FF8A4C}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<canvas id="cv" width="1080" height="1440"></canvas>
+<svg id="lines" width="1080" height="1440"></svg>
+<div class="top"><span class="tag" id="tag"></span><span class="num" id="num"></span><h1 id="h1"></h1><div class="sub" id="sub"></div></div>
+<div class="sim">Simulación 3D · ilustrativa</div>
+<div id="labs"></div><div id="meters"></div>
+<div class="panel"><div class="k" id="pk"></div><div class="t" id="pt"></div><div class="b" id="pb"></div></div>
+<div class="foot"><span>Samuel Sánchez · <b>IA con Samuel</b></span><span>Guárdalo para el taller 📌</span></div>
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const q=new URLSearchParams(location.search);const mod=await import('./'+q.get('s')+'.js');
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('cv'),antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(1080,1440,false);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.localClippingEnabled=true;
+const scene=new THREE.Scene();const pm=new THREE.PMREMGenerator(renderer);scene.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
+scene.background=null;renderer.setClearColor(0x0B0E13,1);
+const camera=new THREE.PerspectiveCamera(32,1080/1440,0.1,100);
+const key=new THREE.DirectionalLight(0xffffff,2.2);key.position.set(4,6,5);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-4;key.shadow.camera.right=4;key.shadow.camera.top=4;key.shadow.camera.bottom=-4;scene.add(key);
+const rim=new THREE.DirectionalLight(0x88aaff,0.9);rim.position.set(-5,3,-4);scene.add(rim);
+const floor=new THREE.Mesh(new THREE.CircleGeometry(6,64),new THREE.ShadowMaterial({opacity:0.35}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+const labs={},meters={};
+const ctx={THREE,scene,camera,renderer,floor,
+ header(tag,num,h1,sub){document.getElementById('tag').textContent=tag;document.getElementById('num').textContent=num;document.getElementById('h1').innerHTML=h1;document.getElementById('sub').textContent=sub},
+ panel(k,t,b){document.getElementById('pk').textContent=k;document.getElementById('pt').innerHTML=t;document.getElementById('pb').innerHTML=b},
+ label(id,pos,text,show,dx=0,dy=-90){let e=labs[id];if(!e){e=document.createElement('div');e.className='lab';document.getElementById('labs').appendChild(e);labs[id]=e}
+  const v=pos.clone().project(camera);const x=(v.x+1)/2*1080,y=(1-v.y)/2*1440;e.textContent=text;e.style.left=(x+dx)+'px';e.style.top=(y+dy)+'px';e.style.opacity=show;e._line=[x,y,x+dx,y+dy,show]},
+ meter(id,x,y,html,color){let e=meters[id];if(!e){e=document.createElement('div');e.className='meter';document.getElementById('meters').appendChild(e);meters[id]=e}e.style.left=x+'px';e.style.top=y+'px';e.innerHTML=html;e.style.borderColor=color||'rgba(255,255,255,.18)'}};
+const up=await mod.init(ctx);
+window.draw=function(t){up(t);renderer.render(scene,camera);
+ const svg=document.getElementById('lines');svg.innerHTML=Object.values(labs).map(e=>{const l=e._line;if(!l||l[4]<0.05)return'';return `<g opacity="${l[4]}"><line x1="${l[0]}" y1="${l[1]}" x2="${l[2]}" y2="${l[3]+22}" stroke="#FFD34D" stroke-width="3"/><circle cx="${l[0]}" cy="${l[1]}" r="7" fill="#FFD34D"/></g>`}).join('')};
+await document.fonts.ready;window.draw(0);window.READY=true;
+</script></body></html>
