@@ -1,4 +1,4 @@
-Datos en campo · La bomba avisó 60 horas antes de fallar
+Datos en campo #2 · La bomba avisó 60 horas antes de fallar
 
 ¿Sabías que una bomba industrial real dio 60 horas de aviso antes de fallar… y que en 5 meses sus 7 fallas la dejaron 241 horas fuera de servicio? ⏱️💸
 
