@@ -5,6 +5,7 @@
 > 2. **Sin referencias cruzadas**: NUNCA escribas "@samuelsanchez1407", "@telomandoasi", "instagram.com/...", "ig.me/..." ni la página de Facebook en piezas de YouTube o LinkedIn (descripción, pantalla, texto). En YouTube/LinkedIn la firma es solo "IA con Samuel" o "#IAconSamuel". En "Te lo mando así" nunca se menciona IA con Samuel, LinkedIn ni YouTube.
 > 3. **YouTube Shorts siguen siendo de IA** ("IA con Samuel": tutoriales y "IA en la vida diaria"), hechos aparte, y se entregan por correo como paquete para que Samuel los suba.
 > 4. **LinkedIn**: sin cambios (fichas diarias).
+> 5. **COLA DE FICHAS YA HECHAS (prioridad sobre crear una nueva)**: si en `plantillas/linkedin_registro.md` hay una línea "COLA" con la fecha de HOY, NO crees ficha nueva: publica esa (imagen `linkedin/cola/fichaN/imagen_linkedin.jpg` en la página; video `video_linkedin.mp4` y texto `texto.md` por correo para el perfil de Samuel, igual que siempre). Copia los archivos a `linkedin/HOY/`, cambia la línea COLA por la línea normal de publicada y sigue la numeración (la siguiente ficha nueva continúa después de la última de la cola).
 
 Samuel compartió estas publicaciones porque los Reels con este tipo de contenido tienen muchas visualizaciones. Las capturas están en `referencias/2026-11-15/` (solo como inspiración de TEMA y FORMATO).
 
