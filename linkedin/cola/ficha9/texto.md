@@ -3,7 +3,6 @@ Ficha de campo #9 · Estrella-triángulo: ¿cuándo no sirve?
 ¿Sabías que el estrella-triángulo baja la corriente a 1/3… pero con una carga pesada el motor no arranca y el pico vuelve casi completo al pasar a triángulo?
 
 Esta ficha responde la pregunta de @Vicente Salvador Basset en la Ficha #5. ¡Gracias por la idea! 🙌
-(Al pegar el texto, escribe @Vicente y elígelo de la lista para que le llegue la mención.)
 
 El arranque estrella-triángulo baja la corriente a 1/3… pero el par también cae a 1/3. Por eso la pregunta clave no es "¿cuánta corriente?", sino "¿el motor le gana a la carga?".
 
