@@ -11,3 +11,4 @@ Antes de crear, revisa este registro: nada se repite ni se parece. Formato: fech
 
 ## Publicadas
 - 2026-11-30 · pareja · "Amor es que te guarden el último pedazo… y que tú lo partas en dos." · torta partida en dos, se inclinan, corazones (ejemplo aprobado; historia pregunta "¿A quién se lo mandarías? Mi pareja · Mi persona favorita") · IG Reel 18000373167051836 + 2 historias · FB Reel 1456620986661305
+- 2026-12-01 · humor · "La quincena llega en la mañana, me saluda… y a las 3 p. m. ya se despidió." · billetes con cara saludan desde la cartera y vuelan a Arriendo, Servicios y La tienda; reloj 8:00 a. m. → 3:00 p. m.; él se pone serio y suda; queda una moneda que dice "yo me quedo" (opción 2 elegida por Samuel; historia pregunta "¿A quién se lo mandarías? Mi compañero · Mi pareja") · IG Reel 18179792029454326 + 2 historias (17920782855542533 video, 18112102298580186 pregunta) · FB Reel: sin confirmar (la llamada se quedó esperando)
