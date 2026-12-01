@@ -28,9 +28,15 @@ h1{{max-width:700px;font:900 47px/1.06 Inter;margin-top:18px;letter-spacing:-1px
 .kpi{{flex:1}} .kpi .l{{font:700 18px Inter;color:#829AB1;letter-spacing:1px}} .kpi .v{{font:900 44px Inter;margin-top:4px}} .kpi .d{{font:400 20px/1.25 Inter;color:#486581;margin-top:2px}}
 .src{{position:absolute;left:40px;right:40px;top:1264px;font:400 18px/1.3 Inter;color:#627D98}} .src b{{color:#2F80ED}}
 .prompt{{position:absolute;left:40px;right:40px;top:1316px;font:400 19px/1.3 Inter;color:#486581}} .prompt b{{color:#2F80ED}}
+#ov{{position:absolute;left:36px;right:36px;top:352px;height:560px;background:#0B2545;border-radius:22px;padding:30px 34px;color:#fff;opacity:0}}
+#ov h2{{font:900 34px Inter;color:#5CE1E6;margin-bottom:14px}}
+.row{{display:flex;gap:18px;align-items:flex-start;margin-top:16px;opacity:0}}
+.row .i{{width:62px;height:62px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:34px;flex:none}}
+.row .tx b{{display:block;font:700 18px Inter;letter-spacing:2px}} .row .tx span{{font:700 27px/1.25 Inter;color:#F0F4F8}}
+.badge{{position:absolute;font:900 17px Inter;letter-spacing:1px;color:#fff;border-radius:10px;padding:5px 12px;opacity:0}}
 .foot{{position:absolute;left:40px;right:40px;bottom:16px;display:flex;justify-content:space-between;font:700 21px Inter;color:#829AB1}} .foot b{{color:#FF6B2C}}
 """
-def page(tag,num,h1,aplica,ahorra,ctitle,kpis,src,prompt,js):
+def page(tag,num,h1,aplica,ahorra,ctitle,kpis,src,prompt,js,rows,badges):
     k="".join(f'<div class="kpi" id="k{i}"><div class="l">{a}</div><div class="v" style="color:{c}">{b}</div><div class="d">{d}</div></div>' for i,(a,b,c,d) in enumerate(kpis))
     st="".join(f'<div class="st" id="s{i}"><b>{i+1}</b>{s}</div>' for i,s in enumerate(["Medir","Graficar","Analizar","Decidir"]))
     return f"""<!doctype html><html><head><meta charset=utf-8><style>{CSS}</style></head><body>
@@ -38,6 +44,8 @@ def page(tag,num,h1,aplica,ahorra,ctitle,kpis,src,prompt,js):
 <div class="rib"><div><b>APLICA EN</b>{aplica}</div><div><b>AHORRA</b>{ahorra}</div></div></div>
 <div class="card" id="chart"><div class="ct">{ctitle}</div><canvas id="c" width="996" height="500"></canvas></div>
 <canvas id="tv" width="250" height="250"></canvas>
+<div id="ov"><h2>¿Para qué sirvieron los datos?</h2>{"".join(f'<div class="row" id="r{i}"><div class="i" style="background:{c}">{ic}</div><div class="tx"><b style="color:{c}">{t}</b><span>{d}</span></div></div>' for i,(ic,c,t,d) in enumerate(rows))}</div>
+{"".join(f'<div class="badge" id="b{i}" style="left:{bx}px;top:{by}px;background:{bc}">{bt}</div>' for i,(bt,bc,bx,by) in enumerate(badges))}
 <div class="steps">{st}</div><div class="card" id="res">{k}</div>
 <div class="src"><b>DATOS REALES:</b> {src}</div>
 <div class="prompt"><b>PROMPT IA:</b> {prompt}</div>
@@ -45,6 +53,8 @@ def page(tag,num,h1,aplica,ahorra,ctitle,kpis,src,prompt,js):
 <script>const HV={json.dumps(HV)},PU={json.dumps(PU)};const c=document.getElementById('c'),x=c.getContext('2d');const tv=document.getElementById('tv'),y=tv.getContext('2d');
 const ez=v=>{{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)}};const fmt=(v,d)=>v.toFixed(d).replace('.',',');
 function steps(k){{for(let i=0;i<4;i++)document.getElementById('s'+i).className='st'+(i<=k?' on':'')}}
+function ov(t){{const o=ez((t-11.2)/0.6);document.getElementById('ov').style.opacity=o;for(let i=0;i<4;i++){{const e=document.getElementById('r'+i);if(e){{const a=ez((t-11.8-i*0.9)/0.5);e.style.opacity=a;e.style.transform=`translateX(${{(1-a)*30}}px)`}}}}}}
+function bd(i,t0,t1,t){{const e=document.getElementById('b'+i);if(e)e.style.opacity=ez((t-t0)/0.4)*(1-ez((t-t1)/0.4))}}
 function kp(i,o){{const e=document.getElementById('k'+i);e.style.opacity=o;e.style.transform=`translateY(${{(1-o)*20}}px)`}}
 function tvFrame(draw,label,col){{y.clearRect(0,0,250,250);y.save();y.beginPath();y.arc(125,125,108,0,7);y.clip();y.fillStyle='#0B1A2E';y.fillRect(0,0,250,250);draw();y.restore();
  y.lineWidth=14;y.strokeStyle='#1F2937';y.beginPath();y.arc(125,125,114,0,7);y.stroke();y.lineWidth=3;y.strokeStyle='#5CE1E6';y.beginPath();y.arc(125,125,122,0,7);y.stroke();
@@ -74,7 +84,7 @@ window.draw=function(t){x.clearRect(0,0,996,500);
   const spin=Math.sin(t*25);y.strokeStyle='#2F3B48';y.lineWidth=4;y.beginPath();y.moveTo(-20*spin,0);y.lineTo(20*spin,0);y.stroke();y.restore();
   y.fillStyle='#fff';y.font='700 15px Inter';y.textAlign='center';y.fillText(o2?'día · ocupado':'noche · vacío',125,214);
   y.fillStyle='#FFD34D';y.font='700 14px Inter';y.fillText('chiller A: ON',176,150)},'EN VIVO','#EB5757');
- steps(t<2?0:t<5?1:t<7?2:3);kp(0,ez((t-6.6)/0.5));kp(1,ez((t-7.6)/0.5));kp(2,ez((t-8.6)/0.5));};"""
+ steps(t<2?0:t<5?1:t<8?2:3);kp(0,ez((t-6.6)/0.5));kp(1,ez((t-7.6)/0.5));kp(2,ez((t-8.6)/0.5));bd(0,5.6,11.2,t);bd(1,6.6,11.2,t);bd(2,7.6,11.2,t);ov(t);};"""
 KH=[("EDIFICIO A","64 %","#EB5757","de su agua helada del año, con el edificio vacío"),("EDIFICIO B","28 %","#27AE60","mismo sitio y clima: horario bien programado"),("POTENCIAL EN A","≈ −49 %","#2F80ED","si operara como B (estimación sobre el año 2016)")]
 SH="Building Data Genome Project 2 (Miller et al., 2020), medidores horarios de agua helada de 2 oficinas del mismo sitio en EE. UU., 2016. Curvas en % del máximo de la semana."
 PH="\"Te paso el consumo horario de mi chiller [fecha-hora, kWh]. Dime qué porcentaje se produce fuera de horario, en qué horas y cuánto ahorraría con un horario de apagado.\""
@@ -102,13 +112,17 @@ window.draw=function(t){x.clearRect(0,0,996,500);
   if(ph==1&&Math.floor(t*4)%2==0){y.fillStyle='#F2C94C';y.beginPath();y.moveTo(125,40);y.lineTo(150,84);y.lineTo(100,84);y.closePath();y.fill();y.fillStyle='#102A43';y.font='900 30px Inter';y.textAlign='center';y.fillText('!',125,78)}
   if(ph==2){y.strokeStyle='#EB5757';y.lineWidth=10;y.beginPath();y.moveTo(95,60);y.lineTo(155,120);y.moveTo(155,60);y.lineTo(95,120);y.stroke()}
   y.fillStyle='#fff';y.font='700 15px Inter';y.textAlign='center';y.fillText(['operación normal','señal anormal','bomba fuera'][ph],125,212)},'EN VIVO',['#27AE60','#F2994A','#EB5757'][ph]);
- steps(t<2?0:t<5?1:t<7?2:3);kp(0,ez((t-6.6)/0.5));kp(1,ez((t-7.6)/0.5));kp(2,ez((t-8.6)/0.5));};"""
+ steps(t<2?0:t<5?1:t<8?2:3);kp(0,ez((t-6.6)/0.5));kp(1,ez((t-7.6)/0.5));kp(2,ez((t-8.6)/0.5));bd(0,5.6,11.2,t);bd(1,6.6,11.2,t);bd(2,7.6,11.2,t);ov(t);};"""
 KP=[("AVISO","60 h","#9B51E0","antes de la falla del 28 de junio de 2018"),("EN 5 MESES","7 fallas","#EB5757","y 241 h de bomba fuera de servicio"),("OJO","+ sensores","#F2994A","en otras fallas este sensor no avisó igual: se combinan varios")]
 SP="Kaggle “pump sensor data”: bomba industrial con 51 sensores cada minuto, abr–ago 2018, 7 fallas registradas. Sensores sin nombre: el 14 se usa como ejemplo."
 PP="\"Te paso el histórico de sensores de mi bomba [fecha-hora, sensores, estado]. Calcula el rango normal de cada sensor y dime cuáles se salieron antes de cada falla y con cuántas horas de anticipación.\""
+RH=[("📊","#5CE1E6","LOS DATOS DIJERON","El 64 % del frío del edificio A se produce cuando no hay nadie."),("✅","#27AE60","DECISIÓN","Programar apagado o reducción del chiller de 19:00 a 7:00 y fines de semana."),("💰","#FFD34D","AHORRO","Hasta ≈ 49 % menos agua helada (estimado): energía, horas de compresor y desgaste."),("🤖","#9B51E0","CON IA","Un prompt y tu archivo de consumo: el análisis sale en minutos, no en semanas.")]
+BH=[("KPI: % de frío fuera de horario","#2F80ED",70,452),("TENDENCIA: A no baja de noche","#EB5757",420,520),("ALERTA: frío con el edificio vacío","#B42318",120,800)]
+RP=[("📊","#5CE1E6","LOS DATOS DIJERON","Un sensor se salió de su rango normal 60 horas antes de la falla."),("✅","#27AE60","DECISIÓN","Alarma automática cuando salga de la banda → inspección y cambio programado."),("💰","#FFD34D","AHORRO","Menos paradas de emergencia: esta bomba sumó 241 h fuera de servicio en 5 meses."),("🤖","#9B51E0","CON IA","Un modelo vigila los 51 sensores a la vez, 24/7, y avisa antes que el oído.")]
+BP=[("KPI: banda normal del sensor","#27AE60",90,440),("TENDENCIA: se sale y oscila","#F2994A",560,560),("ALERTA: 60 h antes de la falla","#9B51E0",520,700)]
 PAGES={
- 'real_hvac':page('DATOS EN CAMPO · HVAC / CLIMATIZACIÓN','#3','Chiller encendido de noche: <span>frío que nadie usa</span>','chillers, aire acondicionado central, edificios y plantas con horario','energía del compresor, horas de operación y desgaste del equipo','Agua helada por hora · 2 oficinas reales (% del máximo semanal)',KH,SH,PH,JH),
- 'real_bomba':page('DATOS EN CAMPO · BOMBAS / PROCESO','#4','La bomba avisó <span>60 horas antes</span> de fallar','bombas de agua, crudo, químicos; compresores y motores con sensores','horas de parada, reparaciones de emergencia y repuestos urgentes','Sensor de la bomba, 6 días antes de la falla del 28-jun-2018',KP,SP,PP,JP)}
+ 'real_hvac':page('DATOS EN CAMPO · HVAC / CLIMATIZACIÓN','#3','Chiller encendido de noche: <span>frío que nadie usa</span>','chillers, aire acondicionado central, edificios y plantas con horario','energía del compresor, horas de operación y desgaste del equipo','Agua helada por hora · 2 oficinas reales (% del máximo semanal)',KH,SH,PH,JH,RH,BH),
+ 'real_bomba':page('DATOS EN CAMPO · BOMBAS / PROCESO','#4','La bomba avisó <span>60 horas antes</span> de fallar','bombas de agua, crudo, químicos; compresores y motores con sensores','horas de parada, reparaciones de emergencia y repuestos urgentes','Sensor de la bomba, 6 días antes de la falla del 28-jun-2018',KP,SP,PP,JP,RP,BP)}
 async def run(name,Dur,stills):
     open(f'{name}.html','w').write(PAGES[name])
     async with async_playwright() as p:
@@ -123,9 +137,9 @@ async def run(name,Dur,stills):
         await pg.evaluate(f"draw({Dur-0.5})");await pg.screenshot(path=name+"_portada.jpg",type="jpeg",quality=92)
         await b.close();ff.stdin.close();ff.wait()
     sfx=np.zeros(int(Dur*music.SR))
-    for k in (5.0,5.4):
+    for k in (5.0,5.6,11.2):
         cl=music.clank();i=int(k*music.SR);sfx[i:i+len(cl)]+=cl[:len(sfx)-i]
     music.write(name+"_a.wav",music.mix(Dur,"corporate",sfx=sfx))
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",name+"_v.mp4","-i",name+"_a.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",name+".mp4"],check=True)
     os.remove(name+"_v.mp4");os.remove(name+"_a.wav")
-asyncio.run(run(sys.argv[1],12.0,[float(a) for a in sys.argv[2:]]))
+asyncio.run(run(sys.argv[1],18.0,[float(a) for a in sys.argv[2:]]))
