@@ -279,3 +279,14 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 
 ## Informe semanal
 - Desde 2026-11-30 Instagram/Facebook cambiaron de tema y de nombre: compara la semana nueva contra la línea base de la última semana de IA (no esperes las mismas cifras al inicio) y mide sobre todo ENVÍOS, alcance a no seguidores, seguidores nuevos y retención de los primeros 3 s.
+
+
+---
+
+# LINKEDIN: 3 SERIES (DECISIÓN DE SAMUEL 2026-12-01)
+- Mezcla semanal desde el 8-dic-2026: miércoles = "Taller 3D"; sábado = "Datos en campo"; los otros 5 días = "Ficha de campo #N". Las series Taller 3D y Datos en campo NO consumen número de ficha (tienen su propia numeración: Taller 3D #1, #2…).
+- TALLER 3D: three.js semi-realista (plantillas/taller3d: shell.html, render.py, regulador.js, bomba.js, contactor.js). Fondo oscuro, corte para ver por dentro, piezas que se mueven, etiquetas, panel de etapas, chip "Simulación 3D · ilustrativa". 12-15 s. Render lento (~15-20 min): lanzarlo en segundo plano y esperar. Temas: equipos por dentro (válvulas, bombas, motores, compresores, intercambiadores, transmisores, rectificadores de protección catódica…).
+- DATOS EN CAMPO: SOLO datos REALES y públicos, descargados y analizados con Python (pandas), citando la fuente en el video y en el texto. Fuentes que funcionan desde este entorno: GitHub raw/media (ej. Building Data Genome Project 2: media.githubusercontent.com/media/buds-lab/building-data-genome-project-2/master/data/...; Kaggle pump sensor data espejo: media.githubusercontent.com/media/somjit101/predictive-maintenance-industrial-iot/main/sensor.csv). Plantilla: plantillas/datos/real/real.py.
+  Formato obligatorio (Samuel): 18 s; cabecera con "APLICA EN" y "AHORRA"; gráfica animada con etiquetas KPI / TENDENCIA / ALERTA; pantallita redonda "EN VIVO" con el equipo animado y sincronizado; pasos Medir → Graficar → Analizar → Decidir; KPIs; cierre "¿Para qué sirvieron los datos?" con LOS DATOS DIJERON → DECISIÓN → AHORRO → CON IA; fuente real; prompt IA. El mensaje central: la analítica y la IA ayudan a decidir y ahorran plata y tiempo.
+  Honestidad: rotular toda estimación propia como estimación; si el análisis no aplica a todos los casos, decirlo (ej. "1 sensor no basta"). Rotar áreas: HVAC, bombas/mecánica, química, gas/petróleo, eléctrica, corrosión, electrónica.
+- Si no hay pieza en cola para un miércoles o sábado, la tarea diaria crea una nueva de la serie que toque (o, si no logra un dato real verificable, publica una ficha normal y lo explica en el correo).
