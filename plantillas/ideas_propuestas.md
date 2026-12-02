@@ -101,6 +101,7 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
 
 ## 2026-12-02 (Te lo mando así)
 (Propuesta enviada el 1-dic por la noche. Miércoles → FRASE con personajes. Rotación: la última frase fue PAREJA (30-nov), así que toca ELLAS: personaje ELLA, fondo #F9D9D3, música 'romantic', estilo ej5. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★.)
+**✅ ELEGIDA POR SAMUEL: idea 1** (respondió "1" en la sesión de la tarea el 2-dic, no por correo). La tarea de la tarde del 2-dic debe usar la idea 1.
 1. ★ **Ella siempre pregunta** — "Ella siempre pregunta '¿ya *comiste*?'… Hoy pregúntale tú."
    - Mini historia: ELLA en la cocina llena portacomidas con nombres ("Papá", "Juanes", "Vale") y los entrega; se sienta con un plato vacío y un tinto frío; entra una mano que le pone delante un plato con arepa y una nota "¿Y tú ya comiste? 💛"; ella sonríe y del plato sale vapor en forma de corazón.
    - Por qué la enviarían: todos tienen a esa mamá, abuela, tía o pareja que cuida a todos y se olvida de ella; se lo mandan a ella o al hermano para recordarle.
