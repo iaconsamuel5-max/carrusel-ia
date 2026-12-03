@@ -116,6 +116,7 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
 
 ## 2026-12-03 (Te lo mando así)
 (Propuesta enviada el 2-dic por la noche. Jueves → HUMOR de la vida real, estilo ej2, fondo #BFE3E0, música 'funky'. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite la quincena (1-dic), la abuela con Google Maps, el grupo de la familia ni el bus.)
+**✅ ELEGIDA POR SAMUEL: idea 2** (respondió "2" en la sesión de la tarea el 3-dic, no por correo). La tarea de la tarde del 3-dic debe usar la idea 2 (La reunión rapidita).
 1. ★ **El audio de la tía** — "Mi tía manda un *audio* de 6 minutos… y el último segundo dice: 'bueno, era eso nada más'."
    - Mini historia: ÉL le da play a un audio de 6:14 en el celular; la barra avanza lentísimo, el reloj de la pared da vueltas, a él le crece la barba y una planta florece a su lado; al final suena "bueno mijo, era eso nada más, chao" y él se queda con la boca abierta.
    - Por qué la enviarían: todos tienen esa tía (o esa mamá) de los audios largos; se lo mandan al primo, al hermano o a la misma tía.
