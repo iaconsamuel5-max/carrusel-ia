@@ -1,0 +1,155 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bang;src:url(node_modules/@fontsource/bangers/files/bangers-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:700;src:url(node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+html,body{margin:0;overflow:hidden;width:1080px;height:1920px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div style="position:absolute;opacity:0;font-family:Bang">a<span style="font-family:Inter;font-weight:900">b</span><span style="font-family:Inter;font-weight:800">c</span><span style="font-family:Kalam;font-weight:700">d</span></div>
+<script>
+// Short "ChatGPT te arma una calculadora: divide la cuenta del paseo" · IA con Samuel · 2026-12-03
+const c=document.getElementById('c'),x=c.getContext('2d');
+const BG='#2B1B5A',GO='#FFD24D',RED='#E8423A',INK='#141414',CR='#FFF8E7',GR='#3DDC97',SKY='#9AD8FF',PK='#FF7AB6';
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=cl(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const back=t=>{t=cl(t);const s=1.7;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+const win=(t,a,b,f=.25)=>cl((t-a)/f)*cl((b-t)/f);
+const IM={};let ready=0;
+['m_wow','m_point','m_thumbs'].forEach(n=>{const i=new Image();i.onload=()=>{ready++};i.src=n+'.svg';IM[n]=i;});
+window.isReady=()=>ready===3&&document.fonts.status==='loaded';
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r);}
+function T(s,X,Y,size,col,font='Bang',sw=12,al='center',stroke=INK){
+  x.font=(font==='Bang'?'':font==='Kalam'?'700 ':'900 ')+size+'px '+font;x.textAlign=al;x.textBaseline='middle';
+  if(sw>0){x.lineJoin='round';x.lineWidth=sw;x.strokeStyle=stroke;x.strokeText(s,X,Y);}x.fillStyle=col;x.fillText(s,X,Y);}
+function E(s,X,Y,size){x.font=size+'px Noto Color Emoji';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#000';x.fillText(s,X,Y);}
+function card(X,Y,w,h,fill=CR,r=26){x.fillStyle='rgba(0,0,0,.35)';rr(X+12,Y+12,w,h,r);x.fill();x.fillStyle=fill;rr(X,Y,w,h,r);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();}
+function mascot(name,X,Y,s,rot=0){const i=IM[name];if(!i||!i.complete)return;x.save();x.translate(X,Y);x.rotate(rot);x.drawImage(i,-300*s,-390*s,600*s,782*s);x.restore();}
+const $f=n=>'$'+Math.round(n).toLocaleString('es-CO').replace(/,/g,'.');
+function bg(t){
+  x.fillStyle=BG;x.fillRect(0,0,1080,1920);
+  // confeti de paseo
+  const cols=[GO,PK,GR,SKY];
+  for(let i=0;i<46;i++){const sx=(i*197)%1080,sy=((i*331)+t*(50+i%5*14))%1980-30;x.save();x.translate(sx+Math.sin(t*1.5+i)*16,sy);x.rotate(t*2+i);x.globalAlpha*=.35;x.fillStyle=cols[i%4];x.fillRect(-9,-5,18,10);x.restore();}
+}
+// cuenta del paseo (objeto real): recibo largo
+function receipt(X,Y,s,t,shake){
+  x.save();x.translate(X,Y);x.rotate(Math.sin(t*22)*.04*shake);x.scale(s,s);
+  x.fillStyle='rgba(0,0,0,.35)';x.fillRect(-270,-330,560,680);
+  x.fillStyle='#fff';x.beginPath();x.moveTo(-280,-340);x.lineTo(280,-340);
+  for(let i=0;i<=14;i++){x.lineTo(280-i*40,340+(i%2?-18:0));}x.lineTo(-280,-340);x.fill();x.lineWidth=7;x.strokeStyle=INK;x.stroke();
+  T('PASEO DE',0,-270,58,INK,'Bang',0);T('DICIEMBRE 🌴',0,-205,58,INK,'Bang',0);
+  [['🚌 Transporte',300000],['🍗 Comida',420000],['🏡 Finca',480000]].forEach(([n,v],i)=>{T(n,-240,-110+i*80,36,INK,'Inter',0,'left');T($f(v),240,-110+i*80,36,INK,'Inter',0,'right');});
+  x.setLineDash([12,10]);x.beginPath();x.moveTo(-240,150);x.lineTo(240,150);x.stroke();x.setLineDash([]);
+  T('TOTAL',-240,210,46,INK,'Inter',0,'left');T($f(1200000),240,210,46,RED,'Inter',0,'right');
+  x.restore();
+}
+function face(X,Y,r,col,name,q){x.fillStyle=col;x.beginPath();x.arc(X,Y,r,0,7);x.fill();x.lineWidth=6;x.strokeStyle=INK;x.stroke();
+  x.fillStyle=INK;x.beginPath();x.arc(X-r*.3,Y-r*.1,r*.1,0,7);x.arc(X+r*.3,Y-r*.1,r*.1,0,7);x.fill();
+  x.beginPath();x.arc(X,Y+r*.4,r*.2,0,7);x.fill();
+  T(name,X,Y+r+34,34,CR,'Inter',0);if(q)T('?',X+r*.8,Y-r*.9,64,GO,'Bang',8);}
+function phone(X,Y,s){x.save();x.translate(X,Y);x.scale(s,s);x.fillStyle='#0D1418';rr(-200,-390,400,780,56);x.fill();x.lineWidth=10;x.strokeStyle=INK;x.stroke();x.fillStyle='#F4F4F6';rr(-178,-360,356,720,38);x.fill();x.restore();}
+function step(n,t0,t){const a=back((t-t0)/.4);if(a<=0)return;x.save();x.translate(120,330);x.scale(a,a);x.fillStyle=GO;x.beginPath();x.arc(0,0,70,0,7);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();T(n,0,6,90,INK,'Bang',0);x.restore();}
+function typed(s,t,t0,cps=34){return s.slice(0,Math.max(0,Math.floor((t-t0)*cps)));}
+const PEOPLE=[['Ana',GO,300000,'🚌'],['Juan',SKY,420000,'🍗'],['Vale',PK,480000,'🏡'],['Pipe',GR,0,''],['Caro','#FFB36B',0,''],['Santi','#C9B6FF',0,'']];
+// calculadora interactiva (ilustración)
+function calc(X,Y,t,t0){
+  const p=back((t-t0)/.45);if(p<=0)return;x.save();x.translate(X,Y);x.scale(p,p);
+  card(-460,-430,920,860,'#fff',34);
+  x.fillStyle='#EDE7FF';rr(-460,-430,920,100,34);x.fill();T('🧮 Dividir el paseo',-420,-380,46,INK,'Inter',0,'left');
+  PEOPLE.forEach(([n,col,v,e],i)=>{const y=-280+i*92,k=cl((t-t0-.4-i*.25)/.4);
+    x.fillStyle=col;x.beginPath();x.arc(-400,y,26,0,7);x.fill();x.lineWidth=5;x.strokeStyle=INK;x.stroke();
+    T(n,-360,y,40,INK,'Inter',0,'left');
+    // barra tipo control deslizante
+    x.fillStyle='#E6E6EA';rr(-170,y-12,330,24,12);x.fill();
+    const w=330*(v/480000)*k;x.fillStyle=col;rr(-170,y-12,Math.max(24,w),24,12);x.fill();x.lineWidth=4;x.stroke();
+    x.fillStyle='#fff';x.beginPath();x.arc(-170+Math.max(12,w),y,20,0,7);x.fill();x.stroke();
+    T(v?$f(v*k):'$0',430,y,38,INK,'Inter',0,'right');});
+  const r=ease((t-t0-2.2)/.4);x.globalAlpha*=r;
+  x.fillStyle=GR;rr(-420,290,840,110,26);x.fill();x.lineWidth=6;x.strokeStyle=INK;x.stroke();
+  T('Cada uno pone: '+$f(200000),0,346,52,INK,'Inter',0);
+  x.restore();
+}
+window.draw=function(t){
+  bg(t);
+  // ---------- 0–4 GANCHO ----------
+  if(t<4.2){
+    const a=win(t,-1,4,.2);x.globalAlpha=a;const sh=Math.sin(t*40)*(t<1.4?7:2);
+    T('¿QUIÉN LE DEBE',540+sh,200,124,GO,'Bang',16);T('A QUIÉN?',540-sh,330,124,GO,'Bang',16);
+    receipt(540,850,1.05,t,t<1.6?1:.2);
+    PEOPLE.forEach(([n,col],i)=>{const p=back((t-.3-i*.12)/.35);if(p<=0)return;const X=110+i*172,Y=1380+Math.sin(t*5+i)*8;x.save();x.translate(X,Y);x.scale(p,p);face(0,0,58,col,n,true);x.restore();});
+    T('valores de ejemplo',540,1530,44,CR,'Kalam',0);
+    const p2=back((t-1.8)/.4);x.save();x.translate(540,1690);x.scale(p2,p2);card(-400,-75,800,150,GO,30);T('ChatGPT te arma la calculadora',0,4,46,INK,'Inter',0);x.restore();
+    x.globalAlpha=1;
+  }
+  // ---------- 4–8.6 QUÉ ES ----------
+  if(t>3.8&&t<8.8){
+    const a=win(t,4,8.6,.25);x.globalAlpha=a;
+    T('RESPUESTAS QUE',540,200,108,GO,'Bang',14);T('PUEDES TOCAR',540,320,108,CR,'Bang',14);
+    const p=back((t-4.2)/.5);x.save();x.translate(540,960);x.scale(p,p);phone(0,0,1.1);x.restore();
+    if(p>.9){
+      // burbuja del usuario
+      x.save();x.translate(540,960);
+      card(-60,-330,240,80,'#DCF2FF',30);T('Divide el paseo',60,-290,26,INK,'Inter',0);
+      const q=back((t-5.0)/.45);x.scale(1,1);
+      if(q>0){x.save();x.translate(0,40);x.scale(q,q);
+        card(-170,-200,340,400,'#fff',24);
+        ['🚌','🍗','🏡'].forEach((e,i)=>{E(e,-120,-130+i*80,40);x.fillStyle='#E6E6EA';rr(-80,-142+i*80,200,24,12);x.fill();
+          const w=200*cl((t-5.4-i*.3)/.6)*[.6,.85,1][i];x.fillStyle=[GO,SKY,PK][i];rr(-80,-142+i*80,Math.max(24,w),24,12);x.fill();});
+        x.fillStyle=GR;rr(-140,110,280,60,20);x.fill();T('Calcular',0,141,32,INK,'Inter',0);
+        x.restore();}
+      x.restore();
+    }
+    T('ilustración',850,1380,40,CR,'Kalam',0);
+    card(90,1480,900,120,GO,30);T('Botones, tablas y gráficas',540,1542,52,INK,'Inter',0);
+    T('dentro del chat · también gratis',540,1690,50,CR,'Inter',0);
+    x.globalAlpha=1;
+  }
+  // ---------- 8.6–19.6 TUTORIAL ----------
+  if(t>8.4&&t<19.8){
+    const a=win(t,8.6,19.6,.25);x.globalAlpha=a;
+    T('CÓMO HACERLO',600,170,100,GO,'Bang',14);
+    let s=1;if(t>13.4)s=2;if(t>17.0)s=3;
+    step(String(s),s==1?8.8:s==2?13.4:17.0,t);
+    T(['Escríbele esto a ChatGPT','Mueve los valores','Mira quién paga a quién'][s-1],620,330,54,CR,'Inter',0);
+    if(s==1){
+      card(80,470,920,820,'#fff',34);T('Tu mensaje:',130,530,40,'#1B7A4B','Inter',0,'left');
+      const P='Hazme una calculadora para|dividir los gastos del paseo|entre 6: transporte, comida|y finca, y que pueda cambiar|quién pagó qué.';
+      const ty=typed(P.replace(/\|/g,''),t,9.2,40);let k=0;
+      P.split('|').forEach((l,i)=>{const part=ty.slice(k,k+l.length);k+=l.length;T(part,130,630+i*95,50,INK,'Inter',0,'left');});
+      if(t>12.0){const p=back((t-12.0)/.4);x.save();x.translate(840,1200);x.scale(p,p);x.fillStyle=GR;x.beginPath();x.arc(0,0,60,0,7);x.fill();x.lineWidth=7;x.strokeStyle=INK;x.stroke();T('➤',4,4,60,INK,'Inter',0);x.restore();}
+      mascot('m_point',190,1610,.55);T('Copia y cambia los datos',660,1520,48,GO,'Kalam',0);
+    }
+    if(s==2){calc(540,930,t,13.5);T('valores de ejemplo · ilustración',540,1500,42,CR,'Kalam',0);}
+    if(s==3){
+      const L=[['Pipe','Vale',200000],['Caro','Juan',200000],['Santi','Ana',100000],['Santi','Vale',80000],['Santi','Juan',20000]];
+      L.forEach(([a1,b1,v],i)=>{const p=back((t-17.2-i*.35)/.4);if(p<=0)return;x.save();x.translate(540,560+i*190);x.scale(p,p);card(-450,-75,900,150,i%2?CR:'#fff',28);
+        T(a1,-400,2,50,INK,'Inter',0,'left');T('→',-170,2,60,RED,'Inter',0);T(b1,-110,2,50,INK,'Inter',0,'left');T($f(v),410,2,50,'#1B7A4B','Inter',0,'right');x.restore();});
+      T('valores de ejemplo',540,1560,44,CR,'Kalam',0);
+    }
+    x.globalAlpha=1;
+  }
+  // ---------- 19.6–24.4 TRUCOS ----------
+  if(t>19.4&&t<24.6){
+    const a=win(t,19.6,24.4,.25);x.globalAlpha=a;
+    T('¿NO TE SALE?',540,230,130,GO,'Bang',14);
+    const p=back((t-19.9)/.4);x.save();x.translate(540,600);x.scale(p,p);card(-460,-150,920,300,'#fff',30);
+    T('Escríbele:',-410,-90,40,'#1B7A4B','Inter',0,'left');T('"Muéstralo como',0,-10,58,INK,'Inter',0);T('herramienta interactiva"',0,70,58,INK,'Inter',0);x.restore();
+    const it=[['💬','Úsalo en la pestaña Chat'],['🤖','ChatGPT decide si muestra la',' herramienta o responde en texto']];
+    it.forEach(([e,l,l2],i)=>{const q=back((t-20.8-i*.6)/.4);if(q<=0)return;x.save();x.translate(540,960+i*250);x.scale(q,q);card(-460,-100,920,200,CR,30);E(e,-370,0,80);
+      if(l2){T(l,-290,-30,44,INK,'Inter',0,'left');T(l2,-290,32,44,INK,'Inter',0,'left');}else T(l,-290,4,48,INK,'Inter',0,'left');x.restore();});
+    mascot('m_thumbs',540,1640,.42);
+    x.globalAlpha=1;
+  }
+  // ---------- 24.4–30 CIERRE ----------
+  if(t>24.2){
+    const a=cl((t-24.4)/.25);x.globalAlpha=a;
+    card(90,170,900,330,RED,34);T('OJO',540,245,100,'#fff','Bang',12);T('Revisa las cuentas antes',540,340,48,'#fff','Inter',0);T('de cobrarle a nadie',540,405,48,'#fff','Inter',0);
+    receipt(540,930,.85,t,.15);
+    const b=ease((t-25.4)/.5);x.globalAlpha=a*b;
+    card(90,1380,900,220,GO,34);T('Envíaselo al del grupo',540,1450,58,INK,'Inter',0);T('que siempre paga todo 💸',540,1530,58,INK,'Inter',0);
+    T('IA con Samuel',540,1740,90,GR,'Bang',12);
+    x.globalAlpha=1;
+  }
+};
+</script></body></html>
