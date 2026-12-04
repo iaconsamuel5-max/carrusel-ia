@@ -1,0 +1,29 @@
+"""Render del Short 2026-12-04. Uso: python3 render.py [t1 t2 ...] para cuadros fijos."""
+import subprocess, sys, os, numpy as np
+HERE=os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE,"..","..","plantillas","estilos"))
+from playwright.sync_api import sync_playwright
+import music
+D=30.0; FPS=30
+only=[float(a) for a in sys.argv[1:]]
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path="/usr/bin/google-chrome");pg=b.new_page(viewport={"width":1080,"height":1920})
+    pg.goto("file://"+HERE+"/short.html");pg.wait_for_function("window.isReady()");pg.wait_for_timeout(300)
+    if only:
+        for t in only:
+            pg.evaluate(f"draw({t})");pg.screenshot(path=f"/tmp/claude-0/-home-claude-carrusel-ia/40a3e59d-3475-52f0-84bd-6bf8e82da549/scratchpad/prev_{t}.jpg",type="jpeg",quality=80)
+        b.close();sys.exit()
+    ff=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-framerate",str(FPS),"-c:v","mjpeg","-i","-","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p","/tmp/claude-0/-home-claude-carrusel-ia/40a3e59d-3475-52f0-84bd-6bf8e82da549/scratchpad/v.mp4"],stdin=subprocess.PIPE)
+    for i in range(int(D*FPS)):
+        pg.evaluate(f"draw({i/FPS})");ff.stdin.write(pg.screenshot(type="jpeg",quality=92))
+    b.close();ff.stdin.close();ff.wait()
+def pops(times,freq=880):
+    o=np.zeros(int(D*music.SR))
+    for t0 in times:
+        n=int(.12*music.SR);tt=np.arange(n)/music.SR
+        music.add(o,np.sin(2*np.pi*(freq+600*np.exp(-tt*40))*tt)*np.exp(-tt/.035),int(t0*music.SR))
+    return o
+sfx=pops([.1,1.8,4.2,6.2,9.2,10.3,11.0,12.6,14.2,15.3,16.6,17.6,19.6,21.4,22.2,25.4,26.2])
+music.write("/tmp/claude-0/-home-claude-carrusel-ia/40a3e59d-3475-52f0-84bd-6bf8e82da549/scratchpad/a.wav",music.mix(D,"corporate",sfx=sfx,music_vol=.5,sfx_vol=.5))
+subprocess.run(["ffmpeg","-y","-loglevel","error","-i","/tmp/claude-0/-home-claude-carrusel-ia/40a3e59d-3475-52f0-84bd-6bf8e82da549/scratchpad/v.mp4","-i","/tmp/claude-0/-home-claude-carrusel-ia/40a3e59d-3475-52f0-84bd-6bf8e82da549/scratchpad/a.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",os.path.join(HERE,"short.mp4")],check=True)
+print("ok")

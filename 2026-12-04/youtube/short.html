@@ -1,0 +1,139 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bang;src:url(node_modules/@fontsource/bangers/files/bangers-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:700;src:url(node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+html,body{margin:0;overflow:hidden;width:1080px;height:1920px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div style="position:absolute;opacity:0;font-family:Bang">a<span style="font-family:Inter;font-weight:900">b</span><span style="font-family:Inter;font-weight:800">c</span><span style="font-family:Kalam;font-weight:700">d</span></div>
+<script>
+// Short "Google Fotos te arma el video de diciembre: solo descríbelo" · IA con Samuel · 2026-12-04
+const c=document.getElementById('c'),x=c.getContext('2d');
+const BG='#0E3B3A',GO='#FFD24D',RED='#E8423A',INK='#141414',CR='#FFF8E7',GR='#3DDC97',SKY='#9AD8FF',PK='#FF7AB6',OR='#FF9F43';
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=cl(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const back=t=>{t=cl(t);const s=1.7;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+const win=(t,a,b,f=.25)=>cl((t-a)/f)*cl((b-t)/f);
+const IM={};let ready=0;
+['m_wow','m_point','m_thumbs'].forEach(n=>{const i=new Image();i.onload=()=>{ready++};i.src=n+'.svg';IM[n]=i;});
+window.isReady=()=>ready===3&&document.fonts.status==='loaded';
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r);}
+function T(s,X,Y,size,col,font='Bang',sw=12,al='center',stroke=INK){
+  x.font=(font==='Bang'?'':font==='Kalam'?'700 ':'900 ')+size+'px '+font;x.textAlign=al;x.textBaseline='middle';
+  if(sw>0){x.lineJoin='round';x.lineWidth=sw;x.strokeStyle=stroke;x.strokeText(s,X,Y);}x.fillStyle=col;x.fillText(s,X,Y);}
+function E(s,X,Y,size){x.font=size+'px Noto Color Emoji';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#000';x.fillText(s,X,Y);}
+function card(X,Y,w,h,fill=CR,r=26){x.fillStyle='rgba(0,0,0,.35)';rr(X+12,Y+12,w,h,r);x.fill();x.fillStyle=fill;rr(X,Y,w,h,r);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();}
+function mascot(name,X,Y,s,rot=0){const i=IM[name];if(!i||!i.complete)return;x.save();x.translate(X,Y);x.rotate(rot);x.drawImage(i,-300*s,-390*s,600*s,782*s);x.restore();}
+// luces de navidad + estrellitas
+function bg(t){
+  x.fillStyle=BG;x.fillRect(0,0,1080,1920);
+  for(let i=0;i<40;i++){const sx=(i*233)%1080,sy=(i*419)%1920;x.globalAlpha*=1;x.fillStyle='rgba(255,248,231,'+(.15+.15*Math.sin(t*3+i))+')';x.beginPath();x.arc(sx,sy,3+(i%3),0,7);x.fill();}
+  x.strokeStyle='#0A2524';x.lineWidth=5;x.beginPath();x.moveTo(0,40);for(let X=0;X<=1080;X+=20)x.lineTo(X,40+Math.sin(X/170)*26+26);x.stroke();
+  const cols=[RED,GO,GR,SKY,PK];
+  for(let i=0;i<12;i++){const X=45+i*90,Y=66+Math.sin(X/170)*26+18,on=(Math.floor(t*4)+i)%3!==0;
+    x.fillStyle=on?cols[i%5]:'#3A4A49';x.beginPath();x.ellipse(X,Y,13,19,0,0,7);x.fill();if(on){x.save();x.globalAlpha*=.3;x.beginPath();x.arc(X,Y,32,0,7);x.fill();x.restore();}}
+}
+// foto tipo polaroid con escenas dibujadas (no son fotos reales)
+const SC=[['🎄',SKY],['🍲',OR],['🎆','#3B2E7E'],['🏖️',SKY],['🎁',PK],['🕯️','#5B3A8C'],['⚽',GR],['🎂',GO],['🐶','#C9E7B8']];
+function polaroid(X,Y,s,rot,k){const [e,col]=SC[k%SC.length];x.save();x.translate(X,Y);x.rotate(rot);x.scale(s,s);
+  x.fillStyle='rgba(0,0,0,.35)';x.fillRect(-92,-100,200,236);x.fillStyle='#fff';x.fillRect(-100,-110,200,236);x.lineWidth=6;x.strokeStyle=INK;x.strokeRect(-100,-110,200,236);
+  x.fillStyle=col;x.fillRect(-84,-94,168,160);E(e,0,-14,96);x.restore();}
+function phone(X,Y,s,scr){x.save();x.translate(X,Y);x.scale(s,s);x.fillStyle='rgba(0,0,0,.35)';rr(-188,-378,400,780,56);x.fill();x.fillStyle='#0D1418';rr(-200,-390,400,780,56);x.fill();x.lineWidth=10;x.strokeStyle=INK;x.stroke();x.fillStyle=scr||'#F4F4F6';rr(-178,-360,356,720,38);x.fill();x.restore();}
+function step(n,t0,t){const a=back((t-t0)/.4);if(a<=0)return;x.save();x.translate(120,330);x.scale(a,a);x.fillStyle=GO;x.beginPath();x.arc(0,0,70,0,7);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();T(n,0,6,90,INK,'Bang',0);x.restore();}
+function typed(s,t,t0,cps=30){return s.slice(0,Math.max(0,Math.floor((t-t0)*cps)));}
+// línea de tiempo con clips que se acomodan al ritmo
+function timeline(X,Y,w,t,t0,beat){const p=back((t-t0)/.4);if(p<=0)return;x.save();x.translate(X,Y);x.scale(p,p);
+  card(-w/2,-110,w,220,'#1C2B2B',28);
+  const n=6,bw=(w-80)/n;
+  for(let i=0;i<n;i++){const k=ease((t-t0-.3-i*.18)/.35);const bx=-w/2+40+i*bw,off=(1-k)*(i%2?-160:160);
+    const [e,col]=SC[(i+2)%SC.length];x.fillStyle=col;rr(bx+4,-80+off,bw-8,90,12);x.fill();x.lineWidth=5;x.strokeStyle=INK;x.stroke();E(e,bx+bw/2,-35+off,46);}
+  // onda de la canción con golpes de ritmo
+  for(let i=0;i<40;i++){const bx=-w/2+40+i*(w-80)/40,hh=10+Math.abs(Math.sin(i*1.7+t*beat))*26;x.fillStyle=GO;rr(bx,58-hh/2,(w-80)/40-6,hh,4);x.fill();}
+  const ph=((t-t0)*.25)%1;x.fillStyle=RED;x.fillRect(-w/2+40+ph*(w-80),-100,6,200);
+  x.restore();}
+window.draw=function(t){
+  bg(t);
+  // ---------- 0–4.2 GANCHO ----------
+  if(t<4.4){
+    const a=win(t,-1,4.2,.2);x.globalAlpha=a;const sh=Math.sin(t*40)*(t<1.2?7:2);
+    T('¿TODAS LAS FOTOS',540+sh,230,112,GO,'Bang',16);T('DE DICIEMBRE...',540-sh,350,112,GO,'Bang',16);
+    for(let i=0;i<9;i++){const p=back((t-i*.08)/.35);if(p<=0)continue;const X=200+(i%3)*340+Math.sin(t*2+i)*10,Y=640+Math.floor(i/3)*300+Math.cos(t*2+i)*8;
+      polaroid(X,Y,p*1.15,Math.sin(i*2.3)*.25+Math.sin(t*3+i)*.03,i);}
+    T('...Y NINGÚN VIDEO?',540,1530,100,CR,'Bang',14);
+    const p2=back((t-1.8)/.4);x.save();x.translate(540,1710);x.scale(p2,p2);card(-420,-75,840,150,GO,30);T('Google Fotos te lo arma',0,4,54,INK,'Inter',0);x.restore();
+    x.globalAlpha=1;
+  }
+  // ---------- 4.2–9 QUÉ ES ----------
+  if(t>4.0&&t<9.2){
+    const a=win(t,4.2,9.0,.25);x.globalAlpha=a;
+    T('NUEVO:',540,200,100,CR,'Bang',14);T('"VIDEO MAKER"',540,320,120,GO,'Bang',16);
+    T('Google Fotos · 1 de diciembre de 2026',540,430,42,CR,'Inter',0);
+    // fotos que vuelan hacia la línea de tiempo
+    for(let i=0;i<6;i++){const k=ease((t-4.6-i*.15)/.6);if(k>=1)continue;polaroid(200+i*136,620+k*380,.75*(1-k*.6),Math.sin(i)*.3*(1-k),i);}
+    timeline(540,1060,900,t,5.2,6);
+    T('ilustración',880,1230,38,CR,'Kalam',0);
+    const q=back((t-6.2)/.4);x.save();x.translate(540,1420);x.scale(q,q);card(-440,-70,880,140,CR,30);T('Busca tus fotos y videos',0,-18,46,INK,'Inter',0);T('y los pega al ritmo de la canción',0,36,40,INK,'Inter',0);x.restore();
+    mascot('m_wow',540,1720,.36);
+    x.globalAlpha=1;
+  }
+  // ---------- 9–21 TUTORIAL ----------
+  if(t>8.8&&t<21.2){
+    const a=win(t,9.0,21.0,.25);x.globalAlpha=a;
+    T('CÓMO HACERLO',600,170,100,GO,'Bang',14);
+    let s=1;if(t>12.6)s=2;if(t>16.6)s=3;
+    step(String(s),s==1?9.2:s==2?12.6:16.6,t);
+    T(['Abre Google Fotos','Describe tu video','Plantilla y canción'][s-1],620,330,58,CR,'Inter',0);
+    if(s==1){
+      const p=back((t-9.3)/.45);x.save();x.translate(540,960);x.scale(p,p);phone(0,0,1.15);
+      // pantalla de la app (ilustración)
+      for(let i=0;i<9;i++){const [e,col]=SC[i];x.fillStyle=col;rr(-160+(i%3)*110,-320+Math.floor(i/3)*110,100,100,12);x.fill();E(e,-110+(i%3)*110,-270+Math.floor(i/3)*110,48);}
+      x.fillStyle='#fff';rr(-178,250,356,110,0);x.fill();
+      [['Fotos',-125],['Colecciones',-5],['Crear',122]].forEach(([l,X],i)=>{const hl=i==2&&t>10.3;
+        if(hl){x.fillStyle=GO;rr(X-50,268,100,64,30);x.fill();}T(l,X,300,21,INK,'Inter',0);});
+      if(t>11.0){const q=back((t-11.0)/.4);x.save();x.translate(0,90);x.scale(q,q);card(-150,-50,300,100,'#fff',22);T('🎬 Video maker',0,2,32,INK,'Inter',0);x.restore();}
+      x.restore();
+      if(t>10.3){const k=ease((t-10.3)/.5);x.save();x.translate(760-k*60,1450-k*130);E('👆',0,0,110);x.restore();}
+      T('Toca "Crear" → "Video maker"',540,1640,52,GO,'Inter',0);
+      T('ilustración',540,1720,38,CR,'Kalam',0);
+    }
+    if(s==2){
+      card(80,470,920,300,'#fff',34);T('Escribe lo que quieres:',130,530,40,'#1B7A4B','Inter',0,'left');
+      const P='"La novena con la familia"';T(typed(P,t,12.9,22),130,640,62,INK,'Inter',0,'left');
+      if(t>14.2){for(let i=0;i<6;i++){const p=back((t-14.2-i*.15)/.35);if(p<=0)continue;polaroid(230+(i%3)*310,960+Math.floor(i/3)*290,p*1.0,Math.sin(i*1.9)*.12,[0,1,5,7,4,2][i]);}}
+      if(t>15.3){const q=back((t-15.3)/.4);x.save();x.translate(540,1600);x.scale(q,q);card(-430,-70,860,140,GO,30);T('Te sugiere las fotos y videos',0,4,48,INK,'Inter',0);x.restore();}
+    }
+    if(s==3){
+      const ch=[['✨ Navidad',RED],['🎞️ Retro',OR],['🌈 Alegre',PK]];
+      ch.forEach(([l,col],i)=>{const p=back((t-16.8-i*.2)/.35);if(p<=0)return;x.save();x.translate(220+i*320,520);x.scale(p,p);card(-145,-60,290,120,i==0&&t>17.8?GO:CR,60);T(l,0,4,40,INK,'Inter',0);x.restore();});
+      T('filtros + letras + música',540,650,44,CR,'Inter',0);
+      const q=back((t-17.6)/.4);x.save();x.translate(540,800);x.scale(q,q);card(-330,-65,660,130,'#fff',30);E('🎵',-260,0,64);T('Elige la canción',30,4,48,INK,'Inter',0);x.restore();
+      timeline(540,1110,900,t,18.2,t>19.6?10:6);
+      if(t>19.6){const k=back((t-19.6)/.4);x.save();x.translate(540,1400);x.scale(k,k);card(-450,-90,900,180,CR,30);T('¿Cambias la canción?',0,-30,48,INK,'Inter',0);T('Los cortes se reajustan solos',0,36,46,'#1B7A4B','Inter',0);x.restore();}
+      T('ilustración',540,1580,38,CR,'Kalam',0);
+    }
+    x.globalAlpha=1;
+  }
+  // ---------- 21–25.4 TRUCOS ----------
+  if(t>20.8&&t<25.6){
+    const a=win(t,21.0,25.4,.25);x.globalAlpha=a;
+    T('DOS TRUCOS',540,230,130,GO,'Bang',14);
+    const it=[['🗂️','¿Ya tienes un Recuerdo?','Ábrelo y toca "Editar"'],['🔄','¿No te aparece todavía?','Actualiza la app y espera unos días']];
+    it.forEach(([e,l,l2],i)=>{const q=back((t-21.4-i*.8)/.4);if(q<=0)return;x.save();x.translate(540,620+i*330);x.scale(q,q);card(-470,-130,940,260,CR,30);E(e,-370,0,90);
+      T(l,-280,-38,48,INK,'Inter',0,'left');T(l2,-280,36,42,'#1B7A4B','Inter',0,'left');x.restore();});
+    T('Google no dijo en qué países llega primero',540,1330,40,CR,'Inter',0);
+    mascot('m_thumbs',540,1640,.42);
+    x.globalAlpha=1;
+  }
+  // ---------- 25.4–30 CIERRE ----------
+  if(t>25.2){
+    const a=cl((t-25.4)/.25);x.globalAlpha=a;
+    T('EL VIDEO DE',540,230,120,CR,'Bang',14);T('LA FAMILIA, LISTO',540,360,120,GO,'Bang',16);
+    for(let i=0;i<5;i++){polaroid(160+i*190,760+Math.sin(t*3+i)*14,.95,Math.sin(i*2.1)*.18,[0,7,4,1,5][i]);}
+    const b=ease((t-26.2)/.5);x.globalAlpha=a*b;
+    card(70,1160,940,220,GO,34);T('Envíaselo a quien tiene',540,1232,56,INK,'Inter',0);T('todas las fotos de la familia 📸',540,1310,52,INK,'Inter',0);
+    T('IA con Samuel',540,1600,110,GR,'Bang',14);
+    x.globalAlpha=1;
+  }
+};
+</script></body></html>
