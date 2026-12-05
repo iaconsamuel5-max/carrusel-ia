@@ -21,3 +21,10 @@ COLA 2026-12-12 | taller3d | Taller 3D #2: Así cavita una bomba (serie aparte) 
 COLA 2026-12-17 | datos | Datos en campo #2 – La bomba avisó 60 horas antes (datos reales Kaggle pump sensor; serie aparte) | archivos: linkedin/cola/datos_2/
 COLA 2026-12-15 | taller3d | Taller 3D #3: Un contactor por dentro (serie aparte) | archivos: linkedin/cola/taller3d_3/
 COLA 2026-12-13 | ficha | Ficha de campo #15: Se va la luz: ¿dónde queda el cilindro? (neumática + PLC; 5/2 biestable vs monoestable ante corte, F = P×A a 6 bar) | archivos: linkedin/cola/ficha15/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-09 | ficha | Ficha de campo #16: ¿Tarjeta dañada? Revisa en este orden (electrónica; multímetro, ESR, vida de condensadores vs °C) | archivos: linkedin/cola/ficha16/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-11 | ficha | Ficha de campo #17: Un borne flojo es un bombillo encerrado (tableros; termografía NETA, pinza 100 A, P=I²R) | archivos: linkedin/cola/ficha17/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-14 | ficha | Ficha de campo #18: Tu torre bota agua por la purga (torres de enfriamiento; conductímetro, ciclos vs reposición) | archivos: linkedin/cola/ficha18/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-16 | ficha | Ficha de campo #19: Agua helada "por si acaso" sale cara (chiller; R-134a CoolProp, kW vs setpoint) | archivos: linkedin/cola/ficha19/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-18 | ficha | Ficha de campo #20: 1 mm de incrustación te quita la mitad (intercambiadores; U vs espesor) | archivos: linkedin/cola/ficha20/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-20 | ficha | Ficha de campo #21: ¿Por qué 500 kV? Por las pérdidas (transmisión; 115/230/500 kV) | archivos: linkedin/cola/ficha21/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-21 | ficha | Ficha de campo #22: Aguanta la corriente… no la distancia (cables y calibres; NTC 2050 310.16, caída de tensión) | archivos: linkedin/cola/ficha22/ (aprobada por Samuel 2026-12-05)
