@@ -297,3 +297,5 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 - TEMAS NUEVOS (Samuel 2026-12-05): incluir NEUMÁTICA e HIDRÁULICA en las fichas (cilindros, válvulas 5/2 y 5/3, FRL, cálculo de fuerza y consumo de aire, bombas y válvulas hidráulicas, acumuladores, fugas y costo del aire comprimido). Ejemplo aprobado de estilo: linkedin/cola/ficha15.py (neumática + PLC).
 
 - FORMATO DE FICHAS (Samuel 2026-12-05): usar linkedin/cola/fichalib.py. Toda ficha nueva: (1) lecturas en la PANTALLA de un instrumento (multimetro, pinza, manometro, conductimetro, camara termica...); (2) una GRAFICA de la variable medida (tendencia o curva con punto que se mueve); (3) repaso guiado de 13 a 18 s (ya incluido en la plantilla). Ejemplos aprobados: ficha15.py a ficha22.py.
+
+- TEMAS NUEVOS (Samuel 2026-12-05): energía solar (inversores híbridos, paneles, baterías), energía eólica, "fórmulas que se usan" (aplicaciones matemáticas en sistemas industriales) y "cómo elegir instrumentos de medición según el proceso". Ejemplos: ficha23 a ficha26.
