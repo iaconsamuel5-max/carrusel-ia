@@ -28,3 +28,7 @@ COLA 2026-12-16 | ficha | Ficha de campo #19: Agua helada "por si acaso" sale ca
 COLA 2026-12-18 | ficha | Ficha de campo #20: 1 mm de incrustación te quita la mitad (intercambiadores; U vs espesor) | archivos: linkedin/cola/ficha20/ (aprobada por Samuel 2026-12-05)
 COLA 2026-12-20 | ficha | Ficha de campo #21: ¿Por qué 500 kV? Por las pérdidas (transmisión; 115/230/500 kV) | archivos: linkedin/cola/ficha21/ (aprobada por Samuel 2026-12-05)
 COLA 2026-12-21 | ficha | Ficha de campo #22: Aguanta la corriente… no la distancia (cables y calibres; NTC 2050 310.16, caída de tensión) | archivos: linkedin/cola/ficha22/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-23 | ficha | Ficha de campo #23: ¿SUB o SBU? El modo decide quién paga la noche (solar; inversor híbrido, SOC 24 h) | archivos: linkedin/cola/ficha23/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-25 | ficha | Ficha de campo #24: Doble viento = 8 veces la energía (eólica; anemómetro, P vs v³, Betz) | archivos: linkedin/cola/ficha24/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-27 | ficha | Ficha de campo #25: La fórmula que pone techo al chiller (fórmulas; COP de Carnot con manómetros) | archivos: linkedin/cola/ficha25/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-28 | ficha | Ficha de campo #26: ¿Magnético para diésel? No va a medir (instrumentos; conductividad vs mínimo 5 µS/cm) | archivos: linkedin/cola/ficha26/ (aprobada por Samuel 2026-12-05)
