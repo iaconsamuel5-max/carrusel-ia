@@ -1,0 +1,132 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bang;src:url(node_modules/@fontsource/bangers/files/bangers-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:700;src:url(node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+html,body{margin:0;overflow:hidden;width:1080px;height:1920px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div style="position:absolute;opacity:0;font-family:Bang">a<span style="font-family:Inter;font-weight:900">b</span><span style="font-family:Inter;font-weight:800">c</span><span style="font-family:Kalam;font-weight:700">d</span></div>
+<script>
+// Short "Gemini Tasks ya es gratis: ponle tareas que hace solo" · IA con Samuel · 2026-12-05
+const c=document.getElementById('c'),x=c.getContext('2d');
+const BG='#1B1F4B',GO='#FFD24D',RED='#E8423A',INK='#141414',CR='#FFF8E7',GR='#3DDC97',SKY='#8AB4FF',PK='#FF7AB6',VI='#B388FF';
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=cl(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const back=t=>{t=cl(t);const s=1.7;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+const win=(t,a,b,f=.25)=>cl((t-a)/f)*cl((b-t)/f);
+const IM={};let ready=0;
+['m_wow','m_point','m_thumbs'].forEach(n=>{const i=new Image();i.onload=()=>{ready++};i.src=n+'.svg';IM[n]=i;});
+window.isReady=()=>ready===3&&document.fonts.status==='loaded';
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r);}
+function T(s,X,Y,size,col,font='Bang',sw=12,al='center',stroke=INK){
+  x.font=(font==='Bang'?'':font==='Kalam'?'700 ':'900 ')+size+'px '+font;x.textAlign=al;x.textBaseline='middle';
+  if(sw>0){x.lineJoin='round';x.lineWidth=sw;x.strokeStyle=stroke;x.strokeText(s,X,Y);}x.fillStyle=col;x.fillText(s,X,Y);}
+function E(s,X,Y,size){x.font=size+'px Noto Color Emoji';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#000';x.fillText(s,X,Y);}
+function card(X,Y,w,h,fill=CR,r=26){x.fillStyle='rgba(0,0,0,.35)';rr(X+12,Y+12,w,h,r);x.fill();x.fillStyle=fill;rr(X,Y,w,h,r);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();}
+function mascot(name,X,Y,s,rot=0){const i=IM[name];if(!i||!i.complete)return;x.save();x.translate(X,Y);x.rotate(rot);x.drawImage(i,-300*s,-390*s,600*s,782*s);x.restore();}
+function bg(t){
+  const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,BG);g.addColorStop(1,'#2C1B4B');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+  for(let i=0;i<46;i++){const sx=(i*233)%1080,sy=(i*419)%1920;x.fillStyle='rgba(179,136,255,'+(.12+.14*Math.sin(t*3+i))+')';
+    x.save();x.translate(sx,sy);x.rotate(Math.PI/4);x.fillRect(-4,-4,8+(i%3)*3,8+(i%3)*3);x.restore();}
+}
+// destello tipo "chispa" de Gemini (dibujo propio, no logotipo)
+function spark(X,Y,s,rot,col=VI){x.save();x.translate(X,Y);x.rotate(rot);x.scale(s,s);x.fillStyle=col;x.beginPath();
+  x.moveTo(0,-60);x.quadraticCurveTo(8,-8,60,0);x.quadraticCurveTo(8,8,0,60);x.quadraticCurveTo(-8,8,-60,0);x.quadraticCurveTo(-8,-8,0,-60);x.fill();x.lineWidth=5;x.strokeStyle=INK;x.stroke();x.restore();}
+function phone(X,Y,s,scr){x.save();x.translate(X,Y);x.scale(s,s);x.fillStyle='rgba(0,0,0,.35)';rr(-188,-378,400,780,56);x.fill();x.fillStyle='#0D1418';rr(-200,-390,400,780,56);x.fill();x.lineWidth=10;x.strokeStyle=INK;x.stroke();x.fillStyle=scr||'#F4F4F6';rr(-178,-360,356,720,38);x.fill();x.restore();}
+function step(n,t0,t){const a=back((t-t0)/.4);if(a<=0)return;x.save();x.translate(120,330);x.scale(a,a);x.fillStyle=GO;x.beginPath();x.arc(0,0,70,0,7);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();T(n,0,6,90,INK,'Bang',0);x.restore();}
+function typed(s,t,t0,cps=30){return s.slice(0,Math.max(0,Math.floor((t-t0)*cps)));}
+function notif(Y,t0,t,e,l1,l2){const p=back((t-t0)/.4);if(p<=0)return;x.save();x.translate(540,Y);x.scale(p,p);card(-440,-80,880,160,'#fff',30);E(e,-360,0,70);
+  T(l1,-290,-26,40,INK,'Inter',0,'left');T(l2,-290,30,36,'#5B3FB5','Inter',0,'left');x.restore();}
+window.draw=function(t){
+  bg(t);
+  // ---------- 0–4.2 GANCHO ----------
+  if(t<4.4){
+    const a=win(t,-1,4.2,.2);x.globalAlpha=a;const sh=Math.sin(t*40)*(t<1.2?7:2);
+    T('¿500 CORREOS',540+sh,230,120,GO,'Bang',16);T('SIN LEER?',540-sh,360,120,GO,'Bang',16);
+    // sobres que caen y se amontonan
+    for(let i=0;i<14;i++){const k=ease((t-i*.1)/.5);if(k<=0)continue;const X=200+(i%5)*170+Math.sin(i*3)*30,Y=-100+k*(1150-Math.floor(i/5)*150);
+      x.save();x.translate(X,Y);x.rotate(Math.sin(i*1.7)*.4+Math.sin(t*6+i)*.05);E('📧',0,0,130);x.restore();}
+    mascot('m_wow',820,1020,.4,.08);
+    const p2=back((t-1.6)/.4);x.save();x.translate(540,1500);x.scale(p2,p2);card(-440,-90,880,180,GO,30);
+      T('Gemini lo revisa por ti',0,-26,58,INK,'Inter',0);T('y ahora es GRATIS',0,44,54,'#5B3FB5','Inter',0);x.restore();
+    x.globalAlpha=1;
+  }
+  // ---------- 4.2–9 QUÉ ES ----------
+  if(t>4.0&&t<9.2){
+    const a=win(t,4.2,9.0,.25);x.globalAlpha=a;
+    T('NUEVO GRATIS:',540,200,100,CR,'Bang',14);T('GEMINI TASKS',540,330,140,GO,'Bang',18);
+    T('Google lo anunció el 2 de diciembre de 2026',540,445,40,CR,'Inter',0);
+    // agente trabajando en segundo plano
+    const p=back((t-4.6)/.5);x.save();x.translate(540,780);x.scale(p,p);
+      x.fillStyle='rgba(179,136,255,.25)';x.beginPath();x.arc(0,0,230+Math.sin(t*4)*12,0,7);x.fill();
+      spark(0,0,2.2+Math.sin(t*3)*.1,t*.6,VI);
+      ['📧','🗂️','📄','✈️'].forEach((e,i)=>{const an=t*1.4+i*Math.PI/2;E(e,Math.cos(an)*270,Math.sin(an)*190,80);});
+    x.restore();
+    const q=back((t-5.6)/.4);x.save();x.translate(540,1170);x.scale(q,q);card(-450,-90,900,180,CR,30);
+      T('Le das una tarea y la hace',0,-26,50,INK,'Inter',0);T('sola, en segundo plano',0,38,50,'#5B3FB5','Inter',0);x.restore();
+    notif(1420,6.6,t,'🔔','Gemini: tarea lista ✅','Te avisa con una notificación');
+    T('190 países y territorios · Europa, por ahora no',540,1620,36,CR,'Inter',0);
+    T('ilustración',540,1690,36,CR,'Kalam',0);
+    x.globalAlpha=1;
+  }
+  // ---------- 9–21.2 TUTORIAL ----------
+  if(t>8.8&&t<21.4){
+    const a=win(t,9.0,21.2,.25);x.globalAlpha=a;
+    T('CÓMO USARLO',600,170,100,GO,'Bang',14);
+    let s=1;if(t>12.6)s=2;if(t>16.6)s=3;
+    step(String(s),s==1?9.2:s==2?12.6:16.6,t);
+    T(['Abre la app de Gemini','Escríbele la tarea','Te avisa cuando acaba'][s-1],620,330,56,CR,'Inter',0);
+    if(s==1){
+      const p=back((t-9.3)/.45);x.save();x.translate(540,980);x.scale(p,p);phone(0,0,1.15,'#FFFFFF');
+      spark(0,-160,.9,0,VI);T('¿En qué te ayudo?',0,-40,30,INK,'Inter',0);
+      // interruptor Chat / Task (ilustración)
+      const on=t>10.4;x.fillStyle='#ECE6FA';rr(-150,140,300,74,37);x.fill();x.lineWidth=5;x.strokeStyle=INK;x.stroke();
+      x.fillStyle=VI;rr(on?-2:-146,146,148,62,31);x.fill();
+      T('Chat',-75,178,30,on?'#666':INK,'Inter',0);T('Task',75,178,30,on?INK:'#666','Inter',0);
+      x.fillStyle='#F1F1F4';rr(-160,240,320,80,40);x.fill();T('Escribe aquí…',-120,281,24,'#888','Inter',0,'left');
+      x.restore();
+      if(t>10.0){const k=ease((t-10.0)/.5);x.save();x.translate(800-k*130,1450-k*190);E('👆',0,0,110);x.restore();}
+      T('Toca "Task", al lado de "Chat"',540,1640,50,GO,'Inter',0);
+      T('ilustración · en español el nombre puede variar',540,1720,34,CR,'Kalam',0);
+    }
+    if(s==2){
+      card(70,470,940,420,'#fff',34);T('Ejemplo de tarea:',120,530,40,'#5B3FB5','Inter',0,'left');
+      const L=['"Cada lunes a las 7 a. m.','revisa mi correo y dame','una lista de lo urgente"'];
+      L.forEach((l,i)=>T(typed(l,t,12.9+i*1.0,26),120,620+i*82,52,INK,'Inter',0,'left'));
+      const q=back((t-15.4)/.4);x.save();x.translate(540,1080);x.scale(q,q);card(-440,-70,880,140,GO,30);T('🔁 Puedes dejarla programada',0,4,46,INK,'Inter',0);x.restore();
+      mascot('m_point',540,1500,.42);
+    }
+    if(s==3){
+      notif(560,16.8,t,'📋','Lunes 7:00 a. m.','3 correos urgentes para hoy');
+      notif(790,17.6,t,'🎄','Novena del 16 al 24','Eventos creados en tu calendario');
+      notif(1020,18.4,t,'✈️','Precio del vuelo bajó','Está dentro de tu presupuesto');
+      const q=back((t-19.4)/.4);x.save();x.translate(540,1300);x.scale(q,q);card(-450,-90,900,180,CR,30);
+        T('En las tareas programadas',0,-28,46,INK,'Inter',0);T('pausas o reanudas tus tareas',0,36,44,'#5B3FB5','Inter',0);x.restore();
+      T('ejemplos · ilustración',540,1500,36,CR,'Kalam',0);
+    }
+    x.globalAlpha=1;
+  }
+  // ---------- 21.2–25.4 OJO ----------
+  if(t>21.0&&t<25.6){
+    const a=win(t,21.2,25.4,.25);x.globalAlpha=a;
+    T('ANTES DE USARLO',540,230,120,GO,'Bang',14);
+    const it=[['🔢','Hasta 15 tareas a la vez','en el plan gratis'],['🔐','Tú decides qué apps conecta','y te pide confirmar antes de comprar'],['⏳','¿No te aparece?','Actualiza la app: llega por fases']];
+    it.forEach(([e,l,l2],i)=>{const q=back((t-21.4-i*.7)/.4);if(q<=0)return;x.save();x.translate(540,560+i*290);x.scale(q,q);card(-480,-115,960,230,CR,30);E(e,-385,0,86);
+      T(l,-300,-34,46,INK,'Inter',0,'left');T(l2,-300,34,36,'#5B3FB5','Inter',0,'left');x.restore();});
+    mascot('m_thumbs',540,1600,.36);
+    x.globalAlpha=1;
+  }
+  // ---------- 25.4–29 CIERRE ----------
+  if(t>25.2){
+    const a=cl((t-25.4)/.25);x.globalAlpha=a;
+    T('UN ASISTENTE',540,230,130,CR,'Bang',14);T('QUE TRABAJA SOLO',540,370,120,GO,'Bang',16);
+    spark(540,720,2.0+Math.sin(t*4)*.12,t*.8,VI);
+    ['📧','🗂️','✈️','📄'].forEach((e,i)=>{const an=t*1.6+i*Math.PI/2;E(e,540+Math.cos(an)*260,720+Math.sin(an)*170,78);});
+    const b=ease((t-26.0)/.5);x.globalAlpha=a*b;
+    card(70,1080,940,220,GO,34);T('Envíaselo a quien vive',540,1152,56,INK,'Inter',0);T('ahogado en correos 📧',540,1230,56,INK,'Inter',0);
+    T('IA con Samuel',540,1560,110,GR,'Bang',14);
+    x.globalAlpha=1;
+  }
+};
+</script></body></html>
