@@ -293,3 +293,5 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 - Si no hay pieza en cola para un martes, jueves o sábado, la tarea diaria crea una nueva de la serie que toque (o, si no logra un dato real verificable, publica una ficha normal y lo explica en el correo).
 
 - THREADS (Samuel 2026-12-01): la frase del día también va a Threads @telomandoasi como imagen (threads.jpg, cuadro final 1080×1350) + texto (frase + pregunta corta, máx. 500 caracteres). Automático si el conector threads está conectado; si no, en el correo para pegar a mano.
+
+- TEMAS NUEVOS (Samuel 2026-12-05): incluir NEUMÁTICA e HIDRÁULICA en las fichas (cilindros, válvulas 5/2 y 5/3, FRL, cálculo de fuerza y consumo de aire, bombas y válvulas hidráulicas, acumuladores, fugas y costo del aire comprimido). Ejemplo aprobado de estilo: linkedin/cola/ficha15.py (neumática + PLC).
