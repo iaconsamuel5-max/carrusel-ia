@@ -10,6 +10,60 @@ from gen import BASE
 import music, numpy as np
 
 COMMON_JS = r'''
+// Grafica de tendencia
+function chart(o){const {X,Y,W,H}=o,px=X+46,py=Y+26,pw=W-60,ph=H-50;
+ rr(X,Y,W,H,12,'#FFFDF7',1);T(o.title,X+W/2,Y+19,'700 15px Inter','#2F6DB5');
+ const sx=v=>px+(v-o.xmin)/(o.xmax-o.xmin)*pw,sy=v=>py+ph-(v-o.ymin)/(o.ymax-o.ymin)*ph;
+ (o.bands||[]).forEach(b=>{x.fillStyle=b.col;x.fillRect(px,sy(b.y2),pw,sy(b.y1)-sy(b.y2))});
+ x.strokeStyle='#ccc';x.lineWidth=1;x.font='600 11px Inter';x.fillStyle='#555';
+ o.yt.forEach(v=>{x.beginPath();x.moveTo(px,sy(v));x.lineTo(px+pw,sy(v));x.stroke();x.textAlign='right';x.fillText(String(v).replace('.',','),px-4,sy(v)+4)});
+ (o.xt||[]).forEach(v=>{x.textAlign='center';x.fillText(String(v)+(o.xu||''),sx(v),py+ph+14)});x.textAlign='center';
+ x.strokeStyle='#1E1E1E';x.lineWidth=2;x.beginPath();x.moveTo(px,py);x.lineTo(px,py+ph);x.lineTo(px+pw,py+ph);x.stroke();
+ if(o.xlabel)T(o.xlabel,px+pw/2,Y+H-4,'600 11px Inter','#555');x.save();x.translate(X+12,py+ph/2);x.rotate(-Math.PI/2);T(o.ylabel,0,0,'600 11px Inter','#555');x.restore();
+ (o.hl||[]).forEach(h=>{x.setLineDash([7,5]);x.strokeStyle=h.col;x.lineWidth=2.5;x.beginPath();x.moveTo(px,sy(h.y));x.lineTo(px+pw,sy(h.y));x.stroke();x.setLineDash([]);T(h.lab,px+6,sy(h.y)-5,'700 12px Inter',h.col,'left')});
+ o.series.forEach(se=>{if(se.pts.length<2)return;x.strokeStyle=se.col;x.lineWidth=se.w||4;x.beginPath();se.pts.forEach((q,i)=>{const a=sx(q[0]),b=sy(q[1]);i?x.lineTo(a,b):x.moveTo(a,b)});x.stroke();
+  const l=se.pts[se.pts.length-1];if(se.dot){x.fillStyle=se.col;x.beginPath();x.arc(sx(l[0]),sy(l[1]),6,0,7);x.fill()}if(se.lab)T(se.lab,sx(l[0])+(se.lx||8),sy(l[1])+(se.ly||4),'700 13px Inter',se.col,'left')});
+ return {sx,sy}}
+
+// Instrumentos de campo
+function lcd(X,Y,W,H,val,unit,col){rr(X,Y,W,H,6,'#C9D6C3',0);x.lineWidth=3;x.strokeStyle='#1E1E1E';x.strokeRect(X,Y,W,H);
+ let fs=Math.round(H*0.6);const uf=Math.round(H*0.3);x.font='700 '+uf+'px Inter';const uw=unit?x.measureText(unit).width+4:0;
+ do{x.font='700 '+fs+'px Inter';fs--}while(x.measureText(val).width>W-12-uw&&fs>8);
+ x.fillStyle=col||'#1E1E1E';x.textAlign='right';x.fillText(val,X+W-6-uw,Y+H*0.72);
+ if(unit){x.font='700 '+uf+'px Inter';x.fillText(unit,X+W-5,Y+H*0.72)}x.textAlign='center'}
+function multimetro(X,Y,val,unit,mode,col,leads){x.save();
+ if(leads){x.lineWidth=4;x.strokeStyle='#E63946';x.beginPath();x.moveTo(X+80,Y+187);x.quadraticCurveTo(X+80,Y+235,leads[0][0],leads[0][1]);x.stroke();
+  x.strokeStyle='#1E1E1E';x.beginPath();x.moveTo(X+30,Y+187);x.quadraticCurveTo(X+30,Y+240,leads[1][0],leads[1][1]);x.stroke()}
+ rr(X,Y,110,205,16,'#F2C230',1);rr(X+8,Y+8,94,189,10,'#2B2B2B',0);
+ lcd(X+14,Y+16,82,46,val,unit,col);
+ x.font='700 12px Inter';x.fillStyle='#FFE14D';x.fillText(mode,X+55,Y+80);
+ x.fillStyle='#555';x.beginPath();x.arc(X+55,Y+125,30,0,7);x.fill();x.strokeStyle='#ddd';x.lineWidth=3;x.stroke();
+ x.save();x.translate(X+55,Y+125);x.rotate(-0.6);x.fillStyle='#ddd';x.fillRect(-3,-28,6,24);x.restore();
+ [[X+30,'#1E1E1E'],[X+55,'#555'],[X+80,'#E63946']].forEach(([cx,c])=>{x.fillStyle=c;x.beginPath();x.arc(cx,Y+180,7,0,7);x.fill()});x.restore()}
+function pinza(X0,Y0,val,unit,col,sc){ // X0,Y0 = centro de la mordaza
+ sc=sc||1;x.save();x.translate(X0,Y0);x.scale(sc,sc);const X=0,Y=0;
+ x.lineWidth=14;x.strokeStyle='#1E1E1E';x.beginPath();x.arc(X,Y,30,-1.25,4.4);x.stroke();
+ x.lineWidth=9;x.strokeStyle='#F28C28';x.beginPath();x.arc(X,Y,30,-1.25,4.4);x.stroke();
+ rr(X-48,Y+28,96,150,14,'#F28C28',1);rr(X-41,Y+36,82,134,9,'#2B2B2B',0);
+ lcd(X-37,Y+44,74,40,val,unit,col);x.font='700 11px Inter';x.fillStyle='#FFE14D';x.fillText('A ∿ PINZA',X,Y+98);
+ x.fillStyle='#555';x.beginPath();x.arc(X,Y+132,20,0,7);x.fill();x.strokeStyle='#ddd';x.lineWidth=2;x.stroke();x.restore()}
+
+// Repaso guiado 13,2 a 18 s
+const TOUR=[['tcard',13.3,14.6],['ttab',14.6,16.0],['tlec',16.0,17.0],['tprm',17.0,18.1]];
+function tour(tt){
+ const on=tt>13.2;
+ TOUR.forEach(([id,a,b])=>{const e=document.getElementById(id);if(!e)return;const act=tt>=a&&tt<b;
+  e.style.transition='none';e.style.transform=act?'scale(1.025)':'';e.style.boxShadow=act?'0 0 0 6px #FFE14D, 0 10px 30px rgba(0,0,0,.25)':'';
+  e.style.opacity=(on&&!act)?'0.45':'1';e.style.position='relative';e.style.zIndex=act?'5':'';e.style.background=(id=='tlec'&&act)?'#FFF6C7':(id=='tlec'?'':e.style.background)});
+ const cv=document.getElementById('c').parentElement;cv.style.opacity=on?'0.45':'1';
+ if(tt>=14.6&&tt<16.0){const i=Math.min(2,Math.floor((tt-14.6)/0.47));for(let j=0;j<3;j++){const r=document.getElementById('r'+j);if(r)r.className=j==i?'on':''}}
+ const sv=document.getElementById('tsave');if(sv){const b=tt>=17.0?1+0.08*Math.abs(Math.sin((tt-17)*6)):1;sv.style.transform='scale('+b+')';sv.style.color=tt>=17?'#FF6B2C':''}
+ let bn=document.getElementById('tbanner');
+ if(!bn){bn=document.createElement('div');bn.id='tbanner';bn.style.cssText='position:absolute;left:50%;top:330px;transform:translateX(-50%);background:#1E1E1E;color:#FFE14D;font-family:Marker;font-size:34px;padding:10px 28px;border-radius:14px;z-index:9;white-space:nowrap';document.body.appendChild(bn)}
+ const lab=[[13.2,'Repaso: lo que debes recordar ↓'],[14.6,'Los números clave ↓'],[16.0,'La lección ↓'],[17.0,'Pruébalo con tu IA ↓']].filter(z=>tt>=z[0]).pop();
+ bn.style.display=on?'block':'none';if(lab)bn.textContent=lab[1];
+}
+
 const c=document.getElementById('c'),x=c.getContext('2d');
 const ez=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
 const fmt=(v,d)=>v.toFixed(d).replace('.',',');
@@ -29,17 +83,17 @@ def ficha(num, tag, h1, sub, card_who, card_html, head, rows, note, leccion, pro
 <div style="font-family:Kalam;font-size:26px;margin-top:4px">{sub}</div>
 <div style="position:relative;margin-top:10px;border:5px solid #FF6B2C;border-radius:14px;background:#FFFDF7;padding:6px">
 <canvas id="c" width="866" height="420" style="display:block"></canvas></div>
-<div class="card" style="margin-top:12px;padding:12px 22px"><div class="who">{card_who}</div>
+<div id="tcard" class="card" style="margin-top:12px;padding:12px 22px"><div class="who">{card_who}</div>
 <p style="font-size:24px;line-height:1.3">{card_html}</p></div>
-<table style="width:100%;border-collapse:collapse;margin-top:12px;font-family:Kalam;font-size:23px;text-align:center;background:#FFFDF7">
+<table id="ttab" style="width:100%;border-collapse:collapse;margin-top:12px;font-family:Kalam;font-size:23px;text-align:center;background:#FFFDF7">
 <tr style="background:#1E1E1E;color:#FFE14D;font-family:Marker;font-size:19px">{ths}</tr>{trs}</table>
 <style>table td{{border:3px solid #FF6B2C;padding:0}} tr.on td{{background:#FFE14D;font-weight:700}}</style>
 <div style="font-family:Kalam;font-size:16px;margin-top:4px;color:#666">{note}</div>
-<div style="font-family:Kalam;font-size:24px;margin-top:8px;line-height:1.25"><b style="color:#FF6B2C">Lección:</b> {leccion}</div>
-<div class="card" style="margin-top:8px;padding:8px 22px;border-color:#2F6DB5"><div class="who">PROMPT IA (ChatGPT · Copilot · Gemini)</div>
+<div id="tlec" style="font-family:Kalam;font-size:24px;margin-top:8px;line-height:1.25;border-radius:12px;padding:0 6px"><b style="color:#FF6B2C">Lección:</b> {leccion}</div>
+<div id="tprm" class="card" style="margin-top:8px;padding:8px 22px;border-color:#2F6DB5"><div class="who">PROMPT IA (ChatGPT · Copilot · Gemini)</div>
 <p style="font-size:22px;line-height:1.25">"{prompt}"</p></div>
-<div style="position:absolute;left:0;right:0;bottom:-36px;display:flex;justify-content:space-between;font-family:Kalam;font-weight:700;font-size:27px"><span>Samuel Sánchez · <span style="color:#FF6B2C">IA con Samuel</span></span><span>Guárdala para el taller 📌</span></div>'''
-    JS = "<script>" + COMMON_JS + js + "</script>"
+<div style="position:absolute;left:0;right:0;bottom:-36px;display:flex;justify-content:space-between;font-family:Kalam;font-weight:700;font-size:27px"><span>Samuel Sánchez · <span style="color:#FF6B2C">IA con Samuel</span></span><span id="tsave" style="display:inline-block">Guárdala para el taller 📌</span></div>'''
+    JS = "<script>" + COMMON_JS + js + "\nconst _d=window.draw;window.draw=function(t){_d(t);tour(t)};</script>"
     static = [float(a) for a in sys.argv[1:]] or None
     asyncio.run(_render(num, out, body, JS, static, still))
 
