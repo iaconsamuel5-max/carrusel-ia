@@ -20,3 +20,4 @@ COLA 2026-12-10 | datos | Datos en campo #1 – Chiller encendido de noche (dato
 COLA 2026-12-12 | taller3d | Taller 3D #2: Así cavita una bomba (serie aparte) | archivos: linkedin/cola/taller3d_2/
 COLA 2026-12-17 | datos | Datos en campo #2 – La bomba avisó 60 horas antes (datos reales Kaggle pump sensor; serie aparte) | archivos: linkedin/cola/datos_2/
 COLA 2026-12-15 | taller3d | Taller 3D #3: Un contactor por dentro (serie aparte) | archivos: linkedin/cola/taller3d_3/
+COLA 2026-12-13 | ficha | Ficha de campo #15: Se va la luz: ¿dónde queda el cilindro? (neumática + PLC; 5/2 biestable vs monoestable ante corte, F = P×A a 6 bar) | archivos: linkedin/cola/ficha15/ (aprobada por Samuel 2026-12-05)
