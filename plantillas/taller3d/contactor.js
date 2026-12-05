@@ -60,12 +60,18 @@ return function(t){
  camera.position.set(Math.sin(az)*R,3.6+0.2*zoom,Math.cos(az)*R);camera.lookAt(0,1.45+0.75*zoom,0);camera.updateMatrixWorld();
  const sh=zoom<0.4?1:0;
  c.label('bob',new THREE.Vector3(-0.33,0.9,0.36),'Bobina (A1-A2)',sh,-200,60);
- c.label('nuc',new THREE.Vector3(0.8,0.42,0.3),'Núcleo de hierro',sh,230,60);
+ c.label('nuc',new THREE.Vector3(0.8,0.42,0.3),'Núcleo de hierro',sh,230,-60);
  c.label('res',new THREE.Vector3(1.1,2.6,0.1),'Resorte de retorno',sh,150,-40);
  c.label('con',new THREE.Vector3(0.18,yb,0.2),'Contactos de plata',sh,120,-200);
  c.label('arc',new THREE.Vector3(0.18,2.42,0.2),'Arco eléctrico',t>8.15&&t<10?1:0,150,-150);
- c.meter('coil',60,300,(on?'24 V ON':'0 V OFF')+'<small>bobina</small>',on?'#5CE1E6':'rgba(255,255,255,.18)');
- c.meter('cont',60,400,(close>0.9?'Cerrados':'Abiertos')+'<small>contactos</small>',close>0.9?'#4CD38A':'rgba(255,255,255,.18)');
+ const G=c.G,amp=t0=>{if(t0<2.6||t0>=8.25)return 0;const e=t0-2.6;return 11+55*Math.exp(-e/0.35)};const I=amp(t)+(amp(t)>0?0.2*Math.sin(t*40):0);
+ G.meterBox(60,440,180,170,'MULTÍMETRO',on?'24,0':'0,0','V',on?'#1E6B3A':'#555','bobina A1-A2');
+ G.meterBox(60,630,180,170,'PINZA · L1',I.toFixed(1).replace('.',','),'A',I>20?'#B00020':'#1E1E1E','motor 5,5 kW');
+ const pi=[],pv=[];for(let q=0;q<=Math.min(t,13.2);q+=0.05){pi.push([q,amp(q)]);pv.push([q,(q>=2.6&&q<8.2)?24:0])}
+ G.chart({X:60,Y:905,W:960,H:200,title:'Corriente del motor (rojo) y tensión de bobina (azul)',xmin:0,xmax:13.2,ymin:0,ymax:70,yt:[0,20,40,60],xt:[],ylab:'A / V',
+  series:[{pts:pv,col:'#5CA9FF',w:3},{pts:pi,col:'#FF6B6B',w:4}]});
+ if(t>2.7)G.T('arranque ≈ 6 × In',300,960,'700 15px Inter','#FF6B6B','left');
+ G.recap(t,['24 V en la bobina A1-A2: el núcleo atrae la armadura y cierran los tres polos.','Al arrancar, el motor pide unas 6 veces su corriente nominal por un instante.','Cada apertura con carga hace arco y gasta la plata: AC-3 para motores de jaula.']);
  if(t<2.6)c.panel('1 · SIN ENERGÍA','El resorte lo mantiene abierto','Sin corriente en la bobina, el resorte levanta la parte móvil y los contactos quedan separados: el motor no recibe energía.');
  else if(t<5.2)c.panel('2 · SE ENERGIZA LA BOBINA','El imán gana: ¡clac!','La bobina vuelve imán al núcleo, atrae la armadura y los puentes cierran los tres polos al mismo tiempo.');
  else if(t<8.2)c.panel('3 · CERRADO','La corriente pasa por la plata','Por cada polo, la corriente entra por un borne, cruza el puente de contactos y sale hacia el motor.');

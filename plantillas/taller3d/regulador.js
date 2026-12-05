@@ -56,11 +56,16 @@ return function(t){
  c.label('res',new THREE.Vector3(0.42,2.9,0),'Resorte (consigna)',sh,-250,-90);
  c.label('dia',new THREE.Vector3(-0.9,2.1-lift*0.9,0),'Diafragma',sh,-170,-40);
  c.label('obt',new THREE.Vector3(0.2,1.0-lift,0),'Obturador',sh,160,-130);
- c.label('ent',new THREE.Vector3(-2.2,0.9,0),'Entra a 20 bar',sh,40,120);
- c.label('sal',new THREE.Vector3(2.2,0.9,0),'Sale a la consigna',sh,-40,120);
+ c.label('ent',new THREE.Vector3(-2.2,0.9,0),'Entra a 20 bar',sh,40,-170);
+ c.label('sal',new THREE.Vector3(2.2,0.9,0),'Sale a la consigna',sh,-120,-230);
  const col=p2<1.9?'#FF6B6B':p2>2.08?'#FFD34D':'#4CD38A';
- c.meter('p2',800,480,`${p2.toFixed(2).replace('.',',')} bar<small>presión de salida</small>`,col);
- c.meter('op',800,580,`${Math.round(op*100)} %<small>abertura</small>`);
+ const G=c.G,p1=20-0.25*op+0.05*Math.sin(t*3);
+ G.gauge(930,500,70,p1,0,30,'bar','entrada',1,'#1E1E1E');
+ G.gauge(930,700,70,p2,0,4,'bar','salida',2,p2<1.9?'#B00020':p2>2.08?'#8A5A00':'#1E6B3A');
+ const pts=[],po=[];for(let q=0;q<=Math.min(t,13.2);q+=0.1){const s=state(q);pts.push([q,s[1]]);po.push([q,1.6+s[0]*0.6])}
+ G.chart({X:60,Y:905,W:960,H:200,title:'Presión de salida (verde) y abertura del obturador (azul)',xmin:0,xmax:13.2,ymin:1.6,ymax:2.3,yt:[1.7,1.9,2.1],xt:[],ylab:'bar',
+  bands:[{y1:1.95,y2:2.05,col:'rgba(76,211,138,.15)'}],hl:[{y:2.0,col:'#4CD38A',lab:'consigna 2,0 bar'}],series:[{pts:po,col:'#5CA9FF',w:3},{pts,col:'#4CD38A',w:4}]});
+ G.recap(t,['El resorte es la consigna; el diafragma siente la presión de salida.','Sube el consumo: la salida baja, el obturador abre y recupera los 2,0 bar.','Para revisarla en campo: manómetro a la salida y observa si se sostiene al cambiar el consumo.']);
  if(t<3)c.panel('1 · EQUILIBRIO','Resorte y presión se empatan','El resorte empuja el diafragma hacia abajo; la presión de salida lo empuja hacia arriba. Quedan en equilibrio a 2,0 bar.');
  else if(t<6.6)c.panel('2 · SUBE EL CONSUMO','La salida baja… y la válvula abre','Cae la presión bajo el diafragma, el resorte gana, el obturador baja y entra más gas hasta recuperar los 2,0 bar.');
  else if(t<9)c.panel('3 · CORRIGE SOLA','Sin electricidad y sin controlador','Todo el lazo de control está dentro: el sensor es el diafragma y la referencia es el resorte.');
