@@ -57,8 +57,13 @@ return function(t){
  c.label('bur',new THREE.Vector3(0.5,0.6,0.2),'Burbujas de vapor',cav>0.4&&zoom<0.5?1:0,200,-240);
  c.label('pic',new THREE.Vector3(0.9,0.5,0.2),'Picaduras: metal arrancado',zoom>0.6?1:0,0,-260);
  const ok=npa>3.5+0.5;
- c.meter('npa',780,470,`${npa.toFixed(1).replace('.',',')} m<small>NPSH disponible</small>`,ok?'#4CD38A':'#FF6B6B');
- c.meter('npr',780,570,`3,5 m<small>NPSH requerido</small>`);
+ const G=c.G,Pv=2.34,Patm=85,ps=npa*9.79+Pv-Patm,vib=2.0+5.5*cav+0.6*cav*Math.sin(t*23);
+ G.gauge(930,560,78,ps,-80,20,'kPa','succión',0,ok?'#1E6B3A':'#B00020');
+ G.meterBox(840,690,180,180,'VIBRACIÓN',vib.toFixed(1).replace('.',','),'mm/s',vib>4.5?'#B00020':'#1E6B3A','velocidad RMS');
+ const pts=[];for(let q=0;q<=Math.min(t,13.2);q+=0.1){const n=6.0-2.8*ez((q-3)/1.2)+2.8*ez((q-10)/1);pts.push([q,n])}
+ G.chart({X:60,Y:905,W:960,H:200,title:'NPSH disponible vs. requerido',xmin:0,xmax:13.2,ymin:0,ymax:7,yt:[0,2,4,6],xt:[],ylab:'m',
+  bands:[{y1:0,y2:4.0,col:'rgba(255,107,107,.18)'}],hl:[{y:3.5,col:'#FF6B6B',lab:'NPSH requerido 3,5 m'}],series:[{pts,col:'#4CD38A',w:4}]});
+G.recap(t,['Cavita cuando el NPSH disponible cae por debajo del requerido más un margen.','Síntomas: ruido a piedras, vibración alta y presión de succión muy negativa.','Solución: más nivel, succión corta y amplia, filtro limpio.']);
  if(t<3.2)c.panel('1 · OPERACIÓN NORMAL','Sobra presión en la succión','NPSH disponible 6,0 m > requerido 3,5 m: el agua entra al ojo del impulsor sin hervir.');
  else if(t<6.6)c.panel('2 · CAE EL NPSH DISPONIBLE','El agua hierve… a temperatura ambiente','Baja el nivel del tanque o se tapa el filtro: en el ojo la presión cae bajo la presión de vapor y nacen burbujas.');
  else if(t<10)c.panel('3 · IMPLOSIÓN','Las burbujas revientan contra el álabe','Al llegar a zona de más presión colapsan en microchorros: suena a "piedras", vibra y arranca metal.');

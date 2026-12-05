@@ -46,14 +46,22 @@ def page(tag,num,h1,aplica,ahorra,ctitle,kpis,src,prompt,js,rows,badges):
 <canvas id="tv" width="250" height="250"></canvas>
 <div id="ov"><h2>¿Para qué sirvieron los datos?</h2>{"".join(f'<div class="row" id="r{i}"><div class="i" style="background:{c}">{ic}</div><div class="tx"><b style="color:{c}">{t}</b><span>{d}</span></div></div>' for i,(ic,c,t,d) in enumerate(rows))}</div>
 {"".join(f'<div class="badge" id="b{i}" style="left:{bx}px;top:{by}px;background:{bc}">{bt}</div>' for i,(bt,bc,bx,by) in enumerate(badges))}
-<div class="steps">{st}</div><div class="card" id="res">{k}</div>
+<div class="steps">{st}</div><div class="card" id="res">{k}</div><canvas id="ins" width="1008" height="200" style="position:absolute;left:36px;top:1050px"></canvas>
 <div class="src"><b>DATOS REALES:</b> {src}</div>
 <div class="prompt"><b>PROMPT IA:</b> {prompt}</div>
-<div class="foot"><span>Samuel Sánchez · <b>IA con Samuel</b></span><span>Guárdalo para el taller 📌</span></div>
+<div class="foot"><span>Samuel Sánchez · <b>IA con Samuel</b></span><span id="sv" style="display:inline-block">Guárdalo para el taller 📌</span></div>
 <script>const HV={json.dumps(HV)},PU={json.dumps(PU)};const c=document.getElementById('c'),x=c.getContext('2d');const tv=document.getElementById('tv'),y=tv.getContext('2d');
 const ez=v=>{{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)}};const fmt=(v,d)=>v.toFixed(d).replace('.',',');
 function steps(k){{for(let i=0;i<4;i++)document.getElementById('s'+i).className='st'+(i<=k?' on':'')}}
 function ov(t){{const o=ez((t-11.2)/0.6);document.getElementById('ov').style.opacity=o;for(let i=0;i<4;i++){{const e=document.getElementById('r'+i);if(e){{const a=ez((t-11.8-i*0.9)/0.5);e.style.opacity=a;e.style.transform=`translateX(${{(1-a)*30}}px)`}}}}}}
+const ic=document.getElementById('ins'),z=ic.getContext('2d');
+function zr(X,Y,W,H,r,f,s){{z.beginPath();z.roundRect(X,Y,W,H,r);z.fillStyle=f;z.fill();if(s){{z.lineWidth=3;z.strokeStyle=s;z.stroke()}}}}
+function zl(X,Y,W,H,val,unit,col){{zr(X,Y,W,H,6,'#C9D6C3','#1E1E1E');z.font='700 '+Math.round(H*0.62)+'px Inter';z.fillStyle=col||'#1E1E1E';z.textAlign='right';z.fillText(val,X+W-12-(unit?52:0),Y+H*0.74);if(unit){{z.font='700 '+Math.round(H*0.32)+'px Inter';z.fillText(unit,X+W-8,Y+H*0.74)}}}}
+function inst(t,items,title){{z.clearRect(0,0,1008,200);const o=1-ez((t-6.2)/0.4);ic.style.opacity=o;if(o<0.01)return;
+ zr(0,0,1008,200,22,'#fff');z.fillStyle='#486581';z.font='700 18px Inter';z.textAlign='left';z.fillText(title,26,34);
+ items.forEach((it,i)=>{{const X=26+i*490;zr(X,48,460,140,16,'#F2C230','#1E1E1E');zr(X+8,56,444,124,10,'#2B2B2B');zl(X+20,66,300,72,it.v,it.u,it.c);
+  z.fillStyle=it.led;z.beginPath();z.arc(X+380,100,16,0,7);z.fill();z.fillStyle='#FFE14D';z.font='700 16px Inter';z.textAlign='left';z.fillText(it.l,X+20,165);z.textAlign='center'}})}}
+function savePulse(t){{const e=document.getElementById('sv');const p=t>16.4?1+0.07*Math.abs(Math.sin((t-16.4)*6)):1;e.style.transform='scale('+p+')';e.style.color=t>16.4?'#FF6B2C':''}}
 function bd(i,t0,t1,t){{const e=document.getElementById('b'+i);if(e)e.style.opacity=ez((t-t0)/0.4)*(1-ez((t-t1)/0.4))}}
 function kp(i,o){{const e=document.getElementById('k'+i);e.style.opacity=o;e.style.transform=`translateY(${{(1-o)*20}}px)`}}
 function tvFrame(draw,label,col){{y.clearRect(0,0,250,250);y.save();y.beginPath();y.arc(125,125,108,0,7);y.clip();y.fillStyle='#0B1A2E';y.fillRect(0,0,250,250);draw();y.restore();
@@ -84,6 +92,7 @@ window.draw=function(t){x.clearRect(0,0,996,500);
   const spin=Math.sin(t*25);y.strokeStyle='#2F3B48';y.lineWidth=4;y.beginPath();y.moveTo(-20*spin,0);y.lineTo(20*spin,0);y.stroke();y.restore();
   y.fillStyle='#fff';y.font='700 15px Inter';y.textAlign='center';y.fillText(o2?'día · ocupado':'noche · vacío',125,214);
   y.fillStyle='#FFD34D';y.font='700 14px Inter';y.fillText('chiller A: ON',176,150)},'EN VIVO','#EB5757');
+ const ci=Math.min(N-1,cur);inst(t,[{v:fmt(A[ci],0),u:'%',c:(!occ&&A[ci]>20)?'#B00020':'#1E1E1E',led:(!occ&&A[ci]>20)?'#EB5757':'#27AE60',l:'MEDIDOR DE ENERGÍA TÉRMICA · EDIFICIO A'},{v:fmt(B[ci],0),u:'%',c:'#1E1E1E',led:'#27AE60',l:'MEDIDOR DE ENERGÍA TÉRMICA · EDIFICIO B'}],'Lectura en vivo de los medidores de agua helada · '+days[day]+' '+String(hr).padStart(2,'0')+':00 · '+(occ?'edificio ocupado':'edificio vacío'));savePulse(t);
  steps(t<2?0:t<5?1:t<8?2:3);kp(0,ez((t-6.6)/0.5));kp(1,ez((t-7.6)/0.5));kp(2,ez((t-8.6)/0.5));bd(0,5.6,11.2,t);bd(1,6.6,11.2,t);bd(2,7.6,11.2,t);ov(t);};"""
 KH=[("EDIFICIO A","64 %","#EB5757","de su agua helada del año, con el edificio vacío"),("EDIFICIO B","28 %","#27AE60","mismo sitio y clima: horario bien programado"),("POTENCIAL EN A","≈ −49 %","#2F80ED","si operara como B (estimación sobre el año 2016)")]
 SH="Building Data Genome Project 2 (Miller et al., 2020), medidores horarios de agua helada de 2 oficinas del mismo sitio en EE. UU., 2016. Curvas en % del máximo de la semana."
@@ -112,6 +121,7 @@ window.draw=function(t){x.clearRect(0,0,996,500);
   if(ph==1&&Math.floor(t*4)%2==0){y.fillStyle='#F2C94C';y.beginPath();y.moveTo(125,40);y.lineTo(150,84);y.lineTo(100,84);y.closePath();y.fill();y.fillStyle='#102A43';y.font='900 30px Inter';y.textAlign='center';y.fillText('!',125,78)}
   if(ph==2){y.strokeStyle='#EB5757';y.lineWidth=10;y.beginPath();y.moveTo(95,60);y.lineTo(155,120);y.moveTo(155,60);y.lineTo(95,120);y.stroke()}
   y.fillStyle='#fff';y.font='700 15px Inter';y.textAlign='center';y.fillText(['operación normal','señal anormal','bomba fuera'][ph],125,212)},'EN VIVO',['#27AE60','#F2994A','#EB5757'][ph]);
+ let vi=0;for(let i=0;i<T.length;i++){if(T[i]<=now&&V[i]!=null)vi=i}const vv=V[vi]||0,out=vv>PU.hi||vv<PU.lo;inst(t,[{v:ph==2?'- - -':fmt(vv,1),u:'',c:out?'#B00020':'#1E1E1E',led:ph==2?'#555':out?'#F2994A':'#27AE60',l:'TRANSMISOR · SENSOR 14'},{v:['NORMAL','ALERTA','PARADA'][ph],u:'',c:['#1E6B3A','#8A5A00','#B00020'][ph],led:['#27AE60','#F2994A','#EB5757'][ph],l:'ESTADO DE LA BOMBA'}],'Lectura en vivo del sensor · banda normal '+fmt(PU.lo,0)+' a '+fmt(PU.hi,0));savePulse(t);
  steps(t<2?0:t<5?1:t<8?2:3);kp(0,ez((t-6.6)/0.5));kp(1,ez((t-7.6)/0.5));kp(2,ez((t-8.6)/0.5));bd(0,5.6,11.2,t);bd(1,6.6,11.2,t);bd(2,7.6,11.2,t);ov(t);};"""
 KP=[("AVISO","60 h","#9B51E0","antes de la falla del 28 de junio de 2018"),("EN 5 MESES","7 fallas","#EB5757","y 241 h de bomba fuera de servicio"),("OJO","+ sensores","#F2994A","en otras fallas este sensor no avisó igual: se combinan varios")]
 SP="Kaggle “pump sensor data”: bomba industrial con 51 sensores cada minuto, abr–ago 2018, 7 fallas registradas. Sensores sin nombre: el 14 se usa como ejemplo."
