@@ -1,0 +1,125 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bang;src:url(node_modules/@fontsource/bangers/files/bangers-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:900;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:700;src:url(node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+html,body{margin:0;overflow:hidden;width:1080px;height:1920px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div style="position:absolute;opacity:0;font-family:Bang">a<span style="font-family:Inter;font-weight:900">b</span><span style="font-family:Inter;font-weight:800">c</span><span style="font-family:Kalam;font-weight:700">d</span></div>
+<script>
+// Short "Arma con ChatGPT el cuadro de la novena" · IA con Samuel · 2026-12-06
+const c=document.getElementById('c'),x=c.getContext('2d');
+const BG='#0E3B2C',GO='#FFD24D',RED='#E8423A',INK='#141414',CR='#FFF8E7',GR='#3DDC97',WA='#DCF8C6';
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=cl(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const back=t=>{t=cl(t);const s=1.7;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+const win=(t,a,b,f=.25)=>cl((t-a)/f)*cl((b-t)/f);
+const IM={};let ready=0;
+['m_wow','m_point','m_thumbs'].forEach(n=>{const i=new Image();i.onload=()=>{ready++};i.src=n+'.svg';IM[n]=i;});
+window.isReady=()=>ready===3&&document.fonts.status==='loaded';
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r);}
+function T(s,X,Y,size,col,font='Bang',sw=12,al='center',stroke=INK){
+  x.font=(font==='Bang'?'':font==='Kalam'?'700 ':'900 ')+size+'px '+font;x.textAlign=al;x.textBaseline='middle';
+  if(sw>0){x.lineJoin='round';x.lineWidth=sw;x.strokeStyle=stroke;x.strokeText(s,X,Y);}x.fillStyle=col;x.fillText(s,X,Y);}
+function E(s,X,Y,size){x.font=size+'px Noto Color Emoji';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#000';x.fillText(s,X,Y);}
+function card(X,Y,w,h,fill=CR,r=26){x.fillStyle='rgba(0,0,0,.35)';rr(X+12,Y+12,w,h,r);x.fill();x.fillStyle=fill;rr(X,Y,w,h,r);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();}
+function mascot(name,X,Y,s,rot=0){const i=IM[name];if(!i||!i.complete)return;x.save();x.translate(X,Y);x.rotate(rot);x.drawImage(i,-300*s,-390*s,600*s,782*s);x.restore();}
+function bg(t){
+  const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,BG);g.addColorStop(1,'#1B5A3F');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+  // copos que caen + bombillos de colores arriba
+  for(let i=0;i<50;i++){const sx=(i*233+Math.sin(t+i)*20)%1080,sy=((i*419)+t*60*(1+i%3))%1920;x.fillStyle='rgba(255,255,255,'+(.18+(i%4)*.06)+')';x.beginPath();x.arc(sx,sy,3+(i%3)*2,0,7);x.fill();}
+  x.lineWidth=4;x.strokeStyle='#0a2a1f';x.beginPath();x.moveTo(0,40);for(let X=0;X<=1080;X+=10)x.lineTo(X,40+Math.sin(X/1080*Math.PI*3)*22+22);x.stroke();
+  const cols=[RED,GO,'#4A90D9',GR,'#F08BC0'];
+  for(let i=0;i<12;i++){const X=45+i*90,Y=40+Math.sin(X/1080*Math.PI*3)*22+22;const on=(Math.floor(t*3)+i)%3!==0;
+    x.fillStyle=cols[i%5];x.globalAlpha*=on?1:.4;x.beginPath();x.ellipse(X,Y+22,11,17,0,0,7);x.fill();x.globalAlpha/=on?1:.4;}
+}
+function step(n,t0,t){const a=back((t-t0)/.4);if(a<=0)return;x.save();x.translate(120,330);x.scale(a,a);x.fillStyle=GO;x.beginPath();x.arc(0,0,70,0,7);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();T(n,0,6,90,INK,'Bang',0);x.restore();}
+function typedLines(L,t,t0,cps){let n=Math.max(0,Math.floor((t-t0)*cps));return L.map(l=>{const s=l.slice(0,n);n=Math.max(0,n-l.length);return s;});}
+function bubble(X,Y,w,txt,t0,t,fill='#fff',right=false){const p=back((t-t0)/.3);if(p<=0)return;x.save();x.translate(X,Y);x.scale(p,p);
+  x.fillStyle='rgba(0,0,0,.3)';rr(-w/2+8,-50+8,w,100,30);x.fill();x.fillStyle=fill;rr(-w/2,-50,w,100,30);x.fill();x.lineWidth=6;x.strokeStyle=INK;x.stroke();
+  x.font='800 40px Inter, Noto Color Emoji';x.textAlign='center';x.textBaseline='middle';x.fillStyle=INK;x.fillText(txt,0,2);x.restore();}
+const FAM=['Gómez','Restrepo','Pérez','Ríos','Mejía','Castro','Zapata','Ospina','Vélez'];
+window.draw=function(t){
+  bg(t);
+  // ---------- 0–4.2 GANCHO ----------
+  if(t<4.4){
+    const a=win(t,-1,4.2,.2);x.globalAlpha=a;const sh=Math.sin(t*40)*(t<1.4?7:2);
+    T('¿EN QUÉ CASA ES',540+sh,210,108,GO,'Bang',16);T('LA NOVENA HOY?',540-sh,330,118,GO,'Bang',16);
+    bubble(400,520,600,'¿Hoy dónde es? 🤔',.1,t);
+    bubble(660,670,640,'Yo llevé natilla ayer 😤',.45,t,WA);
+    bubble(390,820,640,'¿Quién trae buñuelos?',.8,t);
+    bubble(650,970,560,'Nadie me avisó 😩',1.15,t,WA);
+    mascot('m_wow',190,1260,.36,-.08);
+    const p2=back((t-1.8)/.4);x.save();x.translate(600,1300);x.scale(p2,p2);card(-400,-100,800,200,GO,30);
+      T('ChatGPT te arma',0,-34,60,INK,'Inter',0);T('el cuadro en segundos',0,40,54,'#B3261E','Inter',0);x.restore();
+    T('chat de ejemplo',540,1560,36,CR,'Kalam',0);
+    x.globalAlpha=1;
+  }
+  // ---------- 4.2–10.4 PASO 1: PROMPT ----------
+  if(t>4.0&&t<10.6){
+    const a=win(t,4.2,10.4,.25);x.globalAlpha=a;
+    T('CÓMO HACERLO',600,170,100,GO,'Bang',14);step('1',4.3,t);T('Pega este mensaje',620,330,58,CR,'Inter',0);
+    card(60,450,960,720,'#fff',34);T('Tú → ChatGPT',110,510,38,'#1B7F5A','Inter',0,'left');
+    const L=['"Somos 9 familias. Hazme una','tabla para la novena del 16 al','24 de diciembre: en qué casa','toca cada día, quién lleva','natilla, buñuelos y gaseosa,','y que nadie repita."'];
+    typedLines(L,t,4.8,42).forEach((l,i)=>T(l,110,600+i*90,48,INK,'Inter',0,'left'));
+    const q=back((t-8.9)/.4);x.save();x.translate(540,1330);x.scale(q,q);card(-440,-70,880,140,GO,30);T('También sirve en Gemini o Claude',0,4,44,INK,'Inter',0);x.restore();
+    mascot('m_point',540,1650,.33);
+    x.globalAlpha=1;
+  }
+  // ---------- 10.4–17.4 PASO 2: TABLA ----------
+  if(t>10.2&&t<17.6){
+    const a=win(t,10.4,17.4,.25);x.globalAlpha=a;
+    T('CÓMO HACERLO',600,170,100,GO,'Bang',14);step('2',10.5,t);T('Te arma la tabla',620,330,58,CR,'Inter',0);
+    const X0=40,W=1000,cw=[150,210,210,220,210];const head=['Día','Casa','Natilla','Buñuelos','Gaseosa'];
+    card(X0,440,W,100+9*94,'#fff',24);
+    x.fillStyle=RED;rr(X0,440,W,90,24);x.fill();
+    let cx=X0;head.forEach((h,j)=>{T(h,cx+cw[j]/2,486,38,'#fff','Inter',0);cx+=cw[j];});
+    for(let i=0;i<9;i++){const k=ease((t-11.0-i*.42)/.3);if(k<=0)continue;x.globalAlpha=a*k;const Y=530+i*94;
+      if(i%2){x.fillStyle='#F1F8F3';x.fillRect(X0+6,Y,W-12,94);}
+      const row=[(16+i)+' dic',FAM[i],FAM[(i+1)%9],FAM[(i+3)%9],FAM[(i+6)%9]];
+      cx=X0;row.forEach((s,j)=>{T(s,cx+cw[j]/2,Y+48,j==1?38:34,j==1?'#1B5A3F':INK,'Inter',0);cx+=cw[j];});}
+    x.globalAlpha=a;
+    const q=back((t-15.2)/.4);x.save();x.translate(540,1560);x.scale(q,q);card(-450,-70,900,140,GO,30);T('✅ Cada casa 1 vez · nadie repite',0,4,44,INK,'Inter',0);x.restore();
+    T('ejemplo · ilustración',540,1720,36,CR,'Kalam',0);
+    x.globalAlpha=1;
+  }
+  // ---------- 17.4–22.2 PASO 3: MENSAJE ----------
+  if(t>17.2&&t<22.4){
+    const a=win(t,17.4,22.2,.25);x.globalAlpha=a;
+    T('CÓMO HACERLO',600,170,100,GO,'Bang',14);step('3',17.5,t);T('Pídele el mensaje',620,330,58,CR,'Inter',0);
+    card(60,440,960,170,'#fff',30);
+    typedLines(['"Ahora hazme el mensaje','para el grupo de WhatsApp"'],t,17.8,40).forEach((l,i)=>T(l,100,490+i*72,46,INK,'Inter',0,'left'));
+    const p=back((t-19.3)/.4);x.save();x.translate(540,1010);x.scale(p,p);
+      x.fillStyle='rgba(0,0,0,.3)';rr(-452,-262,920,540,34);x.fill();x.fillStyle=WA;rr(-460,-270,920,540,34);x.fill();x.lineWidth=8;x.strokeStyle=INK;x.stroke();
+      const M=['¡Hola, familia! 🎄','Ya está el cuadro de la novena:','cada noche en una casa distinta','y todos llevamos algo.','Revisen su día y confirmen 🙌'];
+      M.forEach((l,i)=>{x.font='800 44px Inter, Noto Color Emoji';x.textAlign='left';x.textBaseline='middle';x.fillStyle=INK;x.fillText(l,-410,-190+i*92);});
+    x.restore();
+    if(t>20.4){const k=ease((t-20.4)/.5);x.save();x.translate(880-k*60,1420-k*80);E('📤',0,0,120);x.restore();}
+    T('Lo copias y lo mandas',540,1560,54,GO,'Inter',0);
+    T('ejemplo · ilustración',540,1650,36,CR,'Kalam',0);
+    x.globalAlpha=1;
+  }
+  // ---------- 22.2–25.8 OJO ----------
+  if(t>22.0&&t<26.0){
+    const a=win(t,22.2,25.8,.25);x.globalAlpha=a;
+    T('ANTES DE MANDARLO',540,230,112,GO,'Bang',14);
+    const it=[['👀','Revisa la tabla','la IA también se equivoca'],['📞','Confirma con cada familia','que puedan recibir ese día'],['🆓','Sirve con el plan gratis','de ChatGPT, Gemini o Claude']];
+    it.forEach(([e,l,l2],i)=>{const q=back((t-22.4-i*.6)/.4);if(q<=0)return;x.save();x.translate(540,540+i*290);x.scale(q,q);card(-480,-115,960,230,CR,30);E(e,-385,0,86);
+      T(l,-300,-34,48,INK,'Inter',0,'left');T(l2,-300,34,38,'#1B7F5A','Inter',0,'left');x.restore();});
+    mascot('m_thumbs',540,1600,.34);
+    x.globalAlpha=1;
+  }
+  // ---------- 25.8–29 CIERRE ----------
+  if(t>25.6){
+    const a=cl((t-25.8)/.25);x.globalAlpha=a;
+    T('LA NOVENA',540,240,140,CR,'Bang',14);T('ORGANIZADA',540,390,140,GO,'Bang',16);
+    ['🎄','🍮','🧆','🥤','🔔'].forEach((e,i)=>{const an=t*1.4+i*Math.PI*2/5;E(e,540+Math.cos(an)*280,760+Math.sin(an)*180,96);});
+    E('✅',540,760,150+Math.sin(t*5)*8);
+    const b=ease((t-26.3)/.5);x.globalAlpha=a*b;
+    card(70,1080,940,220,GO,34);T('Envíaselo al que siempre',540,1150,54,INK,'Inter',0);T('organiza la novena 🎄',540,1230,54,INK,'Inter',0);
+    T('IA con Samuel',540,1560,110,GR,'Bang',14);
+    x.globalAlpha=1;
+  }
+};
+</script></body></html>
