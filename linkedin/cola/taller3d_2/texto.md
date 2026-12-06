@@ -1,6 +1,6 @@
-Taller 3D #2 · Así cavita una bomba
-
 ¿Sabías que una bomba se puede comer su propio impulsor en semanas… solo porque le falta presión en la succión? 💸
+
+Taller 3D #2 · Así cavita una bomba
 
 Eso es la cavitación:
 ▪️ En el ojo del impulsor la presión es la más baja de toda la bomba.

@@ -1,6 +1,6 @@
-Ficha de campo #16 · ¿Tarjeta dañada? Revisa en este orden
-
 ¿Sabías que muchas tarjetas que se mandan a cambiar solo tenían un condensador seco de unos pocos dólares? 🔧
+
+Ficha de campo #16 · ¿Tarjeta dañada? Revisa en este orden
 
 Mi orden de diagnóstico:
 ▪️ 1. Mira y huele: condensadores abombados, componentes quemados, soldaduras fisuradas.

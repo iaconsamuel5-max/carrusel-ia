@@ -1,6 +1,6 @@
-Taller 3D #4 · NPT, BSPT o BSPP: no son iguales
-
 ¿Sabías que un racor NPT de 1/2" entra y aprieta en un puerto BSP de 1/2"… y aun así fuga? 🔧
+
+Taller 3D #4 · NPT, BSPT o BSPP: no son iguales
 
 En 1/2" y 3/4" ambas roscas tienen 14 hilos por pulgada, así que enroscan. Pero no son la misma rosca:
 ▪️ BSPT (R): cónica 1:16, perfil de 55° con crestas redondeadas. Sella por interferencia de la rosca.

@@ -267,9 +267,9 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 - Miércoles: REEL de SUPERACIÓN / MOTIVACIÓN con personajes (mini historia: alguien que se cansa, cae, insiste y sale adelante; el estudiante que trasnocha, el que empieza de cero, la mamá que sola saca la casa adelante, el que vuelve a intentarlo). Música 'romantic' o una suave que suba al final.
 - Jueves: IMAGEN de frase.
 - Viernes: REEL de HUMOR de la vida real (estilo ej2).
-- Sábado 8:30 a. m.: CARRUSEL de frases (6 láminas, estilo ej3) + REEL de la tarde (alternar semana a semana: humor / superación).
-- Domingo: IMAGEN de frase (reflexión para empezar la semana).
-- Los REELS ya no son solo humor: en la semana debe haber al menos 1 de superación/motivación. Temas de superación: constancia, empezar de cero, cansancio que no es rendirse, estudiar grande, el primer empleo, el negocio pequeño que crece, agradecer lo que sí salió bien, el "yo del futuro".
+- Sábado: REEL de HUMOR (el humor es lo que más vistas trae: 162 vs 132 de promedio).
+- Domingo ~6 p. m.: CARRUSEL de frases (6 láminas, estilo ej3). Lo hace la tarea del carrusel; ese día la tarea diaria NO hace pieza de Te lo mando así. (Cambio 2026-12-06: a las 8:30 a. m. del sábado el carrusel sacó 6 vistas.)
+- Reels por semana: 2 de humor (viernes y sábado), 1 de superación (miércoles), 1 frase con personajes (lunes). Temas de superación: constancia, empezar de cero, cansancio que no es rendirse, estudiar grande, el primer empleo, el negocio pequeño que crece, agradecer lo que sí salió bien, el "yo del futuro".
 
 ## IMÁGENES "FRASES PARA MANDAR" (aprobadas por Samuel 2026-12-05; plantilla `plantillas/frases/muestras_reflexivas.py`)
 - 4 estilos que ROTAN (no repetir el mismo estilo dos imágenes seguidas): (1) dibujito tierno de líneas + frase en Caveat (fondo crema #FBF6EE); (2) escena nocturna con lluvia/faroles + frase amarilla gruesa en Nunito con firma tipo "Atte: tu yo del futuro" (motivación); (3) página de libro (papel con textura) + frase en Fraunces 400 + "— @telomandoasi"; (4) ilustración romántica con personaje + frase "Ella…/Él…" en Fraunces blanco + remate en rojo.
@@ -326,3 +326,28 @@ Instagram (@telomandoasi):
 
 LinkedIn página (dato secundario): la Ficha #7 (protección catódica) fue la más vista de la página (82 impresiones) y el índice de fichas sacó 65; el resto 4-33. El alcance real se mide en el perfil (pendiente de capturas).
 YouTube Shorts: sin datos esta semana (conector no conectado en Windsor y no llegaron capturas).
+
+
+## LECCIONES SEMANA 2026-12-06 (datos REALES enviados por Samuel en capturas) — OBLIGATORIO
+### LinkedIn perfil "Samuel Sánchez C" (últimos 28 días, impresiones)
+| Publicación | Impresiones | Reacciones | Coment. | Primera línea |
+|---|---|---|---|---|
+| Cerrar una válvula / factura de energía (bomba) | 53.986 | 425 | 20 | gancho "¿Sabías que…" |
+| Ficha #8 ¿Válvula o variador? | 11.149 | 112 | 6 | "Ficha de campo #8 ·" (secuela de la viral) |
+| Motor en estrella: 1/3 de corriente y 1/3 del par | 8.385 | 63 | 7 | gancho |
+| Motor baja 21 % la corriente (factor de potencia) | 4.778 | 36 | 0 | gancho |
+| Pt100 y cableado | 1.393 | 16 | 1 | gancho |
+| Ficha #9 Estrella-triángulo | 798 | 12 | 0 | "Ficha de campo #9 ·" |
+| Transmisor 12 mA | 257 · Protección catódica 183 · RS-485 160 · carrusel 18 años 137 · Ficha #10 123 · Google Vids 97 · Ficha #11 95 · documento IA 92 · Ficha #12 86 · Ficha #13 68 (las #10-#13 tienen 0-3 días: juzgarlas el jueves) |
+Análisis de la Ficha #8: 3.969 reproducciones, 15 s de promedio en un video de 18 s, 54 guardados, 24 compartidos, 7 envíos, 38 seguidores nuevos.
+REGLAS:
+1. La PRIMERA LÍNEA del texto del perfil es SIEMPRE el gancho ("¿Sabías que…"). La etiqueta "Ficha de campo #N · título" va en la TERCERA línea. LinkedIn solo muestra ~2 líneas antes del "…más": con la etiqueta arriba, el gancho no se ve (desde que se puso la etiqueta primero, las fichas bajaron de miles a cientos). Los textos en cola ya se corrigieron.
+2. Temas que traen alcance: BOMBAS, MOTORES, VARIADORES, FACTOR DE POTENCIA y FACTURA DE ENERGÍA (público amplio: mecánicos, eléctricos, mantenimiento). Al menos 3 de cada 7 piezas deben ser de estos temas o conectarse con ellos. Los temas de nicho (protección catódica, RS-485, pH, cupones, medición fiscal de gas) van máximo 1-2 por semana y SIEMPRE con gancho de plata o de equipo dañado.
+3. Las secuelas funcionan: cuando una pieza supera 5.000 impresiones, la siguiente del tema hace referencia ("Sigue de la Ficha #4") y se anuncia en un comentario de la original.
+### YouTube (canal "Samuel Sanchez", 3 suscriptores, 52 videos)
+- Las FICHAS técnicas subidas como Short ganan: bomba 263, Pt100 202, factor de potencia 183, protección catódica 105, regalo 142. Los tutoriales de IA hechos aparte: 35-71 vistas.
+- REGLA: el Short diario de YouTube = el VIDEO DE LA FICHA DE LINKEDIN del día (mismo archivo, sin trabajo extra). Ya no se fabrica un Short de IA aparte. Título ≤ 70 caracteres con el gancho; descripción con la explicación corta + "IA con Samuel" + #Shorts #mantenimiento #instrumentacion #ingenieria; etiquetas del tema.
+### Instagram @telomandoasi (76 seguidores, 3,0 mil vistas en 30 días)
+- Reels de frases/humor: 129-187 vistas cada uno (antes, con IA: 3-33). Humor arriba: taladro 187, reunión 175.
+- 0 seguidores nuevos: quien entra al perfil ve una cuadrícula mezclada con el contenido viejo de IA (@samuelsanchez1407, #IAconSamuel) y destacadas personales (ciclismo, "5.28 Weekend"). No entiende qué es la cuenta y no la sigue. Samuel debe ARCHIVAR (no borrar) las publicaciones viejas de IA y ocultar esas destacadas.
+- REGLAS: (a) cada Reel termina con una línea de serie que invite a seguir ("Cada día una de estas · Sigue a @telomandoasi"), en pantalla y en el caption; (b) el remate llega antes del segundo 4 (ver ~4-6 s promedio); (c) caption con UNA pregunta fácil de responder con una palabra o un emoji ("¿Te ha pasado? 🙋 / 🙅"); (d) fijar en el perfil los 3 mejores Reels (taladro, reunión, quincena).

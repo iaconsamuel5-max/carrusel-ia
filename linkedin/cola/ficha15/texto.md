@@ -1,6 +1,6 @@
-Ficha de campo #15 · Se va la luz: ¿dónde queda el cilindro?
-
 ¿Sabías que el mismo cilindro, con el mismo PLC, puede quedarse a mitad de carrera o regresar a reposo cuando se va la energía… y lo decide la válvula, no el programa? ⚡
+
+Ficha de campo #15 · Se va la luz: ¿dónde queda el cilindro?
 
 Montaje típico: cilindro de doble efecto, válvula 5/2 y finales de carrera A+ (I0.2) y A− (I0.3).
 ▪️ Marcha → Q0.0 energiza Y1 → avanza.

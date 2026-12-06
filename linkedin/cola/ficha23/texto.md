@@ -1,6 +1,6 @@
-Ficha de campo #23 · ¿SUB o SBU? El modo decide quién paga la noche
-
 ¿Sabías que con los mismos paneles y la misma batería, cambiar una letra en el inversor híbrido puede cambiar lo que le compras a la red cada día? ☀️🔋
+
+Ficha de campo #23 · ¿SUB o SBU? El modo decide quién paga la noche
 
 Las letras son el orden de prioridad para alimentar la casa:
 ▪️ SUB = Solar → Utility (red) → Battery: la batería queda de respaldo para los cortes.

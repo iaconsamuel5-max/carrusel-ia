@@ -1,6 +1,6 @@
-Ficha de campo #26 · ¿Magnético para diésel? No va a medir
-
 ¿Sabías que el caudalímetro electromagnético, uno de los más usados en planta, no puede medir diésel, vapor ni agua desmineralizada? 💧
+
+Ficha de campo #26 · ¿Magnético para diésel? No va a medir
 
 Funciona por la ley de Faraday: el líquido que pasa por el campo magnético genera un voltaje. Si el fluido no conduce, no hay señal. Los fabricantes piden típicamente al menos 5 µS/cm.
 

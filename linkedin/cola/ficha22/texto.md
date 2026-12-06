@@ -1,6 +1,6 @@
-Ficha de campo #22 · Aguanta la corriente… no la distancia
-
 ¿Sabías que un cable 12 AWG aguanta bien 20 A, pero a 30 m le entrega a tu equipo 6,5 % menos voltaje? 🔌
+
+Ficha de campo #22 · Aguanta la corriente… no la distancia
 
 Para elegir un cable hay que responder 4 preguntas:
 ▪️ 1. Ampacidad: cuánta corriente, con factores por temperatura y agrupamiento (tabla 310.16 de NEC/NTC 2050).

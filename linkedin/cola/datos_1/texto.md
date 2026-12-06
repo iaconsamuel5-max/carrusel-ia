@@ -1,6 +1,6 @@
-Datos en campo #1 · Chiller encendido de noche: frío que nadie usa
-
 ¿Sabías que en un edificio de oficinas real, el 64 % del agua helada del año se produjo cuando no había nadie? Ahí se va energía, horas de compresor y vida útil del equipo. ❄️💸
+
+Datos en campo #1 · Chiller encendido de noche: frío que nadie usa
 
 Usé datos públicos reales (Building Data Genome Project 2, Miller et al., 2020): medidores horarios de agua helada de dos oficinas del mismo sitio en EE. UU., año 2016.
 

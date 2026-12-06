@@ -1,6 +1,6 @@
-Ficha de campo #18 · Tu torre bota agua por la purga
-
 ¿Sabías que en una torre de enfriamiento la evaporación no se puede evitar… pero la purga sí se puede bajar a la cuarta parte? 💧
+
+Ficha de campo #18 · Tu torre bota agua por la purga
 
 Regla práctica: evaporación ≈ 0,00153 × caudal × rango (°C). Con 500 m³/h y 5,5 °C de rango se evaporan unos 4,2 m³/h.
 

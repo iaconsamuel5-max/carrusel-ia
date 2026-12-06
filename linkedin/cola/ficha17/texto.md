@@ -1,6 +1,6 @@
-Ficha de campo #17 · Un borne flojo es un bombillo encerrado
-
 ¿Sabías que un borne mal apretado en un tablero de 100 A puede disipar 50 W en un solo punto, encerrado dentro del tablero? 🔥
+
+Ficha de campo #17 · Un borne flojo es un bombillo encerrado
 
 La cuenta es P = I² × R: con apenas 5 mΩ de resistencia extra, a 100 A son 50 W. Ese calor afloja más la conexión, oxida y termina en una barra quemada o un breaker que dispara sin razón aparente.
 

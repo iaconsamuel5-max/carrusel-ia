@@ -1,6 +1,6 @@
-Taller 3D #3 · Un contactor por dentro
-
 ¿Sabías que cada vez que un contactor abre con carga quema un poco de plata de sus contactos… y que si lo eliges por la categoría equivocada se acaba en meses? ⚡
+
+Taller 3D #3 · Un contactor por dentro
 
 Por dentro:
 ▪️ Sin energía en la bobina (A1-A2), el resorte mantiene los contactos abiertos.

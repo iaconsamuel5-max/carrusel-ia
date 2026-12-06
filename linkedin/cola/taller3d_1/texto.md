@@ -1,6 +1,6 @@
-Taller 3D #1 · Por dentro de una reguladora de gas
-
 ¿Sabías que una reguladora mantiene la presión de salida sin electricidad ni controlador… pero si el resorte o el diafragma fallan, la presión aguas abajo se cae o se dispara? ⚠️
+
+Taller 3D #1 · Por dentro de una reguladora de gas
 
 Por dentro todo es un balance de fuerzas:
 ▪️ El resorte (la consigna) empuja el diafragma hacia abajo.

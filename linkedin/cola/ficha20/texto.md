@@ -1,6 +1,6 @@
-Ficha de campo #20 · 1 mm de incrustación te quita la mitad
-
 ¿Sabías que una capa de caliza de 1 mm en los tubos puede dejar tu intercambiador transfiriendo la mitad del calor? 🌡️
+
+Ficha de campo #20 · 1 mm de incrustación te quita la mitad
 
 El sucio se suma como una resistencia: 1/U = 1/U limpio + R de ensuciamiento.
 

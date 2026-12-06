@@ -1,6 +1,6 @@
-Ficha de campo #24 · Doble viento = 8 veces la energía
-
 ¿Sabías que si el viento pasa de 3 a 6 m/s, una turbina no produce el doble… sino 8 veces más? 🌬️
+
+Ficha de campo #24 · Doble viento = 8 veces la energía
 
 La fórmula: P = ½ · ρ · A · v³ · Cp. La velocidad va al cubo: 2³ = 8.
 

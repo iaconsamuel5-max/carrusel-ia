@@ -1,6 +1,6 @@
-Ficha de campo #19 · Agua helada "por si acaso" sale cara
-
 ¿Sabías que bajar el agua helada de 7 a 5 °C "por si acaso" puede subir 7 % la energía del compresor? ❄️
+
+Ficha de campo #19 · Agua helada "por si acaso" sale cara
 
 Cuando bajas el setpoint, el refrigerante tiene que evaporar más frío, la presión de succión baja y el compresor trabaja más para la misma carga.
 

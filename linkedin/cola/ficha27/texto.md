@@ -1,6 +1,6 @@
-Ficha de campo #27 · ¿Dónde falla el rodamiento?
-
 ¿Sabías que un analizador de vibraciones puede decirte si el daño está en la pista exterior o en la interior del rodamiento… antes de desarmar la máquina? ⚙️
+
+Ficha de campo #27 · ¿Dónde falla el rodamiento?
 
 Cada defecto golpea a una frecuencia que sale de la geometría del rodamiento:
 ▪️ BPFO (pista exterior) = (n/2) · fr · (1 − d/D · cos α)

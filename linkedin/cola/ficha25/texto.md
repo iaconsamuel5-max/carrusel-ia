@@ -1,6 +1,6 @@
-Ficha de campo #25 · La fórmula que pone techo al chiller
-
 ¿Sabías que con dos manómetros y una fórmula de la segunda ley puedes saber qué tan cerca está tu equipo de frío de su límite? 🌡️
+
+Ficha de campo #25 · La fórmula que pone techo al chiller
 
 COP máximo (Carnot) = Tfría ÷ (Tcaliente − Tfría), siempre en kelvin.
 

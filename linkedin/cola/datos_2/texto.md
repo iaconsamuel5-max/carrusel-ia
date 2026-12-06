@@ -1,6 +1,6 @@
-Datos en campo #2 · La bomba avisó 60 horas antes de fallar
-
 ¿Sabías que una bomba industrial real dio 60 horas de aviso antes de fallar… y que en 5 meses sus 7 fallas la dejaron 241 horas fuera de servicio? ⏱️💸
+
+Datos en campo #2 · La bomba avisó 60 horas antes de fallar
 
 Usé datos públicos reales (Kaggle, "pump sensor data"): una bomba industrial con 51 sensores medidos cada minuto entre abril y agosto de 2018, con 7 fallas registradas.
 

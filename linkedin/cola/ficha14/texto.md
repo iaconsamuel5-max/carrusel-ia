@@ -1,6 +1,6 @@
-Ficha de campo #14 · La reguladora que se congela
-
 ¿Sabías que bajar el gas de 70 a 20 bar lo enfría unos 23 °C… y que si trae agua, la reguladora se puede congelar o formar hidratos que cortan el suministro? ❄️
+
+Ficha de campo #14 · La reguladora que se congela
 
 Es el efecto Joule-Thomson: cuando un gas real se expande en una válvula (a entalpía constante), se enfría. En gas natural la regla de campo es unos 7 °F por cada 100 psi, cerca de 0,5 °C por bar.
 

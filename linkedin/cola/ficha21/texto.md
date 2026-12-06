@@ -1,6 +1,6 @@
-Ficha de campo #21 · ¿Por qué 500 kV? Por las pérdidas
-
 ¿Sabías que duplicar la tensión de una línea divide sus pérdidas entre 4? ⚡
+
+Ficha de campo #21 · ¿Por qué 500 kV? Por las pérdidas
 
 P = √3 × V × I: para la misma potencia, más tensión significa menos corriente. Y las pérdidas van con el cuadrado de la corriente: 3 × I² × R.
 
