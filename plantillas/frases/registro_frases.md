@@ -9,6 +9,12 @@ Antes de crear, revisa este registro: nada se repite ni se parece. Formato: fech
 - (pendiente) · frase-dibujo · "Cansarte no es rendirte. Hasta el celular se apaga para cargar." · celular que se carga (ej1.py)
 - (pendiente) · carrusel · "Señales de que ya eres adulto (y nadie te avisó)" · olla, descansar los ojos, recibo de la luz, plan del viernes (ej3.py)
 
+## Ejemplos de IMÁGENES aprobados por Samuel (2026-12-05) — publicar una sola vez
+- (pendiente) · imagen estilo1 tierno · "No necesito que el día sea perfecto. Me basta con saber que me piensas." · dos muñequitos abrazados con corazones
+- (pendiente) · imagen estilo2 motivación · "Lo que hoy te pesa, mañana va a ser la historia de cómo saliste adelante. Atte: tu yo del futuro." · calle de noche con lluvia y faroles
+- (pendiente) · imagen estilo3 libro · "Hay personas que no llegan a arreglarte la vida. Llegan a recordarte que sí sabías reír, y con eso ya hicieron bastante." · página de libro
+- (pendiente) · imagen estilo4 romántica · "Ella no es perfecta. Es de verdad. Y eso, hoy en día, vale más que todo." · ELLA de pelo rizado con moño rojo, atardecer
+
 ## Publicadas
 - 2026-11-30 · pareja · "Amor es que te guarden el último pedazo… y que tú lo partas en dos." · torta partida en dos, se inclinan, corazones (ejemplo aprobado; historia pregunta "¿A quién se lo mandarías? Mi pareja · Mi persona favorita") · IG Reel 18000373167051836 + 2 historias · FB Reel 1456620986661305
 - 2026-12-01 · humor · "La quincena llega en la mañana, me saluda… y a las 3 p. m. ya se despidió." · billetes con cara saludan desde la cartera y vuelan a Arriendo, Servicios y La tienda; reloj 8:00 a. m. → 3:00 p. m.; él se pone serio y suda; queda una moneda que dice "yo me quedo" (opción 2 elegida por Samuel; historia pregunta "¿A quién se lo mandarías? Mi compañero · Mi pareja") · IG Reel 18179792029454326 + 2 historias (17920782855542533 video, 18112102298580186 pregunta) · FB Reel: sin confirmar (la llamada se quedó esperando)

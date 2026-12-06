@@ -261,11 +261,22 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 - Instalar fuentes la primera vez: `cd plantillas/frases && npm i`.
 - Revisa SIEMPRE 2-3 cuadros fijos (stills) antes del render final: nada cortado, nada encimado, texto legible.
 
-## Calendario semanal (Reel diario ~6 p. m.)
-- Lunes, miércoles y viernes: UNA FRASE con personajes (rotar ellas → ellos → pareja; no repetir el mismo tipo dos veces seguidas).
-- Martes y jueves: HUMOR de la vida real (abuela, mamá, el grupo de la familia, el jefe, el bus, la quincena…), estilo ej2.
-- Domingo: frase con objeto/dibujo animado, estilo ej1.
-- Sábado 8:30 a. m.: CARRUSEL de frases (6 láminas, estilo ej3) + el Reel de la tarde sigue (tipo humor).
+## Calendario semanal (Samuel 2026-12-05: ALTERNAR imágenes y reels; reels también de superación y motivación) — ~6 p. m.
+- Lunes: REEL frase con personajes (rotar ellas → ellos → pareja).
+- Martes: IMAGEN de frase ("Frases para mandar", ver abajo).
+- Miércoles: REEL de SUPERACIÓN / MOTIVACIÓN con personajes (mini historia: alguien que se cansa, cae, insiste y sale adelante; el estudiante que trasnocha, el que empieza de cero, la mamá que sola saca la casa adelante, el que vuelve a intentarlo). Música 'romantic' o una suave que suba al final.
+- Jueves: IMAGEN de frase.
+- Viernes: REEL de HUMOR de la vida real (estilo ej2).
+- Sábado 8:30 a. m.: CARRUSEL de frases (6 láminas, estilo ej3) + REEL de la tarde (alternar semana a semana: humor / superación).
+- Domingo: IMAGEN de frase (reflexión para empezar la semana).
+- Los REELS ya no son solo humor: en la semana debe haber al menos 1 de superación/motivación. Temas de superación: constancia, empezar de cero, cansancio que no es rendirse, estudiar grande, el primer empleo, el negocio pequeño que crece, agradecer lo que sí salió bien, el "yo del futuro".
+
+## IMÁGENES "FRASES PARA MANDAR" (aprobadas por Samuel 2026-12-05; plantilla `plantillas/frases/muestras_reflexivas.py`)
+- 4 estilos que ROTAN (no repetir el mismo estilo dos imágenes seguidas): (1) dibujito tierno de líneas + frase en Caveat (fondo crema #FBF6EE); (2) escena nocturna con lluvia/faroles + frase amarilla gruesa en Nunito con firma tipo "Atte: tu yo del futuro" (motivación); (3) página de libro (papel con textura) + frase en Fraunces 400 + "— @telomandoasi"; (4) ilustración romántica con personaje + frase "Ella…/Él…" en Fraunces blanco + remate en rojo.
+- Temas: amor y pareja, autoestima, superación, motivación, amistad, familia, gratitud. Frases 100 % originales (mismas reglas de arriba). Inspirado en el FORMATO de las cuentas que Samuel compartió (tiernomensaje, girlyilustra, escritoyparejas, vitisarasola, leo_jlug7, librosdegaona); prohibido copiar sus frases, dibujos, ilustraciones o fotos.
+- Tamaño de publicación 1080×1350 (4:5, ocupa más pantalla en el feed); para historia, versión 1080×1920. Revisa la imagen con Read antes de publicar.
+- Publicar: Instagram imagen (feed) + historia con la misma imagen + historia-pregunta "¿A quién se lo mandarías?"; página de Facebook foto con el mismo texto; Threads imagen + frase. Caption: 1 línea que invite a enviar ("Mándaselo a quien necesita leer esto hoy 💛") + pregunta + 4-6 hashtags (#frases #reflexion #motivacion #amor #parati #telomandoasi). Si Windsor/Buffer falla: PLAN B (correo [PUBLICAR A MANO]).
+- Ejemplos aprobados (usar una sola vez): "No necesito que el día sea perfecto. Me basta con saber que me piensas." · "Lo que hoy te pesa, mañana va a ser la historia de cómo saliste adelante. Atte: tu yo del futuro." · "Hay personas que no llegan a arreglarte la vida. Llegan a recordarte que sí sabías reír…" · "Ella no es perfecta. Es de verdad. Y eso, hoy en día, vale más que todo." (muestras en `plantillas/frases/muestras_reflexivas/`).
 
 ## Publicación
 - Instagram (cuenta 17841444215512298): Reel con create_video_post; luego historia con el mismo video (create_story video_url) y una segunda historia-imagen con una pregunta ("¿A quién se lo mandarías?").
