@@ -313,3 +313,16 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 
 - INSTRUMENTOS QUE CORRESPONDAN (Samuel 2026-12-05): el instrumento dibujado debe ser el que de verdad se usa para esa variable (corriente: pinza; tensión: multímetro; presión: manómetro/transmisor; temperatura: termómetro, RTD o cámara térmica; caudal: caudalímetro; conductividad: conductímetro; viento: anemómetro; vibración: analizador de vibraciones; potencial de protección catódica: voltímetro con electrodo Cu/CuSO4; gas: detector). Este formato (instrumento + gráfica + repaso 13-18 s) aplica también a Taller 3D y Datos en campo.
 - SERIES DE TEMAS PARA FICHAS NUEVAS: solar, eólica, "fórmulas que se usan", "cómo elegir instrumentos", neumática, hidráulica, electrónica, tableros, HVAC, protección catódica, gas, química/petróleo.
+
+## LECCIONES SEMANA 2026-12-06 (informe automático)
+Base: semana 30-nov → 6-dic, primera semana de "Te lo mando así" en Instagram. Datos de Windsor (Instagram y página de LinkedIn). NO llegaron capturas del perfil personal de LinkedIn ni de YouTube: no hay lecciones de esas dos redes esta semana.
+OJO regla C: desde el 30-nov Instagram (frases) y YouTube (IA) publican videos DISTINTOS, así que no hay "mismo video" para comparar; todo lo de Instagram es "hipótesis sin comparar".
+
+Instagram (@telomandoasi):
+1. (hipótesis) EL HUMOR DE SITUACIÓN RINDE MÁS: los 3 Reels de humor (reunión rapidita 175, taladro del vecino 171, quincena 141) promediaron 162 vistas y 5,0-6,4 s vistos; los 3 de ternura (torta 132, papá 136, mamá 129) promediaron 132 vistas y 4,0-4,6 s. Dentro del calendario de Samuel, cuando el día deje elegir, prefiere humor de situación colombiana concreta (hora, lugar, objeto: "4:55 p. m.", "7:00 a. m.", "3 p. m.").
+2. (hipótesis) EL REMATE ANTES DEL SEGUNDO 4: la gente ve en promedio 4-6 s y casi la mitad pasa de largo. La escena que hace reír o el giro (reloj que salta, la broca que sale de la pared) debe ocurrir antes del segundo 4; el Reel completo 7-9 s, no 11.
+3. (hipótesis) EL CARRUSEL DE LA MAÑANA CASI NO SE REPARTE: el carrusel del sábado 5-dic (8:40 a. m.) sacó 6 vistas y 3 personas, frente a 129-175 de cada Reel. Mientras Samuel decide (ver sugerencia en el correo), la portada del carrusel debe entenderse sola en 1 segundo y la historia que lo anuncia debe llevar la primera lámina completa.
+4. (hipótesis) LLEGA A GENTE NUEVA PERO NO LA CONVIERTE: 853 de 1.092 vistas fueron de no seguidores, pero los seguidores siguen en 76 y hubo 0 guardados y 0 comentarios. Añadir en el cierre del Reel (último segundo) una línea legítima de serie: "Mañana: la de [ellos/mamá/el jefe]… síguenos para no perdértela" (sin botones falsos).
+
+LinkedIn página (dato secundario): la Ficha #7 (protección catódica) fue la más vista de la página (82 impresiones) y el índice de fichas sacó 65; el resto 4-33. El alcance real se mide en el perfil (pendiente de capturas).
+YouTube Shorts: sin datos esta semana (conector no conectado en Windsor y no llegaron capturas).

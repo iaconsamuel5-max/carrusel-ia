@@ -109,3 +109,42 @@ Público: 41 % sin experiencia, 15 % petróleo y gas, 14 % empresas de +10.001 e
 YouTube Shorts (mismos videos): triángulo de potencia 148, amigo secreto 138, Pt100 100, sticker 67, Gemini celular sencillo 49, dictado 33. En Instagram esos Reels sacaron 2–12: el contenido sirve; Instagram no lo está repartiendo.
 
 Errores del informe automático: tomó solo la página de LinkedIn (54 impresiones) como si fuera todo LinkedIn; usó una cifra vieja de la Ficha #4 (14.956); dijo "0 comentarios por responder" cuando el perfil tiene 17; dio por causa el celular repetido sin comparar con YouTube.
+
+## Semana 2026-11-30 → 2026-12-06
+
+📸 No llegaron capturas del PERFIL personal de LinkedIn ni de YouTube: esas secciones quedan PENDIENTES.
+
+### LinkedIn — PERFIL PERSONAL (Samuel Sánchez C) — principal
+PENDIENTE: no llegaron capturas. Base de comparación: 23-29 nov = 32.565 impresiones, 23.383 alcanzados, 301 seguidores.
+
+### YouTube Shorts (IA con Samuel)
+PENDIENTE: no llegaron capturas y Windsor no tiene YouTube conectado. Shorts de la semana: 30-nov (ChatGPT · Gemini · Claude), 1-dic Gemini Live lee la letra pequeña, 2-dic alerta de precio con ChatGPT, 3-dic ChatGPT para dividir el paseo, 4-dic Google Fotos video maker, 5-dic Gemini Tasks gratis.
+
+### Instagram — "Te lo mando así" (primera semana del cambio)
+| Métrica | 30 nov–6 dic | 23–29 nov (última de IA) |
+|---|---|---|
+| Vistas totales | 1.092 | 277 (+294 %) |
+| Vistas de no seguidores | 853 (78 %) | 149 |
+| Interacciones | 14 (10 me gusta, 2 compartidos) | 7 |
+| Guardados / comentarios | 0 / 0 | 0 / 0 |
+| Seguidores | 76 (sin cambio) | 76 |
+
+| Fecha | Tipo | Tema | Vistas | Alcance | Me gusta | Comp. | Prom. visto | Omisión |
+|---|---|---|---|---|---|---|---|---|
+| 3-dic | Reel humor | Reunión rapidita de 5 min | 175 | 131 | 2 | 1 | 6,4 s | 47 % |
+| 5-dic | Reel humor | Sábado: el vecino y el taladro | 171 | 139 | 1 | 0 | 5,0 s | 54 % |
+| 1-dic | Reel humor | La quincena se despide a las 3 p. m. | 141 | 119 | 1 | 0 | 5,8 s | 56 % |
+| 4-dic | Reel ellos | Papá: "para el bus" | 136 | 120 | 1 | 0 | 4,6 s | 50 % |
+| 30-nov | Reel pareja | El último pedazo de torta | 132 | 113 | 3 | 1 | 4,0 s | 49 % |
+| 2-dic | Reel ellas | "¿Ya comiste?" | 129 | 107 | 1 | 0 | 4,4 s | 54 % |
+| 5-dic | Carrusel (8:40 a. m.) | Traducción de lo que dice mamá | 6 | 3 | 0 | 0 | — | — |
+Las 7 publicaciones del registro de frases aparecen en los datos. Imagen del domingo 6-dic aún no publicada al momento del informe. Comparación IG vs YouTube: no aplica (contenidos distintos desde el 30-nov) y sin datos de YouTube.
+
+### LinkedIn — página "IA con Samuel" (secundario)
+8 publicaciones, 245 impresiones (semana anterior 54). Más vista: Ficha #7 protección catódica (82); índice de fichas 65; #9 33; #8 30; #10 14; #12 9; #11 8; #13 4 (de hoy). 4 clics, 0 reacciones. Seguidores: 1. Vistas de página: 7 (2-dic).
+
+### Conclusiones
+- Instagram con frases ya llega a gente nueva (130-175 vistas por Reel vs 2-18 en la última semana de IA), pero no suma seguidores, guardados ni comentarios.
+- El humor de situación supera a la ternura en vistas y en segundos vistos (hipótesis: 3 vs 3 Reels).
+- El carrusel de la mañana casi no se reparte.
+- LinkedIn perfil y YouTube: sin datos, sin conclusiones.
