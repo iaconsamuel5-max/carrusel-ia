@@ -1,87 +1,54 @@
-import asyncio, subprocess, sys, os
-sys.path.insert(0, "/home/claude/carrusel-ia/plantillas/estilos")
-sys.path.insert(0, "/home/claude/carrusel-ia/plantillas/bitacora")
-from playwright.async_api import async_playwright
-from gen import BASE
-import music, numpy as np
-OUT = os.path.dirname(os.path.abspath(__file__)) + "/ficha14"
-os.makedirs(OUT, exist_ok=True)
-D, FPS = 13.2, 30
-rows = "".join(f'<tr id="r{i}"><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td></tr>' for i, (a, b, c, d) in enumerate([
-    ("Sin precalentar", "70 bar · 20,0 °C", "20 bar · −2,7 °C", "hielo e hidratos"),
-    ("Con precalentador", "70 bar · 26,6 °C", "20 bar · 5,0 °C", "controlado")]))
-body = f'''<div class="num" style="font-size:40px">Ficha #14</div><span class="tag">FICHA DE CAMPO · GAS Y PETRÓLEO</span>
-<h1 style="font-size:46px;margin-top:16px">La reguladora que <span class="hl">se congela</span></h1>
-<div style="font-family:Kalam;font-size:27px;margin-top:4px">Efecto Joule-Thomson: el gas se enfría cuando le bajas la presión.</div>
-<div style="position:relative;margin-top:10px;border:5px solid #FF6B2C;border-radius:14px;background:#FFFDF7;padding:6px">
-<canvas id="c" width="866" height="400" style="display:block"></canvas></div>
-<div class="card" style="margin-top:12px;padding:12px 22px"><div class="who">JOULE-THOMSON · expansión a entalpía constante en la válvula</div>
-<p style="font-size:29px;font-family:Inter;font-weight:700;line-height:1.3">ΔT ≈ μ<sub>JT</sub> × ΔP · gas natural ≈ 0,5 °C por bar</p>
-<p style="font-size:24px">70 → 20 bar desde 20 °C: 50 bar × 0,45 = <b style="background:#FFE14D;padding:0 8px">−22,7 °C → sale a −2,7 °C</b></p></div>
-<table style="width:100%;border-collapse:collapse;margin-top:12px;font-family:Kalam;font-size:24px;text-align:center;background:#FFFDF7">
-<tr style="background:#1E1E1E;color:#FFE14D;font-family:Marker;font-size:20px"><td>Estación</td><td>Entra</td><td>Sale</td><td>Riesgo</td></tr>{rows}
-<tr style="background:#FFF3E8"><td colspan="3" style="font-weight:700">Precalentador para 20.000 Sm³/h</td><td style="font-weight:700;color:#C0392B">≈ 68 kW</td></tr></table>
-<style>table td{{border:3px solid #FF6B2C;padding:0}} tr.on td{{background:#FFE14D;font-weight:700}}</style>
-<div style="font-family:Kalam;font-size:16px;margin-top:4px;color:#666">Cálculo con propiedades reales del metano. El gas real (con etano y propano) suele enfriarse un poco más. Regla de campo: 7 °F por cada 100 psi.</div>
-<div style="font-family:Kalam;font-size:24px;margin-top:8px;line-height:1.25"><b style="color:#FF6B2C">Lección:</b> el hielo por fuera de la reguladora es el aviso. Si el gas trae agua, los hidratos (sólidos de agua y gas) se forman incluso por encima de 0 °C y tapan pilotos, sensores y líneas. Mantén la salida por encima del punto de hidratos y de rocío, con margen.</div>
-<div class="card" style="margin-top:8px;padding:8px 22px;border-color:#2F6DB5"><div class="who">PROMPT IA (ChatGPT · Copilot · Gemini)</div>
-<p style="font-size:22px;line-height:1.25">"Mi estación reduce de [bar] a [bar], el gas entra a [°C], caudal [Sm³/h], composición [%]. Estima la temperatura de salida por Joule-Thomson, el riesgo de hidratos y los kW de precalentamiento."</p></div>
-<div style="position:absolute;left:0;right:0;bottom:-36px;display:flex;justify-content:space-between;font-family:Kalam;font-weight:700;font-size:27px"><span>Samuel Sánchez · <span style="color:#FF6B2C">IA con Samuel</span></span><span>Guárdala para el taller 📌</span></div>'''
-JS = r'''<script>
-const c=document.getElementById('c'),x=c.getContext('2d');
-const ez=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
-const fmt=(v,d)=>v.toFixed(d).replace('.',',');
-function rr(X,Y,W,H,r,f,s){x.beginPath();x.roundRect(X,Y,W,H,r);x.fillStyle=f;x.fill();if(s){x.lineWidth=4;x.strokeStyle='#1E1E1E';x.stroke()}}
-function thermo(X,Y,T,lab){rr(X-14,Y,28,130,14,'#FFFDF7',1);const f=Math.max(0.05,Math.min(1,(T+10)/40));const col=T<1?'#2F6DB5':T<10?'#5DADE2':'#E63946';
- x.fillStyle=col;x.fillRect(X-6,Y+120-f*110,12,f*110);x.beginPath();x.arc(X,Y+136,18,0,7);x.fill();x.lineWidth=4;x.strokeStyle='#1E1E1E';x.stroke();
- x.fillStyle='#1E1E1E';x.font='700 22px Inter';x.textAlign='center';x.fillText(fmt(T,1)+' °C',X,Y-12);x.font='700 16px Kalam';x.fillText(lab,X,Y-36)}
-let dist=0,lt=0;
-window.draw=function(t){
- const H=ez((t-6.2)/1.2);const Tin=20+6.6*H,Tout=Math.max(-2.7,Math.min(20,20-22.7*ez(t/2.5)))+7.7*H;
- const ice=Math.max(0,Math.min(1,(t-1.5)/3))*(1-ez((t-7.2)/2));
- dist+=(t-lt)*120;lt=t;x.clearRect(0,0,866,392);x.textAlign='center';
- // tuberia
- x.lineCap='butt';x.lineWidth=46;x.strokeStyle='#1E1E1E';x.beginPath();x.moveTo(10,250);x.lineTo(856,250);x.stroke();
- x.lineWidth=36;x.strokeStyle='#D6DBE1';x.beginPath();x.moveTo(10,250);x.lineTo(856,250);x.stroke();
- const dn=(xx)=>xx<430;for(let i=0;i<46;i++){let px=((i*37+dist*(i%2?1:1.6))%850)+10;const hi=px<430;x.fillStyle=hi?'#E67E22':'#5DADE2';x.beginPath();x.arc(px,240+((i*13)%22),hi?6:4,0,7);x.fill()}
+from fichalib import ficha
+# Ficha #14 rehecha 2026-12-07 con el formato obligatorio (instrumentos + gráfica + repaso 13,2-18 s).
+# Cálculo CoolProp (metano): 70 bar 20 °C -> 20 bar -2,74 °C; 26,6 °C -> 5,05 °C; 20.000 Sm3/h (15 °C) -> 68,6 kW.
+JS = r"""
+const N=['1. Abre la reguladora: 70 → 20 bar','2. Sin precalentar: sale a −2,7 °C','3. Enciende el precalentador: 68 kW','4. Salida estable a 5,0 °C ✔'];
+function st(tq){const t=Math.min(tq,13.19);const H=ez((t-6.8)/1.6);const P2=70-50*ez(t/1.8);
+ const drop=(70-P2)/50*22.7;const Tin=20+6.6*H;const Tout=Tin-drop-(0)+0*H;return {t,H,P2,Tin,Tout:Tin-drop+(H>0?(-0.0):0)}}
+function termo(X,Y,val,lab){x.strokeStyle='#1E1E1E';x.lineWidth=5;x.beginPath();x.moveTo(X+48,Y+70);x.lineTo(X+48,160);x.stroke();
+ rr(X,Y,96,72,10,'#2F6DB5',1);lcd(X+7,Y+8,82,36,fmt(val,1),'°C',val<0?'#1F4E9A':'#1E1E1E');
+ T('TERMÓMETRO',X+48,Y+62,'700 11px Inter','#FFE14D')}
+window.draw=function(tt){const s=st(tt),{t,H,P2,Tin}=s;const Tout=Tin-(70-P2)/50*(22.7-1.1*H);const k=Math.min(3,Math.floor(t/3.3));
+ x.clearRect(0,0,866,420);
+ rr(14,12,470,42,10,(k==1)?'#FBE3E1':'#FFFDF7',1);T(N[k],249,41,'700 21px Kalam',k==1?'#E63946':(k==3?'#2E9E5B':'#1E1E1E'));
+ // tuberia y flujo
+ x.lineWidth=40;x.strokeStyle='#1E1E1E';x.beginPath();x.moveTo(10,180);x.lineTo(856,180);x.stroke();
+ x.lineWidth=30;x.strokeStyle='#D6DBE1';x.beginPath();x.moveTo(10,180);x.lineTo(856,180);x.stroke();
+ for(let i=0;i<40;i++){const px=((i*37+t*(i%2?110:170))%846)+10;const hi=px<470;x.fillStyle=hi?(H>0.3?'#E67E22':'#B07A4F'):(Tout<0?'#2F6DB5':'#5DADE2');x.beginPath();x.arc(px,172+((i*13)%18),hi?5:3.5,0,7);x.fill()}
  // precalentador
- rr(110,200,150,100,10,H>0.05?'#FF6B2C':'#C3CBD3',1);x.fillStyle='#1E1E1E';x.font='700 18px Kalam';x.fillText('precalentador',185,320+0);
- if(H>0.05){for(let k=0;k<3;k++){x.strokeStyle='#E63946';x.lineWidth=4;const yy=196-((t*30+k*12)%30);x.beginPath();x.moveTo(150+k*35,yy);x.quadraticCurveTo(160+k*35,yy-10,150+k*35,yy-20);x.stroke()}
-  x.fillStyle='#fff';x.font='700 20px Inter';x.fillText('68 kW',185,256)} else {x.fillStyle='#555';x.font='700 18px Inter';x.fillText('apagado',185,256)}
- // valvula reguladora
- const VX=450;x.fillStyle='#FFFDF7';x.strokeStyle='#1E1E1E';x.lineWidth=5;x.beginPath();x.moveTo(VX-40,215);x.lineTo(VX+40,285);x.lineTo(VX+40,215);x.lineTo(VX-40,285);x.closePath();x.fill();x.stroke();
- x.beginPath();x.moveTo(VX,250);x.lineTo(VX,170);x.stroke();rr(VX-45,120,90,50,22,'#7FA7D9',1);x.fillStyle='#1E1E1E';x.font='700 18px Kalam';x.fillText('reguladora',VX,108);
+ rr(40,150,130,60,10,H>0.05?'#FF6B2C':'#C3CBD3',1);T(H>0.05?'68 kW':'apagado',105,187,'700 19px Inter',H>0.05?'#fff':'#555');T('precalentador',105,228,'700 16px Kalam');
+ if(H>0.05)for(let q=0;q<3;q++){x.strokeStyle='#E63946';x.lineWidth=3;const yy=146-((t*30+q*10)%24);x.beginPath();x.moveTo(75+q*30,yy);x.quadraticCurveTo(83+q*30,yy-8,75+q*30,yy-16);x.stroke()}
+ // manometros (presion) y termometros (temperatura)
+ x.strokeStyle='#1E1E1E';x.lineWidth=5;[[240],[600]].forEach(([X])=>{x.beginPath();x.moveTo(X,150);x.lineTo(X,160);x.stroke()});
+ manometro(240,110,34,70,100,'bar','entrada',0);manometro(600,110,34,P2,100,'bar','salida',0);
+ termo(290,70,Tin,'T entrada');termo(650,70,Tout,'T salida');
+ // reguladora
+ const VX=470;x.fillStyle='#FFFDF7';x.strokeStyle='#1E1E1E';x.lineWidth=4;x.beginPath();x.moveTo(VX-28,155);x.lineTo(VX+28,205);x.lineTo(VX+28,155);x.lineTo(VX-28,205);x.closePath();x.fill();x.stroke();
+ x.beginPath();x.moveTo(VX,180);x.lineTo(VX,118);x.stroke();rr(VX-36,84,72,36,16,'#7FA7D9',1);T('reguladora',VX,76,'700 15px Kalam');
  // hielo
- if(ice>0.02){x.globalAlpha=ice;for(let i=0;i<70;i++){const px=VX-20+((i*41)%330),py=222+((i*29)%56);x.fillStyle=i%3?'#EAF6FF':'#FFFFFF';x.beginPath();x.arc(px,py,4+(i%4),0,7);x.fill()}
-  x.strokeStyle='#5DADE2';x.lineWidth=3;for(let i=0;i<6;i++){const px=VX+30+i*50,py=210;x.beginPath();for(let a=0;a<6;a++){const an=a*Math.PI/3;x.moveTo(px,py);x.lineTo(px+Math.cos(an)*12,py+Math.sin(an)*12)}x.stroke()}
-  x.globalAlpha=1;x.fillStyle='#2F6DB5';x.font='700 30px Marker';if(Math.floor(t*2.5)%2==0&&t<6.2)x.fillText('¡HIELO!',VX+190,352)}
- // presiones
- x.fillStyle='#1E1E1E';x.font='700 22px Inter';x.fillText('70 bar',330,330);x.fillText('20 bar',640,330);
- thermo(330,64,Tin,'entra');thermo(760,64,Tout,'sale');
- if(H>0.5){x.fillStyle='#2E9E5B';x.font='700 24px Kalam';x.fillText('✔ salida a 5 °C',640,375)}
- document.getElementById('r0').className=H<0.5?'on':'';document.getElementById('r1').className=H>=0.5?'on':'';
-};</script>'''
-
-async def main(static=None):
-    html = "/home/claude/bitacora/ficha14.html"
-    open(html, "w").write(BASE.replace("BODY", body).replace("height:1350px", "height:1440px").replace("</body>", JS + "</body>"))
-    async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path="/usr/bin/google-chrome")
-        pg = await b.new_page(viewport={"width": 1080, "height": 1440})
-        await pg.goto("file://" + html); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(800)
-        if static is not None:
-            for s in static:
-                await pg.evaluate(f"draw({s})"); await pg.screenshot(path=f"{OUT}/frame_{s}.jpg", type="jpeg", quality=90)
-            await b.close(); return
-        ff = subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-framerate",str(FPS),"-i","-","-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",OUT+"/v.mp4"], stdin=subprocess.PIPE)
-        for f in range(int(D*FPS)):
-            await pg.evaluate(f"draw({f/FPS})"); ff.stdin.write(await pg.screenshot(type="jpeg", quality=92))
-        await pg.evaluate("draw(11.0)"); await pg.screenshot(path=OUT+"/imagen_linkedin.jpg", type="jpeg", quality=92)
-        await b.close(); ff.stdin.close(); ff.wait()
-    SR = music.SR; s = np.zeros(int(D*SR))
-    for k in (6.2,):
-        cl = music.clank(); i = int(k*SR); s[i:i+len(cl)] += cl[:len(s)-i]
-    music.write(OUT+"/m.wav", music.mix(D, "corporate", sfx=s))
-    subprocess.run(["ffmpeg","-y","-loglevel","error","-i",OUT+"/v.mp4","-i",OUT+"/m.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",OUT+"/video_linkedin.mp4"], check=True)
-    for f in ("v.mp4", "m.wav"): os.remove(OUT+"/"+f)
-asyncio.run(main(static=[float(a) for a in sys.argv[1:]] or None))
+ const ice=Math.max(0,Math.min(1,-Tout/2.7))*(Tout<0.5?1:0);
+ if(ice>0.02){x.globalAlpha=ice;for(let i=0;i<55;i++){const px=VX-10+((i*41)%300),py=160+((i*29)%42);x.fillStyle=i%3?'#EAF6FF':'#FFFFFF';x.beginPath();x.arc(px,py,3+(i%4),0,7);x.fill()}x.globalAlpha=1;
+  if(Math.floor(tt*2.5)%2==0)T('¡HIELO! riesgo de hidratos',VX+170,226,'700 20px Marker','#2F6DB5')}
+ if(k==3)T('✔ salida a 5,0 °C',VX+170,226,'700 20px Kalam','#2E9E5B');
+ T('70 bar',360,226,'700 17px Inter');T('20 bar',790,226,'700 17px Inter');
+ // grafica temperatura de salida
+ const pts=[],pin=[];for(let q=0;q<=t;q+=0.05){const r=st(q);const to=r.Tin-(70-r.P2)/50*(22.7-1.1*r.H);pts.push([q,to]);pin.push([q,r.Tin])}
+ const g=chart({X:14,Y:240,W:836,H:176,title:'Temperatura en el tiempo (termómetros de entrada y salida)',xmin:0,xmax:13.2,ymin:-6,ymax:30,yt:[-5,0,10,20,30],xt:[],
+  xlabel:'abre reguladora · sin precalentar · precalentador ON · estable',ylabel:'°C',bands:[{y1:-6,y2:0,col:'rgba(47,109,181,.12)'}],
+  hl:[{y:0,col:'#E63946',lab:'0 °C: hielo'}],
+  series:[{pts:pin,col:'#FF6B2C',w:3,dot:true,lab:'entra',lx:-46,ly:-10},{pts,col:'#2F6DB5',w:4,dot:true,lab:'sale '+fmt(Tout,1)+' °C',lx:-120,ly:22}]});
+ rowsOn(k,tt,{0:0,1:0,2:1,3:2});
+};"""
+ficha(14, "GAS Y PETRÓLEO",
+ 'La reguladora que <span class="hl">se congela</span>',
+ 'Efecto Joule-Thomson: el gas se enfría cuando le bajas la presión.',
+ 'JOULE-THOMSON · EXPANSIÓN A ENTALPÍA CONSTANTE',
+ '<b>ΔT ≈ μ<sub>JT</sub> × ΔP</b> · gas natural ≈ 0,5 °C por bar.<br>70 → 20 bar: sin precalentar <b style="background:#FFE14D;padding:0 6px;white-space:nowrap">sale a −2,7 °C</b> · con precalentador <b style="background:#FFE14D;padding:0 6px;white-space:nowrap">sale a 5,0 °C</b>',
+ ["Caso", "Entra → Sale", "Resultado"],
+ [["Sin precalentar", "70 bar · 20,0 °C → 20 bar · −2,7 °C", "hielo e hidratos"],
+  ["Con precalentador", "70 bar · 26,6 °C → 20 bar · 5,0 °C", "controlado"],
+  ["20.000 Sm³/h (ejemplo)", "calentar el gas +6,6 °C", "≈ 68 kW"]],
+ 'Cálculo con propiedades reales del metano (CoolProp). El gas real, con etano y propano, suele enfriarse un poco más. Regla de campo: 7 °F por cada 100 psi.',
+ 'el hielo por fuera de la reguladora es el aviso. Si el gas trae agua, los hidratos (sólidos de agua y gas) se forman incluso por encima de 0 °C y tapan pilotos, sensores y líneas. Mantén la salida por encima del punto de hidratos y de rocío, con margen.',
+ 'Mi estación reduce de [bar] a [bar], el gas entra a [°C], caudal [Sm³/h], composición [%]. Estima la temperatura de salida por Joule-Thomson, el riesgo de hidratos y los kW de precalentamiento.',
+ JS, still=11.5)
