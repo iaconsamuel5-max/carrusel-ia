@@ -16,7 +16,7 @@
 2026-12-06 | ficha | Ficha de campo #13: pH 2 no es "un poquito" más ácido (química; escala log, NaOH para 100 m³: pH3 4 kg, pH2 40 kg, pH1 400 kg; desde COLA) | página: publicada (urn:li:share:7535309148519968768)
 2026-12-06 | pagina | Resumen de la semana 30 nov–6 dic (fichas #7–#13, imagen linkedin/pagina/2026-12-06_semana.jpg) | página: publicada (urn:li:share:7535377429125591040)
 2026-12-06 | pagina | Empieza aquí: índice actualizado (13 fichas por área; linkedin/pagina/empieza_aqui.jpg) — pedir a Samuel fijarla | página: publicada (urn:li:share:7535377464571768832)
-COLA 2026-12-07 | ficha | Ficha de campo #14: La reguladora que se congela (gas y petróleo; Joule-Thomson 70→20 bar: 20 °C → −2,7 °C; precalentador 68 kW para 20.000 Sm³/h; hidratos) | archivos: linkedin/cola/ficha14/ (pedida por Samuel 2026-11-30: #14 petróleo/gas)
+2026-12-07 | ficha | Ficha de campo #14: La reguladora que se congela (gas y petróleo; manómetro + termómetro; Joule-Thomson 70→20 bar: 20 °C → −2,7 °C; precalentador 68 kW para 20.000 Sm³/h; hidratos; desde COLA) | página: PENDIENTE
 COLA 2026-12-08 | taller3d | Taller 3D #1: Por dentro de una reguladora de gas (serie aparte, NO usa número de ficha) | archivos: linkedin/cola/taller3d_1/
 COLA 2026-12-10 | datos | Datos en campo #1 – Chiller encendido de noche (datos reales BDG2; serie aparte, NO usa número de ficha) | archivos: linkedin/cola/datos_1/
 COLA 2026-12-12 | taller3d | Taller 3D #2: Así cavita una bomba (serie aparte) | archivos: linkedin/cola/taller3d_2/

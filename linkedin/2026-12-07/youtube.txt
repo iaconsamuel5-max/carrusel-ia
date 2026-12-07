@@ -1,0 +1,11 @@
+TÍTULO:
+Bajar el gas de 70 a 20 bar lo enfría 23 °C ¿y la reguladora?
+
+DESCRIPCIÓN:
+Al bajar el gas natural de 70 a 20 bar, el efecto Joule-Thomson lo enfría de 20 °C a unos −2,7 °C (metano puro, cálculo con propiedades reales).
+Si el gas trae agua, la reguladora se congela o se forman hidratos que tapan pilotos y líneas. Por eso las estaciones llevan precalentador (≈68 kW para 20.000 Sm³/h, ejemplo).
+Ficha de campo #14 · IA con Samuel
+#Shorts #mantenimiento #ingenieria #GasNatural #OilAndGas
+
+ETIQUETAS:
+gas natural, Joule-Thomson, reguladora de gas, estación de regulación, hidratos, precalentador de gas, gasoductos, oil and gas, instrumentación, mantenimiento industrial, ingeniería
