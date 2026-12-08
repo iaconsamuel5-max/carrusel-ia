@@ -1,0 +1,11 @@
+TÍTULO:
+Así funciona una reguladora de gas por dentro (sin electricidad)
+
+DESCRIPCIÓN:
+Una reguladora mantiene la presión de salida con un balance de fuerzas: el resorte (consigna) empuja el diafragma y la presión de salida lo empuja de vuelta.
+Si el consumo sube, el obturador abre; si baja, cierra contra el asiento. Si falla el resorte o el diafragma, la presión aguas abajo se cae o se dispara.
+Taller 3D #1 · IA con Samuel (simulación ilustrativa, valores de ejemplo)
+#Shorts #mantenimiento #ingenieria #GasNatural #Instrumentación
+
+ETIQUETAS:
+reguladora de gas, regulador de presión, diafragma, válvula reguladora, gas natural, estación de regulación, instrumentación, control de presión, mantenimiento industrial, ingeniería, válvulas
