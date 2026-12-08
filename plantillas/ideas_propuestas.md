@@ -184,3 +184,15 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
 3. **El "¿ya llegaste?"** (reel) — "Amor también es escribir '¿ya *llegaste*?' y no poder dormirse hasta que conteste."
    - Mini historia: ELLA en la cama con el celular, los ojos se le cierran solos; en pantalla "¿Ya llegaste?" con el chulito gris; cabecea dos veces; al segundo 3 vibra el celular: "Ya llegué 💛" y, al lado, ÉL en la puerta de su casa con las llaves; ella se queda dormida al instante sonriendo con el celular en el pecho.
    - Por qué la enviarían: se lo mandan los novios que no viven juntos, y también mamás e hijos; es de etiquetar a esa persona que siempre espera el mensaje.
+
+## 2026-12-08 (Te lo mando así)
+(Propuesta enviada el 7-dic por la noche. Martes → IMAGEN "frase para mandar", 1080×1350 + historia 1080×1920 con `plantillas/frases/muestras_reflexivas.py`. La imagen anterior (6-dic, luces enredadas) fue estilo 1 tierno, así que mañana NO va estilo 1. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro ni a los ejemplos aprobados pendientes ("Lo que hoy te pesa… Atte: tu yo del futuro", "Hay personas que no llegan a arreglarte la vida…", "Ella no es perfecta. Es de verdad…").)
+1. ★ **La alarma de las 5 a. m.** (imagen, estilo 2: noche con lluvia / motivación) — "Nadie aplaude los días que te levantaste *sin ganas*… pero fueron esos los que te trajeron hasta aquí." Firma: "Atte: la alarma de las 5 a. m."
+   - Escena: calle de madrugada con lluvia fina y faroles, una ventana con la luz prendida y un paraguas saliendo por la puerta; frase amarilla gruesa en Nunito y la firma abajo.
+   - A quién se la mandarían: al que madruga a trabajar o estudiar (el hermano que va a la universidad, la amiga del turno de la mañana, el compañero de trabajo) con "esto es para ti".
+2. **Lo que les dices a los demás** (imagen, estilo 3: página de libro) — "Ojalá un día te digas *a ti* lo que siempre les dices a los demás: 'tranquilo, eso le pasa a cualquiera'."
+   - Escena: página de libro con textura de papel, frase en Fraunces 400, una esquina doblada y "— @telomandoasi" abajo.
+   - A quién se la mandarían: al amigo o amiga que es muy duro consigo mismo cuando se equivoca; también se la guardan para ellos mismos.
+3. **La sombrilla** (imagen, estilo 4: ilustración romántica) — "Él no te promete la luna. Te promete que, si llueve, la *sombrilla* es tuya." Remate en rojo: "Y se moja él."
+   - Escena: ÉL y ELLA caminando bajo la lluvia; él inclina la sombrilla hacia ella, que va seca y sonriendo, mientras a él le escurre el agua por el hombro; frase en Fraunces blanco y remate en rojo.
+   - A quién se la mandarían: a la pareja ("tú eres este") o lo etiquetan en los comentarios; diciembre en Medellín es de aguaceros, así que se siente de hoy.
