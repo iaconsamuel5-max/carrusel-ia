@@ -196,3 +196,16 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
 3. **La sombrilla** (imagen, estilo 4: ilustración romántica) — "Él no te promete la luna. Te promete que, si llueve, la *sombrilla* es tuya." Remate en rojo: "Y se moja él."
    - Escena: ÉL y ELLA caminando bajo la lluvia; él inclina la sombrilla hacia ella, que va seca y sonriendo, mientras a él le escurre el agua por el hombro; frase en Fraunces blanco y remate en rojo.
    - A quién se la mandarían: a la pareja ("tú eres este") o lo etiquetan en los comentarios; diciembre en Medellín es de aguaceros, así que se siente de hoy.
+
+## 2026-12-09 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(Propuesta enviada el 8-dic por la noche. Miércoles → REEL de SUPERACIÓN / MOTIVACIÓN con personajes (estilo ej5), 7-9 s, remate antes del segundo 4, música 'romantic' suave que sube al final y cierre con línea de serie "Cada día una de estas · Sigue a @telomandoasi". Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro (alarma de las 5 a. m., yo del futuro, celular que se carga, vela) ni a propuestas anteriores (lápiz con borrador, planta que nadie mira).)
+1. ★ **Las tres empanadas** (reel, superación: el negocio pequeño que crece) — "El primer día vendió *tres* empanadas… y una se la comió ella. Hoy le hacen fila."
+   - Mini historia: ELLA abre su puesto con un letrero de cartulina escrito a mano; un contador marca "Vendidas: 3", ella mira la última, se encoge de hombros y se la come; al segundo 2 el calendario pasa hojas volando y la cartulina se cambia por un aviso pintado; antes del segundo 4 aparece una fila de clientes que sale del cuadro y ella sonríe con la paila humeando.
+   - Por qué la enviarían: se lo mandan a la amiga, la mamá o el primo que está empezando un negocio y siente que no vende ("así empezaste tú"); es situación colombiana concreta y tiene un toque de humor.
+2. **El de las canas en clase** (reel, superación: estudiar grande) — "Lo miraban raro por entrar a estudiar a los 45… ahora lo miran en la *foto* del grado."
+   - Mini historia: ÉL, con canas, se sienta en un pupitre que le queda pequeño entre jóvenes que voltean a mirarlo; noches estudiando con el tinto al lado y el cuaderno lleno; antes del segundo 4 lanza el birrete al aire y en la foto del grado aparecen los mismos compañeros abrazándolo.
+   - Por qué la enviarían: se lo mandan al papá, la tía o el compañero que está estudiando "ya grande" o que dice que ya se le pasó el tiempo.
+3. **El hueco de la loma** (reel, superación con humor: caer y aprender) — "Te caíste. Bien. Ahora ya sabes *dónde* estaba el hueco."
+   - Mini historia: ELLA sube en bicicleta una loma de barrio y cae en un hueco (se queda sentada, despeinada, con cara de "¿en serio?"); se levanta y se sacude; al segundo 3 vuelve a pasar, esquiva el hueco con un saltico, le guiña el ojo y llega arriba con los brazos en alto.
+   - Por qué la enviarían: se lo mandan a quien acaba de tener un tropiezo (un examen perdido, un trabajo que no salió, una ruptura) para animarlo sin sermones.
