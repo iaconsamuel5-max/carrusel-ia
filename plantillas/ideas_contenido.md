@@ -356,3 +356,20 @@ REGLAS:
 
 - MÚSICA QUE ROTA (Samuel 2026-12-09: "que no se vuelva rutinario"): plantillas/estilos/music.py tiene 6 estilos: corporate, lofi, tech, acoustic, cinematic, industrial. Samuel escuchó las 6 y SOLO aprobó 'corporate' e 'industrial': todo video de LinkedIn/YouTube alterna entre esos dos (music.style_for(número) ya lo hace en las fichas; en Taller 3D y Datos en campo no repetir el de la pieza anterior). No usar lofi, tech, acoustic ni cinematic. Muestras: muestras_musica_fichas.mp4 (enviado a Samuel).
 - FORMATO CON SAMUEL EN CÁMARA (Samuel 2026-12-09): formato A = Samuel en un círculo en una esquina mientras corre la animación 3D. Él graba escenas cortas (1 frase cada una, 1 s quieto antes y después) y la animación se re-sincroniza a los tiempos de su voz. Primera pieza: brida en estrella (8 escenas). Fichas y 3D siguen; 1 pieza por semana con él en cámara cuando mande grabaciones.
+
+# LINKEDIN: PLAN NUEVO DESDE EL LUNES 2026-12-14 (aprobado por Samuel 2026-12-09) — MANDA SOBRE "3 SERIES"
+OBJETIVO: 5.000 seguidores y luego vender asesorías en mantenimiento + IA. Que la gente SIGA a Samuel, no solo vea fichas.
+3 PILARES (todo encaja en uno): (1) Energía que se pierde: bombas, motores, variadores, chillers, aire comprimido; (2) Instrumentación y medición (su terreno de 20 años en Oil & Gas); (3) IA aplicada al mantenimiento. Eólica/solar/pH solo si se conectan con un pilar.
+CALENDARIO (5 publicaciones; sábado y domingo NO se publica en LinkedIn; tampoco 25-dic ni 1-ene):
+- LUNES · SERIE "Tu bomba te está cobrando de más" (ficha nueva o pieza de la cola de bombas). Partes: leyes de afinidad (P ∝ n³: −20 % velocidad ≈ −49 % potencia), bomba lejos del BEP, recortar impulsor vs variador, bomba sobredimensionada, dos bombas en paralelo no dan el doble. En el correo, pedir a Samuel que comente en la publicación viral de la bomba (53.986 impresiones): "Parte N aquí 👉".
+- MARTES · VIDEO 3D (Taller 3D). Si Samuel mandó grabaciones, la pieza va CON ÉL EN CÍRCULO (formato A) sincronizada a su voz. Si no grabó a tiempo, su pieza se corre al siguiente martes y ese día va la mejor pieza 3D disponible.
+- MIÉRCOLES · "LO QUE NO TE ENSEÑAN EN LA U" (historias de campo de Samuel, en primera persona, SOLO con lo que él contó; nunca inventar detalles). Texto corto + una imagen/video simple con el tip. Siempre con nota de seguridad profesional cuando aplique.
+- JUEVES · PIEZA GUARDABLE: ficha del BANCO (la más antigua) o carrusel/checklist; el 17-dic va la prueba en inglés.
+- VIERNES · IA APLICADA AL MANTENIMIENTO (caso práctico + prompt). Revisar con WebSearch las noticias de la semana (gas/energía en Colombia, IA industrial, mantenimiento); si hay una fuerte, conectar con ella (técnico, sin política, nunca sobre la empresa de Samuel).
+REGLAS: nada de imágenes recargadas de texto: todo con movimiento, una idea a la vez, letra grande. Gancho en la línea 1. Responder comentarios en la primera hora. Música: solo corporate e industrial.
+BANCO DE HISTORIAS (contadas por Samuel el 2026-12-09; usar en este orden, una por miércoles):
+1. El contactor se puede probar a mano: hundiendo el centro (donde se nota que clava cuando la bobina enclava) el contactor cierra mecánicamente; nadie se lo enseñó en la teoría. NOTA DE SEGURIDAD obligatoria: al hundirlo a mano arranca la carga; solo con autorización, sabiendo qué va a arrancar, o con el circuito de potencia desenergizado verificando continuidad de contactos con multímetro.
+2. El "mal contacto" que no se ve: revisas y en apariencia todo está bien, pero la bornera está sulfatada y por eso el equipo falla.
+3. El equipo que no prende por la alimentación: si el voltaje que le llega se sale del rango que pide (por encima o por debajo), el equipo se bloquea o no arranca. (Pedir a Samuel un ejemplo con valores reales antes de publicar; no inventar cifras.)
+4. Mover el regulador y mirar aguas abajo: al mover un regulador de gas ves cómo cambia la presión aguas abajo, y qué pasa cuando lo cierras o lo abres del todo; así se entiende de verdad cómo trabaja.
+Cuando se acabe el banco, en el correo del martes pedirle a Samuel 1 historia nueva por nota de voz o texto.

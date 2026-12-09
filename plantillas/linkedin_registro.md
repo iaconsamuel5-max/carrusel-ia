@@ -20,19 +20,22 @@
 2026-12-08 | taller3d | Taller 3D #1: Por dentro de una reguladora de gas (gas; manómetro + gráfica de presión; gancho: sin electricidad ni controlador, pero si falla resorte/diafragma la presión se cae o se dispara; desde COLA) | página: publicada (urn:li:share:7536033887353810944)
 COLA 2026-12-10 | datos | Datos en campo #1 – Chiller encendido de noche (datos reales BDG2; serie aparte, NO usa número de ficha) | archivos: linkedin/cola/datos_1/
 COLA 2026-12-12 | taller3d | Taller 3D #2: Así cavita una bomba (serie aparte) | archivos: linkedin/cola/taller3d_2/
-COLA 2026-12-17 | datos | Datos en campo #2 – La bomba avisó 60 horas antes (datos reales Kaggle pump sensor; serie aparte) | archivos: linkedin/cola/datos_2/
+COLA 2026-12-14 | datos | Datos en campo #2 – La bomba avisó 60 horas antes (datos reales Kaggle pump sensor; serie aparte) | archivos: linkedin/cola/datos_2/
 COLA 2026-12-15 | taller3d | Taller 3D #3: Un contactor por dentro (serie aparte) | archivos: linkedin/cola/taller3d_3/
 COLA 2026-12-13 | ficha | Ficha de campo #15: Se va la luz: ¿dónde queda el cilindro? (neumática + PLC; 5/2 biestable vs monoestable ante corte, F = P×A a 6 bar) | archivos: linkedin/cola/ficha15/ (aprobada por Samuel 2026-12-05)
 2026-12-09 | ficha | Ficha de campo #16: ¿Tarjeta dañada? Revisa en este orden (electrónica; multímetro + ESR; gancho: tarjetas que se cambian solo tenían un condensador seco; vida ×2 por cada 10 °C menos; desde COLA) | página: publicada (urn:li:share:7536396318152364032)
 COLA 2026-12-11 | ficha | Ficha de campo #17: Un borne flojo es un bombillo encerrado (tableros; termografía NETA, pinza 100 A, P=I²R) | archivos: linkedin/cola/ficha17/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-14 | ficha | Ficha de campo #18: Tu torre bota agua por la purga (torres de enfriamiento; conductímetro, ciclos vs reposición) | archivos: linkedin/cola/ficha18/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-16 | ficha | Ficha de campo #19: Agua helada "por si acaso" sale cara (chiller; R-134a CoolProp, kW vs setpoint) | archivos: linkedin/cola/ficha19/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-18 | ficha | Ficha de campo #20: 1 mm de incrustación te quita la mitad (intercambiadores; U vs espesor) | archivos: linkedin/cola/ficha20/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-20 | ficha | Ficha de campo #21: ¿Por qué 500 kV? Por las pérdidas (transmisión; 115/230/500 kV) | archivos: linkedin/cola/ficha21/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-21 | ficha | Ficha de campo #22: Aguanta la corriente… no la distancia (cables y calibres; NTC 2050 310.16, caída de tensión) | archivos: linkedin/cola/ficha22/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-23 | ficha | Ficha de campo #23: ¿SUB o SBU? El modo decide quién paga la noche (solar; inversor híbrido, SOC 24 h) | archivos: linkedin/cola/ficha23/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-25 | ficha | Ficha de campo #24: Doble viento = 8 veces la energía (eólica; anemómetro, P vs v³, Betz) | archivos: linkedin/cola/ficha24/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-27 | ficha | Ficha de campo #25: La fórmula que pone techo al chiller (fórmulas; COP de Carnot con manómetros) | archivos: linkedin/cola/ficha25/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-28 | ficha | Ficha de campo #26: ¿Magnético para diésel? No va a medir (instrumentos; conductividad vs mínimo 5 µS/cm) | archivos: linkedin/cola/ficha26/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-19 | taller3d | Taller 3D #4: NPT, BSPT o BSPP: no son iguales (hidráulica; galga de roscas, pie de rey, prueba de presión) | archivos: linkedin/cola/taller3d_4/ (aprobada por Samuel 2026-12-05)
-COLA 2026-12-30 | ficha | Ficha de campo #27: ¿Dónde falla el rodamiento? (rodamientos; analizador de vibraciones, BPFO/BPFI, ISO 15243) | archivos: linkedin/cola/ficha27/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-24 | ficha | Ficha de campo #18: Tu torre bota agua por la purga (torres de enfriamiento; conductímetro, ciclos vs reposición) | archivos: linkedin/cola/ficha18/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #19: Agua helada "por si acaso" sale cara (chiller; R-134a CoolProp, kW vs setpoint) | archivos: linkedin/cola/ficha19/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #20: 1 mm de incrustación te quita la mitad (intercambiadores; U vs espesor) | archivos: linkedin/cola/ficha20/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #21: ¿Por qué 500 kV? Por las pérdidas (transmisión; 115/230/500 kV) | archivos: linkedin/cola/ficha21/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #22: Aguanta la corriente… no la distancia (cables y calibres; NTC 2050 310.16, caída de tensión) | archivos: linkedin/cola/ficha22/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #23: ¿SUB o SBU? El modo decide quién paga la noche (solar; inversor híbrido, SOC 24 h) | archivos: linkedin/cola/ficha23/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #24: Doble viento = 8 veces la energía (eólica; anemómetro, P vs v³, Betz) | archivos: linkedin/cola/ficha24/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #25: La fórmula que pone techo al chiller (fórmulas; COP de Carnot con manómetros) | archivos: linkedin/cola/ficha25/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #26: ¿Magnético para diésel? No va a medir (instrumentos; conductividad vs mínimo 5 µS/cm) | archivos: linkedin/cola/ficha26/ (aprobada por Samuel 2026-12-05)
+COLA 2026-12-22 | taller3d | Taller 3D #4: NPT, BSPT o BSPP: no son iguales (hidráulica; galga de roscas, pie de rey, prueba de presión) | archivos: linkedin/cola/taller3d_4/ (aprobada por Samuel 2026-12-05)
+BANCO | ficha | Ficha de campo #27: ¿Dónde falla el rodamiento? (rodamientos; analizador de vibraciones, BPFO/BPFI, ISO 15243) | archivos: linkedin/cola/ficha27/ (aprobada por Samuel 2026-12-05)
+
+COLA 2026-12-17 | en | English test #1: 1¼ turns. No leaks. (tube fittings 3D, inglés; PRUEBA DE IDIOMA: comparar impresiones a 5 días con una ficha en español) | archivos: linkedin/cola/en_1/
+COLA 2026-12-29 | taller3d | Taller 3D #5: Brida, aprieta en estrella (ASME PCC-1, 8 pernos, pasadas 30/70/100 % + repaso; video 1080x1920; si Samuel mandó sus grabaciones, usar la versión CON SU VOZ en círculo) | archivos: linkedin/cola/taller3d_5/
