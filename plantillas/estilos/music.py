@@ -124,5 +124,5 @@ def track_new(D,style):
 _old_track=track
 def track(D,style):
     return track_new(D,style) if style in NEW else _old_track(D,style)
-FICHA_ROTATION=['corporate','lofi','tech','acoustic','cinematic','industrial']
+FICHA_ROTATION=['corporate','industrial']  # Samuel 2026-12-09: solo le gustan estos dos
 def style_for(n): return FICHA_ROTATION[n%len(FICHA_ROTATION)]
