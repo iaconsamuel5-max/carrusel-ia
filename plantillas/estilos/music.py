@@ -73,3 +73,56 @@ def mix(D,style,sfx=None,music_vol=.55,sfx_vol=.85,fade_in=.3):
     if sfx is not None:
         s=np.zeros(N);s[:min(N,len(sfx))]=sfx[:N];o=o+sfx_vol*s
     return o
+
+# ---------- estilos nuevos (2026-12-09): para que las fichas no suenen siempre igual ----------
+def _ep(f,d):  # piano eléctrico tipo Rhodes
+    n=int(d*SR);t=np.arange(n)/SR
+    return (np.sin(2*np.pi*f*t)+.35*np.sin(2*np.pi*2*f*t)*np.exp(-t*6)+.15*np.sin(2*np.pi*3.01*f*t)*np.exp(-t*9))*np.exp(-t/1.4)*np.minimum(1,t/.008)
+def _strum(fs,d,gap=.018):
+    n=int(d*SR);o=np.zeros(n)
+    for j,f in enumerate(fs): add(o,pluck(f,d,7)*.8,int(j*gap*SR))
+    return o
+def _sub(f,d): n=int(d*SR);t=np.arange(n)/SR;return np.sin(2*np.pi*f*t)*np.exp(-t/.35)*np.minimum(1,t/.01)
+NEW={'lofi':dict(bpm=78,prog=[(50,[62,65,69,72]),(55,[59,62,65,69]),(48,[60,64,67,71]),(57,[60,64,67,69])]),
+     'tech':dict(bpm=122,prog=[(45,[57,60,64]),(45,[57,60,64]),(41,[53,57,60]),(43,[55,59,62])]),
+     'cinematic':dict(bpm=70,prog=[(38,[62,65,69]),(46,[58,62,65]),(41,[60,65,69]),(43,[59,62,67])]),
+     'acoustic':dict(bpm=96,prog=[(43,[55,59,62,67]),(40,[52,55,59,64]),(36,[48,52,55,60]),(38,[50,54,57,62])])}
+def track_new(D,style):
+    S=NEW[style];b=60/S['bpm'];N=int(D*SR);dr=np.zeros(N);mus=np.zeros(N);nb=int(D/b)+1
+    if style=='lofi':  # crepitar de vinilo
+        cr=rng.standard_normal(N)*.004;pops=rng.random(N)<.00012;cr[pops]+=rng.standard_normal(pops.sum())*.25;dr+=cr
+    for i in range(nb):
+        t=i*b;idx=int(t*SR);bar=(i//4)%4;root,ch=S['prog'][bar]
+        if style=='lofi':
+            if i%4 in(0,2) or (i%8==3):add(dr,.8*kick(),idx+int(.03*SR*(i%2)))
+            if i%4 in(1,3):add(dr,.45*snare(),idx+int(.02*SR))
+            for h in range(2):add(dr,.6*hat(),idx+int((h*.5+.04*h)*b*SR))
+            if i%4==0:
+                for j,n in enumerate(ch):add(mus,.11*_ep(nf(n),b*4),idx+int(j*.025*SR))
+            if i%2==0:add(mus,.35*_sub(nf(root-12),b*1.8),idx)
+        elif style=='tech':
+            add(dr,.9*kick(),idx)
+            for h in range(4):add(dr,.5*hat(op=(h==2)),idx+int(h*b/4*SR))
+            if i%4 in(1,3):add(dr,.35*clap(),idx)
+            for q in range(4):
+                n=ch[(i*4+q)%len(ch)]+(12 if q%2 else 24);add(mus,.06*square(nf(n),b/4*.8)*env(int(b/4*.8*SR),.002,.05),idx+int(q*b/4*SR))
+            add(mus,.28*_sub(nf(root-12),b*.9),idx+int(b/2*SR))
+        elif style=='cinematic':
+            if i%4==0:
+                d=b*4;n=int(d*SR);tt=np.arange(n)/SR;pad=sum(np.sin(2*np.pi*nf(m)*tt)+.6*np.sin(2*np.pi*nf(m)*1.004*tt)+.3*np.sin(2*np.pi*nf(m-12)*tt) for m in ch)
+                pad*=np.minimum(1,tt/1.2)*np.minimum(1,(d-tt)/1.0);add(mus,.06*pad,idx);add(dr,.9*_sub(nf(root-24),2.5),idx)
+            add(mus,.13*pluck(nf(ch[i%len(ch)]+12),b*2,3),idx)
+            if i%8==4:add(dr,.5*clank(),idx)
+        elif style=='acoustic':
+            pat=[(0,1),(.5,.6),(1,.9),(1.5,.6)]
+            for (o,v) in pat:
+                fs=[nf(n) for n in ([root]+ch)] if o in(0,1) else [nf(n) for n in ch][::-1]
+                add(mus,.10*v*_strum(fs,b*.9,.014 if o in(0,1) else .009),idx+int(o*b/2*SR*1))
+            add(dr,.35*hat(op=False),idx+int(b/2*SR))
+            if i%2==0:add(dr,.45*kick(),idx)
+    out=dr*.55+mus;return out/np.abs(out).max()
+_old_track=track
+def track(D,style):
+    return track_new(D,style) if style in NEW else _old_track(D,style)
+FICHA_ROTATION=['corporate','lofi','tech','acoustic','cinematic','industrial']
+def style_for(n): return FICHA_ROTATION[n%len(FICHA_ROTATION)]

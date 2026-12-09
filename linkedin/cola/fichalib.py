@@ -129,6 +129,6 @@ async def _render(num, out, body, JS, static, still, D=18.0, FPS=30):
     SR = music.SR; s = np.zeros(int(D*SR))
     for k in (3.3, 6.6, 9.9):
         cl = music.clank(); i = int(k*SR); s[i:i+len(cl)] += cl[:len(s)-i]
-    music.write(out+"/m.wav", music.mix(D, "corporate", sfx=s))
+    music.write(out+"/m.wav", music.mix(D, os.environ.get("MUSIC") or music.style_for(int(num)), sfx=s))
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",tmp,"-i",out+"/m.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",out+"/video_linkedin.mp4"], check=True)
     for f in (tmp, out+"/m.wav"): os.remove(f)
