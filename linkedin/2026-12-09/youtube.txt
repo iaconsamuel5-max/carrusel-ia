@@ -1,0 +1,11 @@
+TÍTULO:
+¿Tarjeta dañada? A veces solo es un condensador seco
+
+DESCRIPCIÓN:
+Antes de cambiar una tarjeta: mira y huele, mide la fuente (24/12/5/3,3 V), mide ESR de los condensadores y prueba semiconductores en modo diodo.
+El calor es el enemigo: la vida de un electrolítico se reduce a la mitad por cada 10 °C más (2.000 h a 105 °C ≈ 32.000 h a 65 °C).
+Ficha de campo #16 · IA con Samuel. ⚠️ Descarga el bus DC antes de medir.
+#Shorts #mantenimiento #ingenieria #Electrónica #Variadores
+
+ETIQUETAS:
+reparación de tarjetas, condensador electrolítico, ESR, multímetro, modo diodo, variador de frecuencia, fuente conmutada, electrónica industrial, mantenimiento industrial, diagnóstico electrónico, ingeniería
