@@ -373,3 +373,9 @@ BANCO DE HISTORIAS (contadas por Samuel el 2026-12-09; usar en este orden, una p
 3. El equipo que no prende por la alimentación: si el voltaje que le llega se sale del rango que pide (por encima o por debajo), el equipo se bloquea o no arranca. (Pedir a Samuel un ejemplo con valores reales antes de publicar; no inventar cifras.)
 4. Mover el regulador y mirar aguas abajo: al mover un regulador de gas ves cómo cambia la presión aguas abajo, y qué pasa cuando lo cierras o lo abres del todo; así se entiende de verdad cómo trabaja.
 Cuando se acabe el banco, en el correo del martes pedirle a Samuel 1 historia nueva por nota de voz o texto.
+
+## FASE 1 (14-dic-2026 a 9-ene-2027) — DECISIÓN DE SAMUEL 2026-12-09: "no volverlo una revoltura". MANDA SOBRE EL CALENDARIO DEL PLAN NUEVO
+- Las FICHAS siguen siendo protagonistas (3 de 5). LUNES ficha nueva del pilar bombas/motores/energía (o la COLA del día) · MARTES 3D de la cola (brida con su voz cuando él la mande) · MIÉRCOLES "Lo que no te enseñan en la U" (ÚNICA novedad) · JUEVES ficha de la cola · VIERNES ficha de la cola.
+- Sin publicación: sábados, domingos, 25-dic, 31-dic y 1-ene.
+- Aplazado a FASE 2 (desde el 12-ene, según números): IA aplicada de los viernes, serie "Tu bomba te cobra de más" con ese nombre, prueba en inglés (línea FASE2 del registro). En fase 1 NO pedir comentar "Parte N" en la publicación viral.
+- Sí desde ya: gancho primero, música corporate/industrial alternada, nada de imágenes recargadas, responder en la primera hora.
