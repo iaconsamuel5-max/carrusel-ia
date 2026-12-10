@@ -198,7 +198,6 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - A quién se la mandarían: a la pareja ("tú eres este") o lo etiquetan en los comentarios; diciembre en Medellín es de aguaceros, así que se siente de hoy.
 
 ## 2026-12-09 (Te lo mando así)
-## MAÑANA (Te lo mando así)
 (Propuesta enviada el 8-dic por la noche. Miércoles → REEL de SUPERACIÓN / MOTIVACIÓN con personajes (estilo ej5), 7-9 s, remate antes del segundo 4, música 'romantic' suave que sube al final y cierre con línea de serie "Cada día una de estas · Sigue a @telomandoasi". Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro (alarma de las 5 a. m., yo del futuro, celular que se carga, vela) ni a propuestas anteriores (lápiz con borrador, planta que nadie mira).)
 1. ★ **Las tres empanadas** (reel, superación: el negocio pequeño que crece) — "El primer día vendió *tres* empanadas… y una se la comió ella. Hoy le hacen fila."
    - Mini historia: ELLA abre su puesto con un letrero de cartulina escrito a mano; un contador marca "Vendidas: 3", ella mira la última, se encoge de hombros y se la come; al segundo 2 el calendario pasa hojas volando y la cartulina se cambia por un aviso pintado; antes del segundo 4 aparece una fila de clientes que sale del cuadro y ella sonríe con la paila humeando.
@@ -209,3 +208,16 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
 3. **El hueco de la loma** (reel, superación con humor: caer y aprender) — "Te caíste. Bien. Ahora ya sabes *dónde* estaba el hueco."
    - Mini historia: ELLA sube en bicicleta una loma de barrio y cae en un hueco (se queda sentada, despeinada, con cara de "¿en serio?"); se levanta y se sacude; al segundo 3 vuelve a pasar, esquiva el hueco con un saltico, le guiña el ojo y llega arriba con los brazos en alto.
    - Por qué la enviarían: se lo mandan a quien acaba de tener un tropiezo (un examen perdido, un trabajo que no salió, una ruptura) para animarlo sin sermones.
+
+## 2026-12-10 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(Propuesta enviada el 9-dic por la noche. Jueves → IMAGEN "frase para mandar", 1080×1350 + historia 1080×1920 con `plantillas/frases/muestras_reflexivas.py`. La imagen anterior (8-dic, alarma de las 5 a. m.) fue estilo 2, así que mañana NO va estilo 2. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro ni a los ejemplos aprobados pendientes ni a propuestas anteriores (sombrilla, "¿ya llegaste?", lo que les dices a los demás).)
+1. ★ **El pedido de memoria** (imagen, estilo 4: ilustración romántica) — "Él no es de mensajes largos… pero se sabe *de memoria* tu pedido en la panadería." Remate en rojo: "Y nunca se equivoca."
+   - Escena: ÉL en el mostrador de una panadería de barrio pidiendo "un pandequeso y un tinto sin azúcar" mientras ELLA lo mira desde la puerta, sonriendo; vitrina con pan y luz cálida de la mañana; frase en Fraunces blanco y remate en rojo.
+   - A quién se la mandarían: a la pareja ("tú eres este") o la etiquetan en comentarios; es humor tierno con un detalle concreto colombiano (lo que más se mueve), y el estilo 4 todavía no se ha publicado.
+2. **Los que se quedaron** (imagen, estilo 3: página de libro) — "Al final del año no cuentas los días buenos… cuentas quién *se quedó* en los malos."
+   - Escena: página de libro con textura de papel, frase en Fraunces 400, una ramita de pino y una cinta roja en la esquina (toque de diciembre) y "— @telomandoasi" abajo.
+   - A quién se la mandarían: al amigo, la amiga o el familiar que acompañó un año difícil, con "gracias por quedarte"; también la comparten en historias como mensaje de cierre de año.
+3. **El puesto en la novena** (imagen, estilo 1: dibujito tierno) — "Querer a alguien también es guardarle el *puesto* en la novena… aunque llegue cuando ya van por los gozos."
+   - Escena: dos muñequitos de líneas en un sofá; uno pone la mano sobre el cojín vacío con un letrerito "ocupado 💛"; el otro llega corriendo con un plato de buñuelos; arriba una guirnalda de bombillitos.
+   - A quién se la mandarían: a la pareja, la prima o el amigo que siempre llega tarde a todo; la novena empieza el 16 de diciembre y ya se está planeando.
