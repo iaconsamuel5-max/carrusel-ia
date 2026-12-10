@@ -379,3 +379,6 @@ Cuando se acabe el banco, en el correo del martes pedirle a Samuel 1 historia nu
 - Sin publicación: sábados, domingos, 25-dic, 31-dic y 1-ene.
 - Aplazado a FASE 2 (desde el 12-ene, según números): IA aplicada de los viernes, serie "Tu bomba te cobra de más" con ese nombre, prueba en inglés (línea FASE2 del registro). En fase 1 NO pedir comentar "Parte N" en la publicación viral.
 - Sí desde ya: gancho primero, música corporate/industrial alternada, nada de imágenes recargadas, responder en la primera hora.
+
+### CAMBIO 2026-12-09 (Samuel): NO publicar historias personales por ahora
+Samuel decidió que sus historias de campo ("Lo que no te enseñan en la U") NO se publican todavía: siente que en LinkedIn, con un público técnico alto, pueden verse poco profesionales. El BANCO DE HISTORIAS se guarda sin usar hasta que él diga lo contrario. MIÉRCOLES de la fase 1 = FICHA (nueva o de la COLA/BANCO), igual que los demás días. Las fichas pueden incluir su experiencia SOLO si es un dato técnico que él dio, redactado en tono profesional.
