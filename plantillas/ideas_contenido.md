@@ -382,3 +382,14 @@ Cuando se acabe el banco, en el correo del martes pedirle a Samuel 1 historia nu
 
 ### CAMBIO 2026-12-09 (Samuel): NO publicar historias personales por ahora
 Samuel decidió que sus historias de campo ("Lo que no te enseñan en la U") NO se publican todavía: siente que en LinkedIn, con un público técnico alto, pueden verse poco profesionales. El BANCO DE HISTORIAS se guarda sin usar hasta que él diga lo contrario. MIÉRCOLES de la fase 1 = FICHA (nueva o de la COLA/BANCO), igual que los demás días. Las fichas pueden incluir su experiencia SOLO si es un dato técnico que él dio, redactado en tono profesional.
+
+### GUIONES CON 2 DÍAS DE ANTICIPACIÓN (Samuel 2026-12-09)
+Todo video donde Samuel pone su voz (los del MARTES, formato círculo) lleva guion por escenas enviado por correo el DOMINGO anterior (2 días antes). La tarea diaria de LinkedIn lo hace: si HOY es domingo y hay COLA de taller3d para el martes siguiente, escribe linkedin/guiones/<carpeta>_escenas.md (si no existe) con 6-8 escenas cortas (1-2 frases), indicación de tono/gesto, datos verificados y tono técnico-profesional, y lo envía con asunto "🎬 Guion para grabar – <título> (se publica el martes DD)". Samuel graba y manda los videos en una conversación con Claude, que los sincroniza; si no llegan, el martes se publica la versión sin voz.
+
+### SERIE IA PROFESIONAL (Samuel 2026-12-09) — VIERNES desde el 18-dic, dentro de la fase 1
+Mensaje central: usar IA de forma profesional no es "abrir ChatGPT y pedir"; es estructura, contexto, datos y verificación. Piezas en orden:
+1. "IA generativa vs IA predictiva: no es lo mismo" — generativa (modelos de lenguaje: redacta, resume, explica; trabaja con lo que le das) vs predictiva (modelos entrenados con datos históricos de TUS equipos: vibración, temperatura, horas, fallas → probabilidad de falla). Ejemplo de mantenimiento para cada una. Error común: pedirle a un chat que "prediga" una falla sin datos.
+2. "Anatomía de un prompt profesional" — ROL · CONTEXTO (equipo, condiciones) · DATOS (lecturas reales) · TAREA · FORMATO de salida · CRITERIOS/restricciones · VERIFICACIÓN (pedir supuestos y qué datos faltan). Antes/después con un caso de bomba.
+3. "La IA se equivoca con seguridad: cómo verificar" — pedir fuentes/normas, recalcular, contrastar con el fabricante.
+4. "De la orden de trabajo al dato: sin datos limpios no hay IA predictiva".
+Formato: video animado 18 s, 1080×1440, sin instrumentos de medición (no aplica): tarjetas que aparecen una a una, prompt "antes" tachado y "después" construyéndose por bloques de color, cierre con prompt listo para copiar. Música corporate/industrial. Tono técnico, sin promesas exageradas.
