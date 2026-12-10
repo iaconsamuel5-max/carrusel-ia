@@ -1,0 +1,12 @@
+TÍTULO:
+Chiller encendido de noche: 64 % del frío que nadie usa
+
+DESCRIPCIÓN:
+Datos reales (Building Data Genome Project 2, Miller et al., 2020): agua helada horaria de dos oficinas del mismo sitio, año 2016.
+Edificio A: 64 % del agua helada producida fuera de horario. Edificio B: 28 %. Si A operara como B, produciría cerca de 49 % menos (estimación).
+KPI sencillo: % de frío fuera de horario. Medir → graficar → analizar → decidir.
+Datos en campo #1 · IA con Samuel.
+#Shorts #HVAC #EficienciaEnergética #AnalíticaDeDatos #CienciaDeDatos
+
+ETIQUETAS:
+chiller, agua helada, HVAC, eficiencia energética, BMS, analítica de datos, ciencia de datos, consumo de energía, climatización industrial, mantenimiento, Building Data Genome, ingeniería
