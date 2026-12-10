@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:In;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:In;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:In;src:url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2);font-weight:900}
+body{margin:0;background:#0f141b}
+</style></head><body><canvas id="c" width="1080" height="1440"></canvas><script>
+const C=document.getElementById('c'),g=C.getContext('2d');let LA=[];
+const cl=v=>Math.max(0,Math.min(1,v)),ez=v=>{v=cl(v);return v*v*(3-2*v)},lerp=(a,b,k)=>a+(b-a)*k;
+const BG='#0f141b',PAN='#171f2a',LINE='#263243',TX='#E8EDF3',MUT='#8696AA',ACC='#F2C811',BLU='#3AA0FF',GRN='#34D399',RED='#F87171',ORG='#FB923C',PUR='#A78BFA';
+function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+function txt(s,x,y,size,col,wt='800',al='left'){g.font=`${wt} ${size}px In`;g.fillStyle=col;g.textAlign=al;g.textBaseline='middle';g.fillText(s,x,y)}
+// ---------- datos de ejemplo ----------
+const SITES=[{n:'Ciudad de México',lat:19.43,lon:-99.13},{n:'Bogotá',lat:4.71,lon:-74.07},{n:'Medellín',lat:6.24,lon:-75.58},{n:'Lima',lat:-12.05,lon:-77.04},{n:'Santiago',lat:-33.45,lon:-70.67}];
+const SHORT=['CDMX','Bogotá','Medellín','Lima','Santiago'];
+const D={all:{k:[95.8,386,4.1,87],par:[120,96,64,158,88],cons:[28,22,18,14,18],hh:[3100,2980,3220,3050,3300,3410,3280,3150,3390,3520,3460,3610]},
+ 2:{k:[97.1,452,3.2,92],par:[120,96,64,158,88],cons:[24,26,20,12,18],hh:[610,590,640,600,655,670,660,640,690,700,710,725]},
+ 3:{k:[93.4,298,5.6,79],par:[120,96,64,158,88],cons:[34,18,16,17,15],hh:[700,690,720,705,740,760,735,720,770,790,780,800]}};
+const KN=[['Disponibilidad','%',1],['MTBF','h',0],['MTTR','h',1],['Cumpl. preventivo','%',0]];
+const CONS=[['Rodamientos',BLU],['Lubricantes',ACC],['Filtros',GRN],['Sellos',PUR],['Eléctricos',ORG]];
+const MESES=['E','F','M','A','M','J','J','A','S','O','N','D'];
+// selección en el tiempo: 0-10.3 todas, 10.3-15.3 Medellín, 15.3-19.3 Lima, después todas
+function sel(t){if(t<10.3)return['all',0];if(t<15.3)return[2,ez((t-10.3)/.7)];if(t<19.6)return[3,ez((t-15.3)/.7)];return['all',ez((t-19.6)/.7)]}
+function prevSel(t){if(t<15.3)return'all';if(t<19.6)return 2;return 3}
+function blend(t,key){const [s,k]=sel(t);const p=prevSel(t);const A=D[p][key],B=D[s][key];return Array.isArray(A)?A.map((v,i)=>lerp(v,B[i],k)):lerp(A,B,k)}
+function proj(lon,lat){const x0=40,y0=400,w=520,h=600;return [x0+(lon+118)/(118-32)*w,y0+(33-lat)/(33+56)*h]}
+function header(t){txt('MANTENIMIENTO · 5 SEDES · 3 PAÍSES',40,60,26,MUT,'800');
+ txt('Tablero de mantenimiento corporativo',40,112,46,TX,'900');
+ rr(810,40,230,46,23);g.fillStyle='rgba(242,200,17,.15)';g.fill();txt('Datos de ejemplo',925,63,24,ACC,'800','center');
+ const [s]=sel(t);const lbl=s==='all'?'Todas las sedes':SITES[s].n;rr(40,150,330,46,23);g.fillStyle=PAN;g.fill();txt('Filtro: '+lbl,60,173,24,s==='all'?MUT:ACC,'800')}
+function kpis(t){const vals=blend(t,'k');const a=ez((t-1.2)/1.8);KN.forEach(([n,u,dec],i)=>{const x=40+i*255,y=215;rr(x,y,240,160,18);g.fillStyle=PAN;g.fill();
+ g.globalAlpha=cl((t-1+i*.15)/.4);txt(n,x+18,y+34,21,MUT,'800');const v=vals[i]*a;txt(String(dec?v.toFixed(1):Math.round(v)).replace('.',',')+' '+u,x+18,y+92,46,TX,'900');
+ const good=[95,350,4.5,85];const ok=i===2?vals[i]<=good[i]:vals[i]>=good[i];txt((ok?'▲ en meta':'▼ bajo meta'),x+18,y+136,20,ok?GRN:RED,'800');g.globalAlpha=1})}
+function map(t){rr(30,390,540,630,22);g.fillStyle=PAN;g.fill();
+ const a=ez((t-1.5)/1.5);g.globalAlpha=a;g.fillStyle='#223044';g.strokeStyle='#30425a';g.lineWidth=1.5;
+ for(const poly of LA){g.beginPath();poly.forEach(([lo,la],i)=>{const [x,y]=proj(lo,la);i?g.lineTo(x,y):g.moveTo(x,y)});g.closePath();g.fill();g.stroke()}
+ g.globalAlpha=1;const par=blend(t,'par');const [s,k]=sel(t);
+ SITES.forEach((st,i)=>{const [x,y]=proj(st.lon,st.lat);const p=ez((t-2.5-i*.2)/.5);if(p<=0)return;const r=(10+par[i]/7)*p;
+  const on=s==='all'||s===i;g.globalAlpha=on?1:.35;g.fillStyle=par[i]>130?'rgba(248,113,113,.55)':'rgba(58,160,255,.55)';g.beginPath();g.arc(x,y,r,0,7);g.fill();
+  g.strokeStyle=on&&s!=='all'?ACC:'#fff';g.lineWidth=on&&s!=='all'?5:2;g.stroke();
+  const L=i===2;const lx=L?x-r-8:x+r+8,al=L?'right':'left',ly=i===1?y+14:y;txt(SHORT[i],lx,ly-6,22,TX,'800',al);txt(Math.round(par[i])+' h',lx,ly+20,20,MUT,'800',al);g.globalAlpha=1});rr(40,400,330,44,14);g.fillStyle='rgba(23,31,42,.92)';g.fill();txt('Sedes y paradas (h/año)',55,422,24,TX,'800')}
+function bars(t){rr(585,390,465,300,22);g.fillStyle=PAN;g.fill();txt('Paradas no programadas por sede',605,420,22,TX,'800');
+ const par=D.all.par,[s]=sel(t),mx=170;par.forEach((v,i)=>{const y=460+i*44,w=270*v/mx*ez((t-3.5-i*.12)/.8);const on=s==='all'||s===i;
+  txt(SHORT[i],605,y+14,20,on?TX:MUT,'800');g.fillStyle=on?(v>130?RED:BLU):'#2c3a4d';rr(720,y,Math.max(w,1),28,6);g.fill();if(w>20)txt(v+' h',725+w,y+14,19,on?TX:MUT,'800')})}
+function donut(t){rr(585,705,465,315,22);g.fillStyle=PAN;g.fill();txt('Gasto en consumibles',605,735,22,TX,'800');
+ const c=blend(t,'cons'),tot=c.reduce((a,b)=>a+b,0),cx=715,cy=880,a=ez((t-4.2)/1);let ang=-Math.PI/2;
+ c.forEach((v,i)=>{const da=2*Math.PI*v/tot*a;g.strokeStyle=CONS[i][1];g.lineWidth=46;g.beginPath();g.arc(cx,cy,88,ang,ang+da);g.stroke();ang+=da;
+  g.fillStyle=CONS[i][1];g.fillRect(840,790+i*44,18,18);txt(CONS[i][0],866,799+i*44,18,TX,'800');txt(Math.round(v/tot*100)+'%',1035,799+i*44,18,MUT,'800','right')});
+ txt('100%',cx,cy,24,TX,'900','center')}
+function line(t){rr(30,1035,1020,255,22);g.fillStyle=PAN;g.fill();txt('Horas-hombre de mantenimiento por mes',50,1065,22,TX,'800');
+ const v=blend(t,'hh'),mx=Math.max(...v)*1.06,mn=Math.min(...v)*.85,x0=80,x1=1010,y0=1255,y1=1095,a=ez((t-5)/1.6);
+ g.strokeStyle=LINE;g.lineWidth=1;for(let i=0;i<4;i++){const y=lerp(y0,y1,i/3);g.beginPath();g.moveTo(x0,y);g.lineTo(x1,y);g.stroke()}
+ const pts=v.map((q,i)=>[lerp(x0,x1,i/11),lerp(y0,y1,(q-mn)/(mx-mn))]);const n=Math.max(1,Math.floor(a*11));
+ g.beginPath();pts.slice(0,n+1).forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.strokeStyle=ACC;g.lineWidth=5;g.stroke();
+ g.lineTo(pts[Math.min(n,11)][0],y0);g.lineTo(x0,y0);g.closePath();g.fillStyle='rgba(242,200,17,.10)';g.fill();
+ MESES.forEach((m,i)=>txt(m,lerp(x0,x1,i/11),1275,17,MUT,'800','center'));txt(Math.round(v[11]).toLocaleString('es-CO')+' h en dic.',1000,1065,22,ACC,'900','right')}
+function cursor(t){const path=[[9.0,900,900],[10.2,...proj(-75.58,6.24)],[14.0,...proj(-75.58,6.24)],[15.2,...proj(-77.04,-12.05)],[18.6,...proj(-77.04,-12.05)],[19.5,205,173]];
+ if(t<9||t>21.5)return;let x,y;for(let i=0;i<path.length-1;i++){const [ta,xa,ya]=path[i],[tb,xb,yb]=path[i+1];if(t>=ta&&t<=tb){const k=ez((t-ta)/(tb-ta));x=lerp(xa,xb,k);y=lerp(ya,yb,k)}}
+ if(x===undefined){const l=path[path.length-1];x=l[1];y=l[2]}
+ for(const tc of [10.3,15.3,19.6]){const d=t-tc;if(d>0&&d<.5){g.strokeStyle=`rgba(242,200,17,${1-d*2})`;g.lineWidth=4;g.beginPath();g.arc(x,y,12+d*80,0,7);g.stroke()}}
+ g.fillStyle='#fff';g.strokeStyle='#000';g.lineWidth=2;g.beginPath();g.moveTo(x,y);g.lineTo(x,y+34);g.lineTo(x+9,y+26);g.lineTo(x+16,y+40);g.lineTo(x+22,y+37);g.lineTo(x+15,y+23);g.lineTo(x+27,y+23);g.closePath();g.fill();g.stroke()}
+function caption(t){const S=[[0.3,4.8,'¿Cuánto paró cada sede este año? ¿Dónde se va la plata?'],[4.9,9.8,'Todo en una sola vista: KPIs, mapa, paradas, consumibles y horas.'],[10.4,15.1,'Un clic en Medellín… y todo el tablero se filtra.'],[15.4,19.4,'Lima: MTTR alto y más paradas. Ahí va la primera acción.'],[19.7,24,'Esto es analítica de mantenimiento: decidir con datos, no con intuición.']];
+ for(const [a,b,s] of S)if(t>=a&&t<=b){g.globalAlpha=Math.min(ez((t-a)/.25),ez((b-t)/.25));rr(30,1305,1020,100,24);g.fillStyle='rgba(0,0,0,.75)';g.fill();txt(s,540,1355,30,'#fff','800','center');g.globalAlpha=1}
+ txt('Samuel Sánchez · Analítica e IA para mantenimiento · IA con Samuel',540,1425,18,MUT,'400','center')}
+window.draw=function(t){g.fillStyle=BG;g.fillRect(0,0,1080,1440);header(t);kpis(t);map(t);bars(t);donut(t);line(t);cursor(t);caption(t)};
+fetch('la.json').then(r=>r.json()).then(async j=>{LA=j;for(const f of['800 20px In','900 20px In','400 20px In'])await document.fonts.load(f);draw(0);window.READY=true});
+</script></body></html>
