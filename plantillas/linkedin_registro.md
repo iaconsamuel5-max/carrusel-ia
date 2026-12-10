@@ -18,7 +18,7 @@
 2026-12-06 | pagina | Empieza aquí: índice actualizado (13 fichas por área; linkedin/pagina/empieza_aqui.jpg) — pedir a Samuel fijarla | página: publicada (urn:li:share:7535377464571768832)
 2026-12-07 | ficha | Ficha de campo #14: La reguladora que se congela (gas y petróleo; manómetro + termómetro; Joule-Thomson 70→20 bar: 20 °C → −2,7 °C; precalentador 68 kW para 20.000 Sm³/h; hidratos; desde COLA) | página: publicada (urn:li:share:7535671634276421632)
 2026-12-08 | taller3d | Taller 3D #1: Por dentro de una reguladora de gas (gas; manómetro + gráfica de presión; gancho: sin electricidad ni controlador, pero si falla resorte/diafragma la presión se cae o se dispara; desde COLA) | página: publicada (urn:li:share:7536033887353810944)
-COLA 2026-12-10 | datos | Datos en campo #1 – Chiller encendido de noche (datos reales BDG2; serie aparte, NO usa número de ficha) | archivos: linkedin/cola/datos_1/
+2026-12-10 | datos | Datos en campo #1: Chiller encendido de noche (HVAC / analítica; datos reales BDG2, agua helada horaria; gancho: 64 % del agua helada fuera de horario vs 28 %, ~49 % menos; desde COLA) | página: publicada (urn:li:share:7536758612715573249)
 COLA 2026-12-12 | taller3d | Taller 3D #2: Así cavita una bomba (serie aparte) | archivos: linkedin/cola/taller3d_2/
 COLA 2026-12-14 | datos | Datos en campo #2 – La bomba avisó 60 horas antes (datos reales Kaggle pump sensor; serie aparte) | archivos: linkedin/cola/datos_2/
 COLA 2026-12-15 | taller3d | Taller 3D #3: Un contactor por dentro (serie aparte) | archivos: linkedin/cola/taller3d_3/
