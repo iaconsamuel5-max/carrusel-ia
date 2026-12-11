@@ -1,0 +1,7 @@
+0.3|Esta bomba es real. ¿Cómo saber qué le pasa por dentro?|3.5
+3.8|Su gemelo digital es una copia virtual del mismo equipo,|4.2
+8.2|conectada a sensores reales de vibración, temperatura y presión.|4.6
+13.0|La vibración del rodamiento sube. Por fuera se ve normal, pero el gemelo ya lo detecta.|6.0
+19.2|Con el historial, la IA proyecta que cruzará el límite de alarma en unos once días.|5.6
+25.0|El gemelo simula cambiar el rodamiento, y la orden queda para el sábado.|4.2
+29.6|Gemelo digital: ver, predecir y decidir, antes de la falla.|5

@@ -1,0 +1,2 @@
+Título: ¿Qué es un gemelo digital? Ejemplo con una bomba centrífuga #shorts
+Descripción: Una copia virtual de un equipo real, conectada a sus sensores: ve lo que no se ve, predice la falla y simula la decisión antes de tocar el equipo. Valores de ejemplo. #GemeloDigital #MantenimientoPredictivo #IA
