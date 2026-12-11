@@ -1,0 +1,12 @@
+TÍTULO:
+Un borne flojo es un bombillo encerrado: P = I²R en tableros
+
+DESCRIPCIÓN:
+Un borne mal apretado con 5 mΩ de resistencia extra, a 100 A, disipa 50 W en un solo punto (P = I² × R).
+Termografía con criterio ANSI/NETA MTS (diferencia entre fases con carga similar): 1-3 °C investigar · 4-15 °C reparar cuando se pueda · >15 °C reparar de inmediato.
+Reaprieta con torquímetro al valor del fabricante, no "a sentimiento".
+Ficha de campo #17 · IA con Samuel.
+#Shorts #Termografía #TablerosEléctricos #MantenimientoPredictivo #Electricidad
+
+ETIQUETAS:
+termografía, tableros eléctricos, borne flojo, NETA, mantenimiento predictivo, cámara térmica, pinza amperimétrica, electricidad industrial, punto caliente, torque, mantenimiento eléctrico, IA con Samuel
