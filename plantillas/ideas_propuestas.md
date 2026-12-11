@@ -210,7 +210,6 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - Por qué la enviarían: se lo mandan a quien acaba de tener un tropiezo (un examen perdido, un trabajo que no salió, una ruptura) para animarlo sin sermones.
 
 ## 2026-12-10 (Te lo mando así)
-## MAÑANA (Te lo mando así)
 (Propuesta enviada el 9-dic por la noche. Jueves → IMAGEN "frase para mandar", 1080×1350 + historia 1080×1920 con `plantillas/frases/muestras_reflexivas.py`. La imagen anterior (8-dic, alarma de las 5 a. m.) fue estilo 2, así que mañana NO va estilo 2. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro ni a los ejemplos aprobados pendientes ni a propuestas anteriores (sombrilla, "¿ya llegaste?", lo que les dices a los demás).)
 1. ★ **El pedido de memoria** (imagen, estilo 4: ilustración romántica) — "Él no es de mensajes largos… pero se sabe *de memoria* tu pedido en la panadería." Remate en rojo: "Y nunca se equivoca."
    - Escena: ÉL en el mostrador de una panadería de barrio pidiendo "un pandequeso y un tinto sin azúcar" mientras ELLA lo mira desde la puerta, sonriendo; vitrina con pan y luz cálida de la mañana; frase en Fraunces blanco y remate en rojo.
@@ -221,3 +220,15 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
 3. **El puesto en la novena** (imagen, estilo 1: dibujito tierno) — "Querer a alguien también es guardarle el *puesto* en la novena… aunque llegue cuando ya van por los gozos."
    - Escena: dos muñequitos de líneas en un sofá; uno pone la mano sobre el cojín vacío con un letrerito "ocupado 💛"; el otro llega corriendo con un plato de buñuelos; arriba una guirnalda de bombillitos.
    - A quién se la mandarían: a la pareja, la prima o el amigo que siempre llega tarde a todo; la novena empieza el 16 de diciembre y ya se está planeando.
+
+## MAÑANA (Te lo mando así)
+(Para el viernes 2026-12-11. Propuesta enviada el 10-dic por la noche. Viernes → REEL de HUMOR de la vida real, estilo ej2, fondo #BFE3E0, música 'funky', 7-9 s, remate antes del segundo 4 y cierre con línea de serie "Cada día una de estas · Sigue a @telomandoasi". Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro (quincena, reunión rapidita, taladro del vecino, abuela con Google Maps) ni a propuestas anteriores (natilla, solo iba por el pan, cobija a las 3 a. m., "¿ya llegaste?").)
+1. ★ **El grupo de la novena** (reel, humor) — "Grupo de la familia: 'ya organicemos la *novena*'… 248 mensajes después, nadie sabe en qué casa toca."
+   - Mini historia: ELLA abre el celular y ve "Familia 🎄: ya organicemos la novena"; al segundo 1 el contador de mensajes sube volando (12 → 87 → 248) entre stickers, audios y fotos de buñuelos que salen de la pantalla; al segundo 3 ella, mareada con espirales en los ojos, escribe "¿y entonces en qué casa?" y todos los "en línea" se apagan de golpe ("visto por 23"); queda con cara seria y un grillo que suena.
+   - Por qué la enviarían: toda familia tiene ese grupo en diciembre; lo mandan directo al grupo de la familia o a la prima con "somos nosotros" (la novena empieza el 16).
+2. **El parqueadero de diciembre** (reel, humor) — "Diciembre en el centro comercial: 20 minutos comprando… y 40 *buscando* dónde dejé el carro."
+   - Mini historia: ÉL sale feliz cargado de bolsas a las 5:10 p. m.; al segundo 1 el parqueadero se ve infinito, todos los carros iguales y grises; aprieta la llave y al segundo 2,5 pitan 30 carros a la vez; al segundo 3,5 el reloj marca 5:50 p. m. y él está sentado en el piso sobre las bolsas, mirando un letrero "Sótano 3… ¿o 4?".
+   - Por qué la enviarían: le pasa a cualquiera en temporada de compras; lo mandan a la pareja o al amigo que siempre olvida dónde parqueó ("tú").
+3. **La foto familiar** (reel, humor) — "Foto familiar de diciembre: tomamos 40… y la que sube mi tía es *justo* la que salgo con los ojos cerrados."
+   - Mini historia: la familia posa frente al arbolito con el celular en temporizador (3, 2, 1); flash y ÉL parpadea; repiten varias veces y en una sale perfecto con pulgar arriba; al segundo 3,5 le llega la notificación "Tu tía publicó una foto 📸" y es la de los ojos cerrados con 87 corazones; él se tapa la cara.
+   - Por qué la enviarían: le pasa en todas las familias; lo mandan al primo o al hermano con "la tía otra vez" o a la tía misma, en buena onda.
