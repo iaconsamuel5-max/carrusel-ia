@@ -1,0 +1,12 @@
+TÍTULO:
+Así cavita una bomba: NPSH disponible vs requerido (3D)
+
+DESCRIPCIÓN:
+En el ojo del impulsor la presión es la más baja de toda la bomba. Si cae por debajo de la presión de vapor del líquido, el agua hierve aunque esté fría: nacen burbujas que implotan contra el álabe, arrancan metal, suenan a "piedras" y hacen vibrar la bomba.
+La regla: el NPSH disponible de tu instalación debe quedar bien por encima del NPSH requerido por la bomba. Sube el nivel, acorta y agranda la succión, limpia el filtro.
+Simulación 3D ilustrativa: valores de ejemplo.
+Taller 3D #2 · IA con Samuel.
+#Shorts #Bombas #Cavitación #Mantenimiento #IngenieríaMecánica
+
+ETIQUETAS:
+cavitación, bomba centrífuga, NPSH, NPSH disponible, NPSH requerido, impulsor, presión de vapor, mantenimiento de bombas, ingeniería mecánica, simulación 3D, IA con Samuel
