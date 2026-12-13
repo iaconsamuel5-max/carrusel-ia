@@ -149,22 +149,50 @@ Las 7 publicaciones del registro de frases aparecen en los datos. Imagen del dom
 - El carrusel de la mañana casi no se reparte.
 - LinkedIn perfil y YouTube: sin datos, sin conclusiones.
 
-## Semana 2026-12-07 → 2026-12-13
+## Semana 2026-12-07 → 2026-12-13 (CORREGIDO con capturas de Samuel y Windsor reanudado, 13-dic 11:30)
 
-⚠️ SEMANA SIN DATOS. Windsor.ai pausó TODAS las lecturas (Instagram, página de LinkedIn y Facebook): "tienes 3 cuentas conectadas y el plan gratis incluye 1". Tampoco llegaron capturas ni .xlsx del perfil de LinkedIn ni de YouTube (búsqueda en Gmail de los últimos 5 días: nada), y YouTube sigue sin conector en Windsor.
+Nota: el informe automático salió sin datos porque (1) Samuel mandó las capturas a capital692001 (a sí mismo) y la tarea lee sasanchez00@uan.edu.co — ya corregido en la tarea; (2) Windsor estaba en pausa por 3 cuentas en plan gratis — se dejó SOLO Instagram (Facebook y página de LinkedIn desconectadas: su publicación pasa a [PUBLICAR A MANO]).
 
 ### LinkedIn — PERFIL PERSONAL (Samuel Sánchez C) — principal
-PENDIENTE: no llegaron capturas. Última base: 28 días a 6-dic (bomba 53.986, Ficha #8 11.149, estrella 8.385).
-Publicado esta semana (según linkedin_registro.md): 7-dic Ficha #14 reguladora que se congela · 8-dic Taller 3D #1 reguladora por dentro · 9-dic Ficha #16 tarjeta dañada / condensador seco · 10-dic Datos en campo #1 chiller encendido de noche · 11-dic Ficha #17 borne flojo · 12-dic Taller 3D #2 así cavita una bomba. (No hay registro del 13-dic: la Ficha #15 estaba en COLA para hoy.)
+| Métrica (7-13 dic) | Valor | vs. semana anterior |
+|---|---|---|
+| Impresiones | 2.440 | −95 % (la anterior tuvo la publicación viral de la bomba) |
+| Miembros alcanzados | 1.393 | — |
+| En la red / fuera de la red | 26 % / 74 % | — |
+| Interacciones | 44 (22 reacciones, 5 comentarios, 17 guardados, 0 compartidos, 0 envíos) | −93 % |
+| Seguidores | 859 | +30 % (≈ +200 en la semana) |
+| Visitas al perfil (90 d) | 303 | −50 % |
+LinkedIn cuenta 5 publicaciones en la semana (el Taller 3D #2 no se subió al perfil).
 
-### YouTube Shorts
-PENDIENTE: no llegaron capturas y no hay conector. Desde el 6-dic el Short = el video de la ficha de LinkedIn del día.
+| Fecha | Pieza | Impresiones | Alcanzados | % fuera de red |
+|---|---|---|---|---|
+| 9-dic | Ficha #16 tarjeta dañada / condensador seco | 283 (6 interacciones) | 199 | 74 % |
+| 10-dic | Datos en campo #1 chiller de noche | 95 | 72 | 79 % |
+| 11-dic | Ficha #17 borne flojo (2 días) | 77 | 47 | 42 % |
+| 7-dic / 8-dic | Ficha #14 reguladora congela / Taller 3D #1 | < 205 (no salen en el top 3) | — | — |
+| antigua | Ficha #8 ¿Válvula o variador? | 1.069 en la semana (18 interacciones) | — | — |
+| antigua | Cerrar una válvula / factura (bomba) | 205 (0 interacciones) | — | — |
+Público de las publicaciones: sin experiencia 45 %, petróleo y gas 13 %, empresas >10.001 empleados 13 %, Bogotá 5 %, técnico de mantenimiento 3 %. Seguidores: sin experiencia 46 %, Bogotá 17 %, petróleo y gas 13 %, ingeniero de proyecto 3 %, Ecopetrol 1 %.
 
-### Instagram (@telomandoasi)
-PENDIENTE: Windsor en pausa. Publicado (registro_frases.md): 7-dic Reel pareja vela · 8-dic imagen alarma 5 a. m. · 9-dic Reel superación bicicleta/hueco · 10-dic imagen libro "quién se quedó" · 11-dic Reel humor grupo de la familia/novena · 12-dic Reel humor visita en 10 minutos. Base de comparación: 30-nov–6-dic = 1.092 vistas, 853 de no seguidores, 76 seguidores.
+### YouTube Shorts (@samuel2811, 3 suscriptores, 56 videos) — capturas
+Taller 3D #1 reguladora por dentro 172 · Ficha #16 tarjeta 49 · Taller 3D #2 cavitación 2 (subido hoy) · 1 borrador sin publicar. No aparecen en el canal: Ficha #14, Datos en campo #1, Ficha #17. Shorts de IA anteriores: novena con ChatGPT 383, calculadora del paseo 65, Gemini Live 52, escríbele la tarea 34; Ficha #8 válvula o variador 52.
+Comparación con LinkedIn: Taller 3D #1 tuvo 172 vistas en YouTube y < 205 impresiones en el perfil; la tarjeta 49 vs 283.
+
+### Instagram (@telomandoasi) — Windsor
+| Fecha | Tipo | Tema | Vistas | Alcance | Me gusta | Guard./Comp. | Prom. visto | Omisión |
+|---|---|---|---|---|---|---|---|---|
+| 12-dic | Reel humor | Visita en 10 minutos | 1.049 | 752 | 10 | 0/0 | 6,3 s | 39 % |
+| 11-dic | Reel humor | Grupo de la familia / novena | 182 | 126 | 1 | 0/0 | 5,3 s | 57 % |
+| 7-dic | Reel pareja | La vela | 147 | 128 | 3 | 0/0 | 3,1 s | 68 % |
+| 9-dic | Reel superación | Bici y hueco | 138 | 112 | 0 | 0/0 | 5,0 s | 53 % |
+| 8-dic | Imagen | Alarma de las 5 a. m. | 18 | 8 | 0 | 0/0 | — | — |
+| 10-dic | Imagen | Libro "quién se quedó" | 18 | 9 | 0 | 0/0 | — | — |
+Total 1.552 vistas (semana anterior 1.092: +42 %). Seguidores 75 (−1). 30 días: 4,1 mil visualizaciones.
 
 ### LinkedIn — página (secundario)
-PENDIENTE: Windsor en pausa. Semana anterior: 245 impresiones, 1 seguidor.
+Sin datos (Windsor estaba en pausa y ahora la página quedó desconectada).
 
 ### Conclusiones
-- Sin cifras no hay conclusiones ni lecciones nuevas; se mantienen las reglas vigentes.
+- LinkedIn: la caída es contra una semana viral; aun así ninguna pieza nueva pasó de 283 impresiones y la mayor parte del alcance vino de la Ficha #8 vieja. Ninguna pieza publicada en el perfil fue de bombas/motores (la de bomba, Taller 3D #2, no se subió al perfil) — hipótesis: por eso faltó alcance. Los seguidores sí crecieron (+≈200).
+- Instagram: el humor de casa/familia con situación reconocible arrasa (visita en 10 min = 7 veces cualquier otra, menor omisión). Las imágenes casi no se reparten (18 vistas). Cero guardados y compartidos y no suma seguidores.
+- YouTube: canal pequeño (3 suscriptores); el 3D de la reguladora rindió mejor allá que la ficha de cuaderno. Faltan por subir 3 piezas de la semana.
