@@ -7,7 +7,11 @@ Así funciona un regulador pilotado:
 ▪️ Por la toma de impulso, el piloto siente la presión de salida. Si baja, sube la motorización y la válvula grande abre; si sube, descarga y la válvula cierra.
 ▪️ La consigna se ajusta en el resorte del piloto, no en la válvula grande.
 
-¿Por qué se usa? Porque con caudales altos la salida se cae mucho menos que en una reguladora de acción directa (la del Taller 3D #1).
+Y la línea completa lleva protección:
+▪️ Válvulas de corte aguas arriba y aguas abajo, para aislar el regulador en mantenimiento.
+▪️ Válvula de bloqueo (slam-shut) aguas arriba: siente la presión de salida por su propia toma de impulso y, si se dispara por encima de su ajuste (2,5 bar en el ejemplo), cierra sola. Se rearma a mano, después de encontrar la causa.
+
+¿Por qué se usa el pilotado? Porque con caudales altos la salida se cae mucho menos que en una reguladora de acción directa (la del Taller 3D #1).
 
 En campo: si la salida oscila o no sostiene la consigna, revisa primero la toma de impulso y el filtro del piloto antes de culpar a la válvula principal.
 
