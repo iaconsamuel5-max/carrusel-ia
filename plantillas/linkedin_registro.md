@@ -20,6 +20,7 @@
 2026-12-08 | taller3d | Taller 3D #1: Por dentro de una reguladora de gas (gas; manómetro + gráfica de presión; gancho: sin electricidad ni controlador, pero si falla resorte/diafragma la presión se cae o se dispara; desde COLA) | página: publicada (urn:li:share:7536033887353810944)
 2026-12-10 | datos | Datos en campo #1: Chiller encendido de noche (HVAC / analítica; datos reales BDG2, agua helada horaria; gancho: 64 % del agua helada fuera de horario vs 28 %, ~49 % menos; desde COLA) | página: publicada (urn:li:share:7536758612715573249)
 2026-12-12 | taller3d | Taller 3D #2: Así cavita una bomba (bombas; simulación 3D + NPSH disponible vs requerido; gancho: la bomba se come su impulsor por falta de presión en la succión; desde COLA) | página: publicada (urn:li:share:7537483764789231616)
+2026-12-13 | pagina | Resumen de la semana 7–13 dic (Ficha #14, Taller 3D #1, Ficha #16, Datos #1, Ficha #17, Taller 3D #2; imagen linkedin/pagina/2026-12-13_semana.jpg) | página: publicada (urn:li:share:7537913940991995904)
 COLA 2026-12-14 | datos | Datos en campo #2 – La bomba avisó 60 horas antes (datos reales Kaggle pump sensor; serie aparte) | archivos: linkedin/cola/datos_2/
 COLA 2026-12-15 | taller3d | Taller 3D #3: Un contactor por dentro (serie aparte) | archivos: linkedin/cola/taller3d_3/
 COLA 2026-12-13 | ficha | Ficha de campo #15: Se va la luz: ¿dónde queda el cilindro? (neumática + PLC; 5/2 biestable vs monoestable ante corte, F = P×A a 6 bar) | archivos: linkedin/cola/ficha15/ (aprobada por Samuel 2026-12-05)
