@@ -148,3 +148,23 @@ Las 7 publicaciones del registro de frases aparecen en los datos. Imagen del dom
 - El humor de situación supera a la ternura en vistas y en segundos vistos (hipótesis: 3 vs 3 Reels).
 - El carrusel de la mañana casi no se reparte.
 - LinkedIn perfil y YouTube: sin datos, sin conclusiones.
+
+## Semana 2026-12-07 → 2026-12-13
+
+⚠️ SEMANA SIN DATOS. Windsor.ai pausó TODAS las lecturas (Instagram, página de LinkedIn y Facebook): "tienes 3 cuentas conectadas y el plan gratis incluye 1". Tampoco llegaron capturas ni .xlsx del perfil de LinkedIn ni de YouTube (búsqueda en Gmail de los últimos 5 días: nada), y YouTube sigue sin conector en Windsor.
+
+### LinkedIn — PERFIL PERSONAL (Samuel Sánchez C) — principal
+PENDIENTE: no llegaron capturas. Última base: 28 días a 6-dic (bomba 53.986, Ficha #8 11.149, estrella 8.385).
+Publicado esta semana (según linkedin_registro.md): 7-dic Ficha #14 reguladora que se congela · 8-dic Taller 3D #1 reguladora por dentro · 9-dic Ficha #16 tarjeta dañada / condensador seco · 10-dic Datos en campo #1 chiller encendido de noche · 11-dic Ficha #17 borne flojo · 12-dic Taller 3D #2 así cavita una bomba. (No hay registro del 13-dic: la Ficha #15 estaba en COLA para hoy.)
+
+### YouTube Shorts
+PENDIENTE: no llegaron capturas y no hay conector. Desde el 6-dic el Short = el video de la ficha de LinkedIn del día.
+
+### Instagram (@telomandoasi)
+PENDIENTE: Windsor en pausa. Publicado (registro_frases.md): 7-dic Reel pareja vela · 8-dic imagen alarma 5 a. m. · 9-dic Reel superación bicicleta/hueco · 10-dic imagen libro "quién se quedó" · 11-dic Reel humor grupo de la familia/novena · 12-dic Reel humor visita en 10 minutos. Base de comparación: 30-nov–6-dic = 1.092 vistas, 853 de no seguidores, 76 seguidores.
+
+### LinkedIn — página (secundario)
+PENDIENTE: Windsor en pausa. Semana anterior: 245 impresiones, 1 seguidor.
+
+### Conclusiones
+- Sin cifras no hay conclusiones ni lecciones nuevas; se mantienen las reglas vigentes.
