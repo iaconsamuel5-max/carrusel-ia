@@ -261,17 +261,24 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 - Instalar fuentes la primera vez: `cd plantillas/frases && npm i`.
 - Revisa SIEMPRE 2-3 cuadros fijos (stills) antes del render final: nada cortado, nada encimado, texto legible.
 
-## Calendario semanal (Samuel 2026-12-05: ALTERNAR imágenes y reels; reels también de superación y motivación) — ~6 p. m.
+## Calendario semanal (Samuel 2026-12-13: las IMÁGENES de frase pasan a REELS CORTOS animados de 5-7 s; reels también de superación y motivación) — ~6 p. m.
 - Lunes: REEL frase con personajes (rotar ellas → ellos → pareja).
-- Martes: IMAGEN de frase ("Frases para mandar", ver abajo).
+- Martes: REEL CORTO DE FRASE (5-7 s, ver "REELS CORTOS DE FRASE" abajo).
 - Miércoles: REEL de SUPERACIÓN / MOTIVACIÓN con personajes (mini historia: alguien que se cansa, cae, insiste y sale adelante; el estudiante que trasnocha, el que empieza de cero, la mamá que sola saca la casa adelante, el que vuelve a intentarlo). Música 'romantic' o una suave que suba al final.
-- Jueves: IMAGEN de frase.
+- Jueves: REEL CORTO DE FRASE (5-7 s).
 - Viernes: REEL de HUMOR de la vida real (estilo ej2).
 - Sábado: REEL de HUMOR (el humor es lo que más vistas trae: 162 vs 132 de promedio).
 - Domingo ~6 p. m.: CARRUSEL de frases (6 láminas, estilo ej3). Lo hace la tarea del carrusel; ese día la tarea diaria NO hace pieza de Te lo mando así. (Cambio 2026-12-06: a las 8:30 a. m. del sábado el carrusel sacó 6 vistas.)
 - Reels por semana: 2 de humor (viernes y sábado), 1 de superación (miércoles), 1 frase con personajes (lunes). Temas de superación: constancia, empezar de cero, cansancio que no es rendirse, estudiar grande, el primer empleo, el negocio pequeño que crece, agradecer lo que sí salió bien, el "yo del futuro".
 
-## IMÁGENES "FRASES PARA MANDAR" (aprobadas por Samuel 2026-12-05; plantilla `plantillas/frases/muestras_reflexivas.py`)
+## REELS CORTOS DE FRASE (Samuel 2026-12-13; reemplazan a las imágenes fijas)
+Por qué: las imágenes de frase sacaron 18 vistas (8-9 de alcance) contra 138-1.049 de los reels (semana 7-13 dic). Instagram casi no reparte la imagen fija a no seguidores.
+- Mismos 4 estilos y mismas frases originales de "FRASES PARA MANDAR" (abajo), pero en VIDEO vertical 1080×1920 (zona segura central 1080×1350), 6 s (entre 5 y 7), 30 fps, música de music.py ('romantic' o suave) + sonido ancla suave.
+- Animación: 0-0,8 s entra el fondo/dibujo con movimiento suave (lluvia que cae, faroles que titilan, página que se asienta, personaje que parpadea); 0,8-2,5 s la frase aparece por líneas o con efecto de escritura; el remate (palabra en color o firma "Atte: …") a más tardar en el segundo 3; luego todo quieto y legible hasta el final, con un detalle vivo leve (lluvia, partículas). En pantalla, abajo, "Mándaselo a … 💛" (la acción de compartir va DENTRO del video, no solo en la descripción). Loop limpio (último cuadro ≈ primero). Debe entenderse sin sonido.
+- Revisa 2-3 cuadros con Read antes del render final. Exporta además frase.jpg (cuadro final 1080×1350) para Threads y para el plan B.
+- Publicar: Instagram create_video_post (Reel) + historia con el mismo video + historia-pregunta "¿A quién se lo mandarías?". Facebook y Threads: ver nota de Windsor abajo.
+
+## IMÁGENES "FRASES PARA MANDAR" (aprobadas por Samuel 2026-12-05; plantilla `plantillas/frases/muestras_reflexivas.py`) — desde 2026-12-13 se usan como base de los REELS CORTOS DE FRASE, ya no como imagen fija
 - 4 estilos que ROTAN (no repetir el mismo estilo dos imágenes seguidas): (1) dibujito tierno de líneas + frase en Caveat (fondo crema #FBF6EE); (2) escena nocturna con lluvia/faroles + frase amarilla gruesa en Nunito con firma tipo "Atte: tu yo del futuro" (motivación); (3) página de libro (papel con textura) + frase en Fraunces 400 + "— @telomandoasi"; (4) ilustración romántica con personaje + frase "Ella…/Él…" en Fraunces blanco + remate en rojo.
 - Temas: amor y pareja, autoestima, superación, motivación, amistad, familia, gratitud. Frases 100 % originales (mismas reglas de arriba). Inspirado en el FORMATO de las cuentas que Samuel compartió (tiernomensaje, girlyilustra, escritoyparejas, vitisarasola, leo_jlug7, librosdegaona); prohibido copiar sus frases, dibujos, ilustraciones o fotos.
 - Tamaño de publicación 1080×1350 (4:5, ocupa más pantalla en el feed); para historia, versión 1080×1920. Revisa la imagen con Read antes de publicar.
@@ -280,7 +287,7 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 
 ## Publicación
 - Instagram (cuenta 17841444215512298): Reel con create_video_post; luego historia con el mismo video (create_story video_url) y una segunda historia-imagen con una pregunta ("¿A quién se lo mandarías?").
-- Facebook (página 1499660986554774): create_reel con el mismo video y el mismo texto.
+- Facebook (página 1499660986554774): DESDE 2026-12-13 Windsor solo tiene Instagram conectado (plan gratis = 1 cuenta; Samuel eligió Instagram). Facebook, Threads y la página de LinkedIn ya NO se publican por Windsor: no los intentes; manda en el correo del día el video y el texto listos con "Súbelo también a Facebook y Threads (1 minuto)".
 - Texto (caption): 1-2 líneas que inviten a enviar + una pregunta + 4-6 hashtags en español (#frases #pareja #amor #humor #parati #telomandoasi, según el tipo). Sin mencionar IA ni a Samuel.
 
 ## Correo de ideas (cómo leer la respuesta de Samuel)
@@ -412,3 +419,9 @@ Instagram "Te lo mando así" (1.552 vistas, +42 %; 75 seguidores, −1):
 5. Las imágenes de frase solo sacan 18 vistas (8-9 de alcance). HIPÓTESIS para que Samuel decida (contradice su decisión de alternar imágenes y reels): convertir las imágenes de frase en reels cortos animados de 5-7 s.
 6. Cero guardados y compartidos en toda la semana: el texto debe pedir una sola acción concreta ("mándaselo a…") ya en el video, no solo en la descripción.
 YouTube (3 suscriptores): 7. El Short = el video del perfil; esta semana faltaron 3 por subir (Ficha #14, Datos #1, Ficha #17). El 3D de la reguladora rindió 172 vistas: los Taller 3D funcionan en YouTube.
+
+## DECISIONES DE SAMUEL 2026-12-13
+- Instagram: las imágenes de frase de martes y jueves pasan a REELS CORTOS DE FRASE de 5-7 s (sección arriba).
+- Priorizar en los reels de humor el humor de casa/mamá/familia de temporada (la "visita en 10 minutos" sacó 1.049 vistas, 7 veces el resto).
+- LinkedIn semana 14-18 dic = bombas y motores: lun Datos en campo #2 (bomba avisó 60 h) · mar Taller 3D #3 contactor · mié Ficha #27 rodamiento · jue Ficha #18 (cola) · vie Gemelo digital #1 bomba centrífuga. La Ficha #15 (neumática) se corrió al 23-dic.
+- Windsor: solo Instagram conectado. Página de LinkedIn, Facebook y Threads van por correo [PUBLICAR A MANO].
