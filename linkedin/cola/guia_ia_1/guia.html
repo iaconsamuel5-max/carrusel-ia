@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:#0F1B2D}
+.pg{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;background:#F4F7FA;padding:80px 80px 0}
+.top{display:flex;justify-content:space-between;align-items:center;font:700 22px Inter;color:#00A8E8;letter-spacing:2px}
+.num{background:#0F1B2D;color:#fff;border-radius:40px;padding:10px 26px}
+h1{font:900 76px/1.05 Inter;margin:40px 0 18px}
+h2{font:900 58px/1.08 Inter;margin:34px 0 26px}
+p,li{font:400 30px/1.42 Inter;color:#22324A}
+b{color:#0F1B2D}
+.card{background:#fff;border-radius:26px;padding:34px 38px;margin-bottom:26px;box-shadow:0 6px 20px rgba(15,27,45,.08)}
+.step{display:flex;gap:26px;align-items:flex-start}
+.badge{flex:none;width:74px;height:74px;border-radius:50%;background:#00A8E8;color:#fff;font:900 38px/74px Inter;text-align:center}
+.prompt{background:#0F1B2D;color:#E8F6FD;border-radius:22px;padding:30px 34px;font:500 28px/1.42 'Inter';white-space:pre-wrap}
+.prompt .k{color:#00A8E8;font-weight:800}
+.warn{border-left:10px solid #F2A900;background:#FFF8E6}
+.foot{position:absolute;bottom:44px;left:80px;right:80px;display:flex;justify-content:space-between;font:700 22px Inter;color:#7A8899}
+.cover{background:radial-gradient(circle at 80% 10%,#16406A 0,#0F1B2D 60%);color:#fff}
+.cover h1{color:#fff;font-size:92px;margin-top:120px}
+.cover .sub{font:500 36px/1.4 Inter;color:#BFE9FA;margin-top:20px}
+.chip{display:inline-block;border:3px solid #00A8E8;color:#00A8E8;border-radius:40px;padding:12px 28px;font:800 26px Inter;margin:0 14px 14px 0}
+.flow{display:flex;gap:18px;margin-top:70px}
+.flow div{flex:1;background:rgba(255,255,255,.07);border:2px solid rgba(0,168,232,.5);border-radius:22px;padding:26px 18px;text-align:center;font:800 28px/1.25 Inter}
+.flow span{display:block;font:900 54px Inter;color:#00A8E8;margin-bottom:6px}
+ul{padding-left:36px}li{margin-bottom:10px}
+table{width:100%;border-collapse:separate;border-spacing:0 12px}
+td{background:#fff;font:400 26px/1.3 Inter;color:#22324A;padding:18px 20px}
+td:first-child{border-radius:18px 0 0 18px;font-weight:900;color:#0F1B2D;width:200px}
+td:last-child{border-radius:0 18px 18px 0}
+td.p{font:900 30px Inter;color:#00A8E8;width:150px;text-align:center}
+tr.hl td{background:#E3F5FC}
+.ex{background:#fff;border-radius:22px;padding:24px 30px;margin-bottom:20px}
+.ex h3{font:900 30px Inter;margin-bottom:8px}
+.ex .q{background:#0F1B2D;color:#E8F6FD;border-radius:14px;padding:16px 20px;font:500 24px/1.4 Inter;margin-top:10px}
+.src{font:500 20px/1.35 Inter;color:#7A8899;margin-top:6px}
+</style></head><body>
+<section class="pg cover">
+ <div class="top"><span>GUÍAS IA · #1</span><span class="num">GRATIS</span></div>
+ <h1>ChatGPT en 4 páginas</h1>
+ <div class="sub">Qué es, qué plan te conviene y cómo usarlo en el trabajo técnico sin que te engañe.</div>
+ <div class="flow"><div><span>1</span>Qué es</div><div><span>2</span>Planes</div><div><span>3</span>Ejemplos</div><div><span>4</span>Verificar</div></div>
+ <p style="color:#BFE9FA;margin-top:90px;font-size:32px">👉 Desliza. Guárdala para cuando la necesites.</p>
+ <div class="foot" style="color:#7FB8D6"><span>Samuel Sánchez C · Ing. electrónico · 20+ años en mantenimiento industrial</span><span>#IAconSamuel</span></div>
+</section>
+
+<section class="pg">
+ <div class="top"><span>QUÉ ES</span><span class="num">1 / 4</span></div>
+ <h2>Un asistente que escribe y explica. No un adivino.</h2>
+ <div class="card"><p><b>✅ Lo hace bien:</b> redactar informes y correos, resumir documentos, explicar un tema paso a paso, leer fotos y PDF, ordenar datos en tablas y hacer cálculos que tú le describes.</p></div>
+ <div class="card"><p><b>❌ No sabe:</b> cómo están TUS equipos, qué dice TU procedimiento interno ni la lectura de hoy. Solo sabe lo que tú le das en la conversación.</p></div>
+ <div class="card warn"><p>⚠️ <b>Puede equivocarse con total seguridad.</b> Un valor mal leído de una foto o una norma mal citada suena igual de convincente que uno correcto. Por eso existe la página 4.</p></div>
+ <div class="foot"><span>IA con Samuel</span><span>Desliza →</span></div>
+</section>
+
+<section class="pg">
+ <div class="top"><span>PLANES · DICIEMBRE 2026</span><span class="num">2 / 4</span></div>
+ <h2 style="margin-bottom:10px">¿Cuál plan necesitas?</h2>
+ <table>
+  <tr><td>Free</td><td class="p">US$0</td><td>Para probar y para preguntas ocasionales. Límites en archivos e imágenes.</td></tr>
+  <tr><td>Go</td><td class="p">US$8</td><td>Más mensajes, archivos e imágenes. Mismo modelo que Free; puede tener anuncios.</td></tr>
+  <tr class="hl"><td>Plus</td><td class="p">US$20</td><td><b>El de la mayoría de profesionales:</b> modelos de razonamiento, investigación profunda, proyectos, sin anuncios.</td></tr>
+  <tr><td>Pro</td><td class="p">US$100+</td><td>Uso muy intensivo (programación, investigación pesada). Tres niveles: 100, 200 y 500.</td></tr>
+  <tr><td>Business</td><td class="p">US$25</td><td>Por usuario al mes, para empresas: administración y espacio de trabajo compartido.</td></tr>
+ </table>
+ <div class="card" style="margin-top:6px"><p>💡 <b>Regla práctica:</b> empieza en Free. Si lo usas todos los días para trabajar y te topas con los límites, pasa a Plus. Lo demás, solo si de verdad lo necesitas.</p></div>
+ <div class="src">Precios en EE. UU., en dólares, revisados el 14-dic-2026. En Colombia el precio puede variar: confírmalo en la app antes de pagar.</div>
+ <div class="foot"><span>IA con Samuel</span><span>Desliza →</span></div>
+</section>
+
+<section class="pg">
+ <div class="top"><span>EJEMPLOS PARA CAMPO</span><span class="num">3 / 4</span></div>
+ <h2 style="margin-bottom:20px">3 usos que te ahorran tiempo hoy</h2>
+ <div class="ex"><h3>📷 Foto de la placa de un motor</h3><p>Le subes la foto y le pides la tabla.</p>
+  <div class="q">"Extrae los datos de esta placa en una tabla: potencia, tensión, corriente, rpm, FP y eficiencia. Marca con ⚠️ lo que no se lea bien."</div></div>
+ <div class="ex"><h3>📝 Informe de turno</h3><p>Le pegas tus notas sueltas o un audio transcrito.</p>
+  <div class="q">"Con estas notas arma un informe de turno: novedades, equipos intervenidos, pendientes y riesgos. No agregues nada que no esté en las notas."</div></div>
+ <div class="ex"><h3>🦺 Charla de seguridad de 5 minutos</h3>
+  <div class="q">"Prepara una charla de 5 minutos sobre bloqueo y etiquetado para técnicos, con un ejemplo práctico y 3 preguntas para el grupo."</div></div>
+ <div class="foot"><span>IA con Samuel</span><span>Desliza →</span></div>
+</section>
+
+<section class="pg">
+ <div class="top"><span>VERIFICAR Y CUIDARTE</span><span class="num">4 / 4</span></div>
+ <h2>Que te ayude, sin que te engañe</h2>
+ <div class="card"><p><b>1. Pide sus supuestos:</b> "¿Qué supusiste y qué datos te faltan?"<br><b>2. Recalcula</b> lo importante tú mismo o con otra herramienta.<br><b>3. Compara</b> con el manual del fabricante o la norma original.</p></div>
+ <div class="card"><p>🔒 <b>Privacidad:</b> en Configuración → Controles de datos puedes desactivar que tus chats se usen para mejorar el modelo.</p></div>
+ <div class="card warn"><p>⚠️ <b>En el trabajo:</b> usa solo la IA que tu empresa autorizó y no subas planos, contratos ni datos confidenciales a una cuenta personal.</p></div>
+ <p style="font:800 34px Inter;color:#0F1B2D;margin-top:14px">Próxima guía: Gemini. ¿Cuál IA quieres que expliquemos después? 👇</p>
+ <div class="foot"><span>Samuel Sánchez C · IA con Samuel</span><span>#IAconSamuel</span></div>
+</section></body></html>
