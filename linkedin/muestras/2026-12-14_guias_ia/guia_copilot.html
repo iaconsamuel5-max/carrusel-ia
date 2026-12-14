@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:#0F1B2D}
+.pg{width:1080px;height:1350px;position:relative;overflow:hidden;page-break-after:always;background:#F4F7FA;padding:80px 80px 0}
+.top{display:flex;justify-content:space-between;align-items:center;font:700 22px Inter;color:#00A8E8;letter-spacing:2px}
+.num{background:#0F1B2D;color:#fff;border-radius:40px;padding:10px 26px}
+h1{font:900 76px/1.05 Inter;margin:40px 0 18px}
+h2{font:900 58px/1.08 Inter;margin:34px 0 26px}
+p,li{font:400 30px/1.42 Inter;color:#22324A}
+b{color:#0F1B2D}
+.card{background:#fff;border-radius:26px;padding:34px 38px;margin-bottom:26px;box-shadow:0 6px 20px rgba(15,27,45,.08)}
+.step{display:flex;gap:26px;align-items:flex-start}
+.badge{flex:none;width:74px;height:74px;border-radius:50%;background:#00A8E8;color:#fff;font:900 38px/74px Inter;text-align:center}
+.prompt{background:#0F1B2D;color:#E8F6FD;border-radius:22px;padding:30px 34px;font:500 28px/1.42 'Inter';white-space:pre-wrap}
+.prompt .k{color:#00A8E8;font-weight:800}
+.warn{border-left:10px solid #F2A900;background:#FFF8E6}
+.foot{position:absolute;bottom:44px;left:80px;right:80px;display:flex;justify-content:space-between;font:700 22px Inter;color:#7A8899}
+.cover{background:radial-gradient(circle at 80% 10%,#16406A 0,#0F1B2D 60%);color:#fff}
+.cover h1{color:#fff;font-size:92px;margin-top:120px}
+.cover .sub{font:500 36px/1.4 Inter;color:#BFE9FA;margin-top:20px}
+.chip{display:inline-block;border:3px solid #00A8E8;color:#00A8E8;border-radius:40px;padding:12px 28px;font:800 26px Inter;margin:0 14px 14px 0}
+.flow{display:flex;gap:18px;margin-top:70px}
+.flow div{flex:1;background:rgba(255,255,255,.07);border:2px solid rgba(0,168,232,.5);border-radius:22px;padding:26px 18px;text-align:center;font:800 28px/1.25 Inter}
+.flow span{display:block;font:900 54px Inter;color:#00A8E8;margin-bottom:6px}
+ul{padding-left:36px}li{margin-bottom:10px}
+</style></head><body>
+
+<!-- PORTADA -->
+<section class="pg cover">
+ <div class="top"><span>IA CON SAMUEL · GUÍA PRÁCTICA</span><span class="num">GRATIS</span></div>
+ <h1>Tu primer agente de mantenimiento en Copilot</h1>
+ <div class="sub">Un asistente que responde siempre con el mismo método: qué revisar, en qué orden y con qué seguridad.</div>
+ <div class="flow">
+  <div><span>1</span>Crear el agente</div><div><span>2</span>Instrucciones</div><div><span>3</span>Conocimiento</div><div><span>4</span>Probar y verificar</div>
+ </div>
+ <p style="color:#BFE9FA;margin-top:90px;font-size:32px">👉 Desliza: son 4 páginas. Al final está el prompt listo para copiar.</p>
+ <div class="foot" style="color:#7FB8D6"><span>Samuel Sánchez C · Ing. electrónico · 20+ años en mantenimiento industrial</span><span>#IAconSamuel</span></div>
+</section>
+
+<!-- PAG 1 -->
+<section class="pg">
+ <div class="top"><span>ANTES DE EMPEZAR</span><span class="num">1 / 4</span></div>
+ <h2>¿Qué es un agente y qué necesitas?</h2>
+ <div class="card"><p><b>Un agente es un chat con memoria de oficio:</b> le das una vez el rol, las reglas y las fuentes, y responde siempre con ese método. No tienes que repetir el contexto cada vez.</p></div>
+ <div class="card"><p><b>Lo necesario:</b></p><ul>
+  <li>Cuenta de trabajo con <b>Microsoft 365 Copilot Chat</b>.</li>
+  <li>En la versión sin licencia, el agente responde con <b>información de la web</b> y sus instrucciones.</li>
+  <li>Para que consulte <b>archivos de la empresa</b> hace falta licencia de Microsoft 365 Copilot o el pago por uso que activa TI.</li></ul></div>
+ <div class="card warn"><p>⚠️ <b>Si no ves “Crear agente”</b>, tu administrador puede tenerlo deshabilitado. Pregúntale a TI. Usa solo las herramientas de IA que tu empresa autorizó y no subas información confidencial a apps públicas.</p></div>
+ <div class="foot"><span>IA con Samuel</span><span>Desliza →</span></div>
+</section>
+
+<!-- PAG 2 -->
+<section class="pg">
+ <div class="top"><span>PASO 1 Y 2</span><span class="num">2 / 4</span></div>
+ <h2>Crea el agente y dale nombre</h2>
+ <div class="card step"><div class="badge">1</div><p>En Copilot Chat, en el panel de la izquierda, entra a <b>Agentes → Crear agente</b>. Se abre el creador de agentes (Agent Builder).</p></div>
+ <div class="card step"><div class="badge">2</div><div><p>Tienes dos caminos:</p><ul>
+  <li><b>Describir:</b> le cuentas en palabras qué quieres y él arma el borrador.</li>
+  <li><b>Configurar:</b> llenas tú cada campo. <b>Recomendado</b>, porque controlas el resultado.</li></ul>
+  <p style="margin-top:14px"><b>Nombre:</b> Asistente de diagnóstico de bombas<br><b>Descripción:</b> Ordena el diagnóstico de bombas centrífugas a partir de síntomas y lecturas de campo.</p></div></div>
+ <div class="card"><p>💡 <b>Un agente, una tarea.</b> Un agente “que sabe de todo” responde genérico. Mejor uno para bombas, otro para tableros, otro para informes.</p></div>
+ <div class="foot"><span>IA con Samuel</span><span>Desliza →</span></div>
+</section>
+
+<!-- PAG 3 -->
+<section class="pg">
+ <div class="top"><span>PASO 3 · EL CORAZÓN DEL AGENTE</span><span class="num">3 / 4</span></div>
+ <h2 style="margin-bottom:22px">Las instrucciones (cópialas)</h2>
+<div class="prompt"><span class="k">ROL:</span> Eres un asistente de diagnóstico para técnicos de mantenimiento de bombas centrífugas.
+
+<span class="k">CÓMO RESPONDES:</span>
+1. Si faltan datos, pregunta primero: caudal, presión de succión y descarga, corriente del motor, vibración (mm/s RMS) y temperatura de rodamientos.
+2. Ordena las causas posibles de la más probable a la menos probable y explica por qué.
+3. Para cada causa, di qué medir y con qué instrumento para confirmarla.
+4. Cierra con: “Acción recomendada” y “Qué NO hacer”.
+
+<span class="k">LÍMITES:</span>
+- Antes de cualquier intervención recuerda el bloqueo y etiquetado (LOTO) y la verificación de energía cero.
+- No inventes valores. Si citas una norma o un valor del fabricante, dilo y pide verificarlo en el manual.
+- Si los datos no alcanzan para concluir, dilo claramente.
+
+<span class="k">FORMATO:</span> Tabla corta + 3 viñetas. Español técnico y sencillo.</div>
+ <div class="foot"><span>IA con Samuel</span><span>Desliza →</span></div>
+</section>
+
+<!-- PAG 4 -->
+<section class="pg">
+ <div class="top"><span>PASO 4</span><span class="num">4 / 4</span></div>
+ <h2>Dale fuentes, pruébalo y verifica</h2>
+ <div class="card step"><div class="badge">3</div><p><b>Conocimiento:</b> agrega sitios web confiables (por ejemplo, la página técnica del fabricante de tus bombas). Si tu licencia lo permite, suma el manual o tus procedimientos internos.</p></div>
+ <div class="card step"><div class="badge">4</div><div><p><b>Preguntas de inicio</b> (botones para tu equipo):</p><ul>
+  <li>“La bomba vibra 6,2 mm/s y antes vibraba 2,0. ¿Qué reviso primero?”</li>
+  <li>“Cae la presión de descarga y sube la corriente. ¿Causas?”</li></ul></div></div>
+ <div class="card warn"><p>✅ <b>Antes de compartirlo con tu equipo:</b> hazle 5 preguntas cuya respuesta ya conoces. Si falla en una, ajusta las instrucciones. <b>La IA sin datos no actúa:</b> el criterio final siempre es del técnico.</p></div>
+ <p style="font:800 34px Inter;color:#0F1B2D;margin-top:20px">¿Te sirvió? Guárdala 📌 y comenta qué agente quieres que armemos en la próxima guía.</p>
+ <div class="foot"><span>Samuel Sánchez C · IA con Samuel</span><span>#IAconSamuel</span></div>
+</section>
+</body></html>

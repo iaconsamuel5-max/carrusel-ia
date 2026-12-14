@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1440"></canvas>
+<script src="base.js"></script><script>
+const PY=720,PR=70; // tuberia
+const M=[
+ {t0:1.6,code:'AGA 3',name:'Placa de orificio',how:'Mide la caída de presión (ΔP)',col:'#7FD3F5'},
+ {t0:4.0,code:'AGA 7',name:'Turbina',how:'Cuenta vueltas: rotor ∝ velocidad',col:'#9BE7B8'},
+ {t0:6.4,code:'AGA 9',name:'Ultrasónico multitrayecto',how:'Tiempo de tránsito a favor y en contra',col:'#FFD27A'},
+ {t0:8.8,code:'AGA 11',name:'Coriolis',how:'Mide la masa directamente',col:'#F7A1C4'}];
+function pipe(t,squeeze){ // tubo con gas que fluye
+ const g=x.createLinearGradient(0,PY-PR,0,PY+PR);g.addColorStop(0,'#9AA9B8');g.addColorStop(.5,'#E3EAF0');g.addColorStop(1,'#77879A');
+ x.fillStyle=g;x.fillRect(0,PY-PR-10,W,2*PR+20);x.fillStyle='#16324F';x.fillRect(0,PY-PR,W,2*PR);
+ for(let i=0;i<70;i++){const sp=180+(i%7)*25;let X=((i*137+t*sp)%1180)-50;const yb=((i*53)%100)/100*2-1;let yy=PY+yb*(PR-14);
+  if(squeeze){const d=Math.abs(X-540);if(d<160){yy=PY+yb*(PR-14)*(0.35+0.65*d/160)}}
+  x.fillStyle='rgba(0,168,232,'+(0.35+0.5*((i%5)/5))+')';x.beginPath();x.arc(X,yy,5,0,7);x.fill()}
+ // bridas
+ [[300],[780]].forEach(([fx])=>{x.fillStyle='#5B6B7C';x.fillRect(fx-12,PY-PR-30,24,2*PR+60)});
+ T('→ GAS',90,PY-PR-26,'800 26px Inter',BLUE,'left')}
+function orifice(t){x.fillStyle='#C7D2DD';x.fillRect(532,PY-PR,16,PR-26);x.fillRect(532,PY+26,16,PR-26);
+ // tomas y transmisor DP
+ x.strokeStyle='#C7D2DD';x.lineWidth=8;x.beginPath();x.moveTo(480,PY-PR-10);x.lineTo(480,PY-200);x.lineTo(500,PY-200);x.moveTo(600,PY-PR-10);x.lineTo(600,PY-200);x.lineTo(580,PY-200);x.stroke();
+ rr(470,PY-300,140,110,16,'#2F6DB5','#fff',3);T('ΔP',540,PY-258,'800 30px Inter',WHITE);
+ const v=(25+3*Math.sin(t*3)).toFixed(1).replace('.',',');rr(488,PY-240,104,38,6,'#C9D6C3');T(v+' kPa',540,PY-212,'800 22px Inter',NAVY)}
+function turbine(t){rr(380,PY-PR-20,320,2*PR+40,18,'rgba(200,210,220,.25)','#C7D2DD',3);
+ x.save();x.translate(540,PY);const a=t*9;for(let i=0;i<6;i++){x.save();x.rotate(a+i*Math.PI/3);x.fillStyle='#E3EAF0';x.beginPath();x.ellipse(0,-34,12,34,0.5,0,7);x.fill();x.restore()}
+ x.fillStyle='#5B6B7C';x.beginPath();x.arc(0,0,14,0,7);x.fill();x.restore();
+ rr(490,PY-PR-110,100,70,12,'#2F6DB5','#fff',3);T(Math.floor(t*86)+'',540,PY-PR-65,'800 28px Inter',WHITE);T('pulsos',540,PY-PR-118,'700 20px Inter','#BFE9FA')}
+function ultra(t){const A=[400,PY-PR-20],B=[680,PY+PR+20];
+ [A,B].forEach(p=>{rr(p[0]-26,p[1]-22,52,44,10,'#FFB703','#fff',3)});
+ x.setLineDash([10,10]);x.strokeStyle='rgba(255,210,122,.6)';x.lineWidth=3;x.beginPath();x.moveTo(...A);x.lineTo(...B);x.stroke();x.setLineDash([]);
+ const ph=(t*1.2)%1,dn=ph<.5,f=(ph%.5)/.5;const P=dn?[A[0]+(B[0]-A[0])*f,A[1]+(B[1]-A[1])*f]:[B[0]+(A[0]-B[0])*f,B[1]+(A[1]-B[1])*f];
+ for(let k=0;k<3;k++){x.strokeStyle='rgba(255,210,122,'+(1-k*.3)+')';x.lineWidth=4;x.beginPath();x.arc(P[0],P[1],10+k*10,0,7);x.stroke()}
+ T(dn?'a favor: llega antes':'en contra: tarda más',540,PY+PR+90,'800 30px Inter','#FFD27A')}
+function coriolis(t){const w=Math.sin(t*14)*14;
+ x.strokeStyle='#C7D2DD';x.lineWidth=22;x.lineCap='round';
+ [[0,'#C7D2DD'],[1,'#AEBBC8']].forEach(([k,c])=>{x.strokeStyle=c;x.beginPath();x.moveTo(420+k*30,PY-PR);x.lineTo(420+k*30,PY-250+(k?-w:w));x.quadraticCurveTo(540,PY-330+(k?-w:w),660-k*30,PY-250+(k?-w:w));x.lineTo(660-k*30,PY-PR);x.stroke()});
+ x.lineCap='butt';rr(470,PY-PR-20,140,PR*2+40,14,'#5B6B7C');T('kg/h',540,PY+8,'800 28px Inter',WHITE)}
+window.draw=function(t){
+ bg();header('GAS NATURAL · MEDICIÓN',t);
+ T('¿Qué norma AGA',540,190,'900 66px Inter',WHITE,'center',prog(t,0,.8));
+ T('va con tu medidor?',540,264,'900 66px Inter',BLUE,'center',prog(t,.2,1));
+ if(t<11.2){const i=Math.max(0,M.findIndex((m,k)=>t>=m.t0&&(k==3||t<M[k+1].t0)));const m=M[i];
+  pipe(t,i==0&&t>=1.6);const a=t<1.6?prog(t,.8,1.6):1;x.save();x.globalAlpha=a;
+  if(t>=1.6){[orifice,turbine,ultra,coriolis][i](t)}x.restore();
+  if(t>=1.6){const k=prog(t,m.t0,m.t0+.45);x.save();x.globalAlpha=k;
+   rr(90,960,900,250,28,'rgba(255,255,255,.06)',m.col,3);
+   T(m.code,540,1060-30*(1-k),'900 92px Inter',m.col);T(m.name,540,1120,'800 40px Inter',WHITE);T(m.how,540,1172,'600 32px Inter','#BFE9FA');x.restore();
+   M.forEach((mm,k2)=>{x.fillStyle=k2<=i?mm.col:'rgba(255,255,255,.2)';x.beginPath();x.arc(480+k2*40,1260,9,0,7);x.fill()})}
+  else T('4 medidores · 4 normas',540,1080,'800 44px Inter',WHITE,'center',prog(t,.6,1.3));
+ } else if(t<15.2){
+  const s=[['Volumen en la línea','m³ a presión y temperatura reales','#7FD3F5'],['Volumen estándar','Sm³ (condiciones de referencia)','#9BE7B8'],['Energía','MJ: lo que de verdad entrega el gas','#FFD27A']];
+  const ar=[['AGA 8','factor Z + presión y temperatura'],['AGA 5','poder calorífico del gas']];
+  T('El medidor da volumen. Falta convertirlo:',540,380,'800 38px Inter',WHITE,'center',prog(t,11.2,11.7));
+  s.forEach((b,k)=>{const k0=11.4+k*1.2,a=prog(t,k0,k0+.5);const Y=440+k*300;x.save();x.globalAlpha=a;rr(140,Y,800,150,24,'rgba(255,255,255,.06)',b[2],3);T(b[0],540,Y+66,'900 44px Inter',b[2]);T(b[1],540,Y+116,'600 30px Inter','#BFE9FA');x.restore();
+   if(k<2){const a2=prog(t,k0+.6,k0+1.1);x.save();x.globalAlpha=a2;x.fillStyle=WHITE;x.beginPath();x.moveTo(540,Y+190);x.lineTo(520,Y+190);x.lineTo(540,Y+260);x.lineTo(560,Y+190);x.fill();
+    T(ar[k][0],600,Y+222,'900 34px Inter',WHITE,'left');T(ar[k][1],600,Y+256,'600 26px Inter','#BFE9FA','left');x.restore()}});
+ } else {const a=prog(t,15.2,15.8);x.save();x.globalAlpha=a;
+  T('Medidor perfecto + Z mal calculado',540,560,'900 46px Inter',WHITE);T('= factura mal hecha.',540,625,'900 46px Inter',RED);
+  rr(140,720,800,170,26,'rgba(0,168,232,.12)',BLUE,3);T('En la Ficha #12 lo medimos:',540,785,'700 32px Inter','#BFE9FA');T('en ese caso, sin Z: −3,4 %',540,840,'900 40px Inter',WHITE);
+  T('Guárdala 📌 para tu próxima auditoría',540,1000,'700 34px Inter',BLUE);x.restore()}
+ footer('Reportes AGA: American Gas Association · confirma siempre la edición vigente');
+};
+draw(0);
+</script></body></html>
