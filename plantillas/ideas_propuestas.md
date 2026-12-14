@@ -233,7 +233,7 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - Mini historia: la familia posa frente al arbolito con el celular en temporizador (3, 2, 1); flash y ÉL parpadea; repiten varias veces y en una sale perfecto con pulgar arriba; al segundo 3,5 le llega la notificación "Tu tía publicó una foto 📸" y es la de los ojos cerrados con 87 corazones; él se tapa la cara.
    - Por qué la enviarían: le pasa en todas las familias; lo mandan al primo o al hermano con "la tía otra vez" o a la tía misma, en buena onda.
 
-## MAÑANA (Te lo mando así)
+## 2026-12-12 (Te lo mando así)
 (Para el sábado 2026-12-12. Propuesta enviada el 11-dic por la noche. Sábado → REEL de HUMOR de la vida real, estilo ej2, fondo #BFE3E0, música 'funky', 7-9 s, remate antes del segundo 4 y cierre con línea de serie "Cada día una de estas · Sigue a @telomandoasi". Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro (quincena, reunión rapidita, taladro del vecino, grupo de la novena, abuela con Google Maps) ni a propuestas anteriores (natilla, solo iba por el pan, audio de la tía, cargador prestado, parqueadero, foto familiar, cobija a las 3 a. m.).)
 1. ★ **La visita en 10 minutos** (reel, humor) — "Avisan que llega *visita* en 10 minutos: mi mamá deja la casa de revista… y todo el desorden termina en mi cuarto."
    - Mini historia: ELLA (mamá, con delantal) cuelga el teléfono y grita "¡Viene la tía!"; al segundo 1 un reloj marca 10:00 y ella barre, sacude y acomoda a toda velocidad (ropa, zapatos, platos y el perro pasan volando hacia una puerta); al segundo 2,5 suena el timbre y la sala brilla con destellos; al segundo 3,5 ÉL (el hijo) abre la puerta de su cuarto y le cae encima la montaña de cosas, con el perro sentado arriba.
@@ -244,3 +244,18 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
 3. **La sorpresa de fin de año** (reel, humor) — "La empresa anunció 'una *sorpresa* de fin de año para todos'… y era un llavero con el logo."
    - Mini historia: ELLA en su escritorio lee el correo "🎁 Sorpresa de fin de año"; al segundo 1 se le abre una burbuja soñando con un viaje a la playa y un bono; al segundo 3 le entregan una cajita diminuta, la abre y sale un llavero; sonríe forzada con gota de sudor y lo cuelga en su única llave.
    - Por qué la enviarían: le pasa en muchas oficinas; se lo mandan al compañero de trabajo o al grupo del equipo, en buena onda y sin nombrar ninguna empresa.
+
+## MAÑANA (Te lo mando así)
+(Para el lunes 2026-12-14. Propuesta enviada el 13-dic por la noche. Lunes → REEL de FRASE con personajes, estilo ej5, 7-9 s, remate antes del segundo 4, música 'romantic' y cierre con línea de serie "Cada día una de estas · Sigue a @telomandoasi" + "Mándaselo a … 💛" dentro del video. Rotación de personajes: ellas (2-dic) → ellos (4-dic) → pareja (7-dic) → ahora toca ELLAS: personaje ELLA, fondo #F9D9D3. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro ("¿ya comiste?", "Ella no pedía mucho…", "Ella no es perfecta…", la amiga del "qué linda / bórrala", "nada que ponerme", la visita en 10 minutos) ni a propuestas anteriores.)
+1. ★ **La hermana** (reel, ellas) — "Tu *hermana* te dice tus verdades en la cara… y a tus espaldas te defiende de todo el mundo."
+   - Mini historia: en la casa, antes de la novena, ELLA mira a su hermana y le dice con el dedo "¡esa blusa no!"; al segundo 1,5 ya están en la sala de la novena y un primo murmura algo de la hermana; al segundo 2,5 ELLA se para con las manos en la cintura y cara de "repite eso", y el primo se encoge hasta quedar chiquitico; antes del segundo 4 las dos hermanas se abrazan riéndose con un buñuelo en la mano.
+   - Por qué la enviarían: todas tienen (o son) esa hermana; se lo mandan directo a la hermana o a la prima-hermana con "somos nosotras". Mezcla ternura y humor de familia en temporada (lo que más vistas trajo).
+   - En pantalla: "Mándaselo a tu hermana 💛".
+2. **Los aretes** (reel, ellas / autoestima) — "Hay días en que nadie le dice que está linda… y ella igual se pone los *aretes* y sale."
+   - Mini historia: ELLA frente al espejo con una nubecita gris lloviéndole encima de la cabeza; al segundo 1,5 se pone unos aretes rojos y se arregla el pelo; al segundo 2,8 se sonríe a sí misma en el espejo y la nube se vuelve un solecito; antes del segundo 4 abre la puerta y sale caminando segura mientras le brillan los aretes.
+   - Por qué la enviarían: se lo mandan a la amiga que está pasando un día gris, o se lo guardan para ellas; habla de quererse sin esperar que otro lo diga.
+   - En pantalla: "Mándaselo a tu amiga que hoy necesita esto 💛".
+3. **La boleta del cine** (reel, ellas / pareja) — "Ella dice 'no me regales nada'… y todavía guarda la *boleta* del primer cine."
+   - Mini historia: ELLA, con el arbolito al fondo, le dice a ÉL "este año no me regales nada" moviendo la mano; al segundo 1,5 él se va y ella saca de debajo de la cama una cajita; al segundo 2,5 la abre y salen flotando la boleta del cine, una servilleta con un corazón dibujado y una tapita de gaseosa; antes del segundo 4 ella abraza la cajita sonriendo con los ojos cerrados.
+   - Por qué la enviarían: en plena época de regalos, se lo mandan al novio o al esposo ("lo que importa son los detalles") o lo comparten con "yo soy ella".
+   - En pantalla: "Mándaselo a quien te dio tu primera boleta 💛".
