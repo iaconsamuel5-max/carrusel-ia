@@ -261,6 +261,8 @@ Cuenta de frases y momentos que nos pasan a todos. Nombre: "Te lo mando así". B
 - Instalar fuentes la primera vez: `cd plantillas/frases && npm i`.
 - Revisa SIEMPRE 2-3 cuadros fijos (stills) antes del render final: nada cortado, nada encimado, texto legible.
 
+> ⚠️ Desde el 16-dic-2026 manda la sección "PRUEBA DE CRECIMIENTO" (al final de esta guía): calendario, formato y portada nuevos.
+
 ## Calendario semanal (Samuel 2026-12-13: las IMÁGENES de frase pasan a REELS CORTOS animados de 5-7 s; reels también de superación y motivación) — ~6 p. m.
 - Lunes: REEL frase con personajes (rotar ellas → ellos → pareja).
 - Martes: REEL CORTO DE FRASE (5-7 s, ver "REELS CORTOS DE FRASE" abajo).
@@ -439,3 +441,23 @@ YouTube (3 suscriptores): 7. El Short = el video del perfil; esta semana faltaro
 - Las guías y las animaciones de datos (regresión lineal, normas AGA: muestras en linkedin/muestras/2026-12-14_guias_ia/) pueden alternar como extras cuando Samuel lo apruebe; por defecto la extra es la guía de la semana.
 - No usar logos de las marcas de IA; el nombre va solo en texto. Sin promesas exageradas.
 
+## PRUEBA DE CRECIMIENTO "TE LO MANDO ASÍ" · 16 al 29-dic-2026 (aprobada por Samuel 2026-12-15) — MANDA SOBRE EL CALENDARIO SEMANAL, LAS DURACIONES Y LAS DECISIONES DEL 13-DIC DE ESTA CUENTA
+Por qué (datos 30-nov a 15-dic): de 2.521 espectadores solo 18 visitaron el perfil (0,7 %); 75 seguidores; 2 envíos y 0 comentarios en los Reels. Vistas promedio: "Visita en 10 minutos" 1.268 (39,5 % omite, 6,2 s vistos) · otros 4 de humor 180 (53 %, 5,7 s) · 6 de frases/pareja/superación 138 (56 %, 4,2 s) · imágenes y carruseles 17. Es UN solo caso ganador: pista fuerte, no regla comprobada.
+CALENDARIO (todos los días hay un REEL, ~6 p. m.; también el domingo; NO hay carrusel; hoy 15-dic sale el reel corto que eligió Samuel, sin cambios):
+- LUNES, JUEVES y DOMINGO: humor, serie "COSAS DE MI MAMÁ #N" (número consecutivo, el mayor del registro + 1).
+- SÁBADO: humor libre de casa/familia/vecinos (sin número).
+- MARTES: reel corto de frase (5-7 s).
+- MIÉRCOLES: superación/motivación.
+- VIERNES: pareja, ellas o ellos (rotando). El 25-dic: familia o pareja en Navidad.
+FORMATO OBLIGATORIO (módulo plantillas/frases/serie.py; ejemplo completo: serie_mama_01.py). Aplica a los reels con personajes; el reel corto de frase conserva su estilo visual, pero cumple 1, 3, 4 y 5:
+1. Frase de máximo 12 palabras, grande y COMPLETA desde el cuadro 0 (nada de escribirla de a poco).
+2. Situación concreta con algo que avanza (reloj, contador, pila que crece), movimiento desde el cuadro 0 y sorpresa a más tardar en el segundo 3. 6-8 s. Se entiende sin sonido.
+3. "Envíaselo a…" y "Sigue a @telomandoasi · uno nuevo cada día" en pantalla entre 3,3 y 3,5 s.
+4. Todo lo importante entre y=250 y y=1480 (debajo lo tapa la interfaz de Instagram).
+5. PORTADA propia portada.jpg (serie.cover: título de 3-6 palabras + escena del remate), publicada con create_video_post y cover_url = URL raw de portada.jpg. No uses thumb_offset a la vez.
+6. Caption: envío + UNA pregunta concreta que se contesta con una palabra o un número ("¿Cuánto duró la despedida más larga en tu casa?"), "Sigue a @telomandoasi…" y máximo 5 hashtags.
+SERIE "COSAS DE MI MAMÁ": siempre MAMÁ (delantal amarillo) e HIJO; a veces la TÍA. Humor con cariño: la mamá es la heroína, nunca se burla de ella ni de su edad, ni de estereotipos contra las mujeres. Escenas originales (leer registro_frases.md). Temporada: novenas, pesebre, natilla, visitas.
+- #1 "Ya nos vamos", dijo la visita. Hace dos horas. → YA HECHO: plantillas/frases/listos/serie_mama_01/ (reel.mp4, portada.jpg, escena.jpg). SE PUBLICA EL JUEVES 17-DIC: ese día usa esos archivos (cópialos a HOY/telomando/), crea solo historia_pregunta.jpg y threads.jpg. El correo de ideas del 16-dic por la noche lo anuncia como ★ opción 1.
+- Banco para los siguientes: "Eso no se toca, es para la visita" · tu camiseta favorita amanece convertida en trapero · la visita se fue: ahora abre la puerta de tu cuarto (secuela del ganador).
+TAREAS DE SAMUEL (recordar en el correo del día, una línea): fijar los Reels de la visita, el taladro y la reunión; presentación nueva: "Humor de casa, mamá y familia 😂 Un video nuevo cada día. Sígueme y mándaselo a tu mamá 📩"; enviar el Reel a 5 personas a las que de verdad les quede; encuesta real en historias 2 veces por semana (lunes y jueves).
+CÓMO SE EVALÚA (informes del 20 y 27-dic y evaluación del 30-dic): cada Reel se compara a las 24-48 h y al cierre. Meta: humor con mediana > 300 vistas (la mediana evita que un solo éxito engañe), omisión < 45 % y 100 seguidores. Revisar también envíos, comentarios, visitas al perfil y tipo de contenido. Al llegar a 200 seguidores, proponer a Samuel los Reels de prueba (trial_params). Después del 29-dic se sigue con este plan hasta que Samuel decida.
