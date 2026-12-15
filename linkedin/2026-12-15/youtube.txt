@@ -1,0 +1,12 @@
+TÍTULO:
+Un contactor por dentro: el arco que gasta los contactos
+
+DESCRIPCIÓN:
+Cada vez que un contactor abre con carga salta un arco eléctrico que desgasta la plata de sus contactos.
+Sin tensión en la bobina, el resorte los mantiene abiertos; al energizar A1-A2, el núcleo atrae la armadura y cierran los tres polos.
+Se elige por categoría de uso: AC-3 para arrancar y parar motores de jaula de ardilla en servicio normal.
+Taller 3D #3 · IA con Samuel (simulación ilustrativa, valores de ejemplo)
+#Shorts #Electricidad #Motores #Mantenimiento #IAconSamuel
+
+ETIQUETAS:
+contactor, contactor por dentro, arco eléctrico, bobina A1 A2, categoría AC-3, motor trifásico, arranque de motor, tablero eléctrico, mantenimiento eléctrico, automatización industrial, IA con Samuel
