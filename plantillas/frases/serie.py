@@ -36,14 +36,17 @@ O('cta',ez((t-{CTA_T})/.3));O('cta2',ez((t-{CTA_T}-.2)/.3));}};</script>""")
 def cover(label, titulo, escena_jpg, out, bg=BG, ac=AC):
     """Portada. titulo: 3-6 palabras, *destacada*. escena_jpg: cuadro del remate (recorte del stage, 1000x760)."""
     from playwright.async_api import async_playwright
+    from PIL import Image
     t = re.sub(r"\*(.+?)\*", r'<span class="hl">\1</span>', titulo)
+    w, h = Image.open(escena_jpg).size
+    pie = 830 + 16 + round(924 * h / w) + 24  # la marca va justo debajo de la escena, sin encimarse
     html = page(1080, 1920, bg, f"""<style>
 .lbl{{position:absolute;top:330px;left:0;right:0;text-align:center}}
 .lbl span{{display:inline-block;background:{ac};color:#fff;border-radius:44px;padding:10px 38px;font:900 46px Nu;letter-spacing:2px}}
 .f{{position:absolute;top:430px;height:370px;left:60px;right:60px;display:flex;align-items:center;justify-content:center;text-align:center;font:900 136px/1 Fr}}
 .hl{{color:{ac}}}
 .sc{{position:absolute;top:830px;left:70px;width:940px;border-radius:40px;overflow:hidden;border:8px solid #2A1F1A}}
-.sc img{{width:100%;display:block}} .brand{{bottom:auto!important;top:1580px}}</style>
+.sc img{{width:100%;display:block}} .brand{{bottom:auto!important;top:{pie}px}}</style>
 <div class="lbl"><span>{label}</span></div><div class="f"><div>{t}</div></div>
 <div class="sc"><img src="file://{os.path.abspath(escena_jpg)}"></div>""")
     async def go():
