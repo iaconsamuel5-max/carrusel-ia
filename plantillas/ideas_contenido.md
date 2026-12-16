@@ -480,3 +480,10 @@ Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", gu
 - Humanizar NO es inventar: nunca agregar anécdotas, experiencias ni opiniones que Samuel no haya dado. Tono profesional y técnico.
 - Ejemplos de referencia: linkedin/cola/ficha22/texto.md, ficha18, taller3d_6, gemelo_1 (toda la COLA y el BANCO quedaron reescritos así el 2026-12-16).
 - Antes de enviar el correo, revisa el texto y borra cualquier emoji.
+
+## MARCA VISUAL DE LINKEDIN (Samuel eligió la propuesta B "Tubería" el 2026-12-16) — MANDA para el perfil "Samuel Sánchez C" y la página "IA con Samuel"
+- Logo: S hecha de tubería, plantillas/marca/logo.svg (PNG: Logo_B_Tuberia.png). Banners: plantillas/marca/. No redibujarlo ni cambiarle los colores.
+- Colores: gris oscuro #1B2127, naranja #FF7A2F, blanco y gris claro #D5DADF. Frase de marca: "Mantenimiento industrial con datos e IA".
+- PIEZAS NUEVAS: las fichas conservan su estilo de cuaderno (Bitácora) y llevan el logo pequeño junto a "Samuel Sánchez · IA con Samuel" (fichalib.py ya lo pone). Guías IA: logo en la portada y junto al pie de cada página; gris oscuro y naranja como colores de base. Taller 3D, analítica, gemelo digital y resumen semanal: logo pequeño en una esquina o en el pie, sin tapar contenido.
+- Lo que ya está renderizado en la COLA y el BANCO se publica como está; no volver a renderizar solo por el logo.
+- No aplica a "Te lo mando así".

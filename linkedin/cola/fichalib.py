@@ -104,7 +104,7 @@ def ficha(num, tag, h1, sub, card_who, card_html, head, rows, note, leccion, pro
 <div id="tlec" style="font-family:Kalam;font-size:24px;margin-top:8px;line-height:1.25;border-radius:12px;padding:0 6px"><b style="color:#FF6B2C">Lección:</b> {leccion}</div>
 <div id="tprm" class="card" style="margin-top:8px;padding:8px 22px;border-color:#2F6DB5"><div class="who">PROMPT IA (ChatGPT · Copilot · Gemini)</div>
 <p style="font-size:22px;line-height:1.25">"{prompt}"</p></div>
-<div style="position:absolute;left:0;right:0;bottom:-36px;display:flex;justify-content:space-between;font-family:Kalam;font-weight:700;font-size:27px"><span>Samuel Sánchez · <span style="color:#FF6B2C">IA con Samuel</span></span><span id="tsave" style="display:inline-block">Guárdala para el taller 📌</span></div>'''
+<div style="position:absolute;left:0;right:0;bottom:-36px;display:flex;justify-content:space-between;font-family:Kalam;font-weight:700;font-size:27px"><span><svg width="36" height="36" style="vertical-align:-8px;margin-right:8px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none"><rect width="100" height="100" rx="20" fill="#1B2127"/><path d="M70 25H42A12.5 12.5 0 0 0 42 50H58A12.5 12.5 0 0 1 58 75H36" stroke="#FF7A2F" stroke-width="12"/><path d="M73 15V35" stroke="#FFFFFF" stroke-width="6"/><circle cx="26" cy="75" r="7" fill="#FFFFFF"/></svg>Samuel Sánchez · <span style="color:#FF6B2C">IA con Samuel</span></span><span id="tsave" style="display:inline-block">Guárdala para el taller 📌</span></div>'''
     JS = "<script>" + COMMON_JS + js + "\nconst _d=window.draw;window.draw=function(t){_d(t);tour(t)};</script>"
     static = [float(a) for a in sys.argv[1:]] or None
     asyncio.run(_render(num, out, body, JS, static, still))
