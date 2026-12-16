@@ -481,9 +481,12 @@ Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", gu
 - Ejemplos de referencia: linkedin/cola/ficha22/texto.md, ficha18, taller3d_6, gemelo_1 (toda la COLA y el BANCO quedaron reescritos así el 2026-12-16).
 - Antes de enviar el correo, revisa el texto y borra cualquier emoji.
 
-## MARCA VISUAL DE LINKEDIN (Samuel eligió la propuesta B "Tubería" el 2026-12-16) — MANDA para el perfil "Samuel Sánchez C" y la página "IA con Samuel"
-- Logo: S hecha de tubería, plantillas/marca/logo.svg (PNG: Logo_B_Tuberia.png). Banners: plantillas/marca/. No redibujarlo ni cambiarle los colores.
-- Colores: gris oscuro #1B2127, naranja #FF7A2F, blanco y gris claro #D5DADF. Frase de marca: "Mantenimiento industrial con datos e IA".
-- PIEZAS NUEVAS: las fichas conservan su estilo de cuaderno (Bitácora) y llevan el logo pequeño junto a "Samuel Sánchez · IA con Samuel" (fichalib.py ya lo pone). Guías IA: logo en la portada y junto al pie de cada página; gris oscuro y naranja como colores de base. Taller 3D, analítica, gemelo digital y resumen semanal: logo pequeño en una esquina o en el pie, sin tapar contenido.
-- Lo que ya está renderizado en la COLA y el BANCO se publica como está; no volver a renderizar solo por el logo.
+## MARCA VISUAL DE LINKEDIN (definitiva, aprobada por Samuel 2026-12-16) — MANDA para el perfil "Samuel Sánchez C", la página "IA con Samuel" y YouTube
+- SÍMBOLO: una S (Samuel Sánchez). Arriba, boca de llave con su tuerca hexagonal azul (mantenimiento); abajo, nodo redondo naranja (dato / IA). FRASE: "De la llave al dato". Debajo, cuando quepa: "Mantenimiento industrial con datos e IA".
+- Archivos en plantillas/marca/: simbolo.svg (fondo oscuro), simbolo_fondo_claro.svg, sello.svg y sello.png (cuadro oscuro, sirve sobre cualquier fondo), banners y Logo_S.png. NO redibujarlo, girarlo, cambiarle colores ni usar logos anteriores (tubería, medidor, "IA" amarillo): la repetición del mismo símbolo es lo que lo hace reconocible.
+- Colores: oscuro #141A20, blanco, azul frío #2BB3F3, naranja caliente #FF6A1F. Letra de marca: Barlow Condensed.
+- OBLIGATORIO EN TODA PIEZA NUEVA de LinkedIn, como último paso antes de hacer el Short: `python plantillas/marca/poner_logo.py <carpeta de la pieza>` (pone el sello en video_linkedin.mp4, video_con_voz.mp4 e imagen_linkedin.jpg; si tapa algo, recupera el original y usa --pos X,Y,TAM). fichalib.py ya lo hace solo. Si la carpeta tiene con_logo.txt, ya está puesto: no repetir. Si aparece un video_con_voz.mp4 nuevo en una carpeta que ya tiene con_logo.txt, hay que ponerle el sello a ese video (en una carpeta temporal). Mira un cuadro con Read.
+- GUÍAS IA (PDF) y piezas hechas en HTML (resumen semanal, índice "Empieza aquí"): sello.svg de 90-110 px en la portada y de unos 44 px en el pie de cada página, junto al nombre. En las guías, la frase "De la llave al dato" en la portada o en la última página.
+- Las piezas de la COLA, el BANCO y FASE2 quedaron con el sello el 2026-12-16, menos el PDF de la guía práctica de agente en Copilot (ponérselo el día que se use).
+- Las fichas conservan su estilo de cuaderno (Bitácora). En los textos que se pegan en LinkedIn no hace falta repetir la frase de marca en cada publicación.
 - No aplica a "Te lo mando así".

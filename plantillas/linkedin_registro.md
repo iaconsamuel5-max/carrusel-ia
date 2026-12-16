@@ -1,6 +1,7 @@
 # Registro de LinkedIn
 
 REGLA PRIORITARIA (Samuel 2026-12-16): los textos de LinkedIn van SIN emojis ni símbolos decorativos y con redacción humana. Ver la última sección LINKEDIN de plantillas/ideas_contenido.md ("TEXTOS HUMANOS Y SIN EMOJIS"); manda sobre cualquier plantilla.
+MARCA DEFINITIVA (Samuel 2026-12-16): toda pieza de LinkedIn lleva el sello de la S (python plantillas/marca/poner_logo.py <carpeta>). Ver "MARCA VISUAL DE LINKEDIN" en plantillas/ideas_contenido.md.
 
 2026-11-19 | La IA ya llegó al mantenimiento: lo que falta es la gente (encuesta Fluke 2026, brecha de habilidades) | perfil: borrador enviado | página: publicada (urn:li:share:7529149131119017984)
 2026-11-22 | ficha | Ficha de campo #1: señal 4-20 mA a presión real (lazo animado con multímetro) | página: publicada
