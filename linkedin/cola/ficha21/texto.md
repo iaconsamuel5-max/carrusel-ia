@@ -1,20 +1,19 @@
-¿Sabías que duplicar la tensión de una línea divide sus pérdidas entre 4? ⚡
+Si duplicas la tensión de una línea, sus pérdidas se dividen entre 4. Por eso la energía viaja a 500 kV y no a 115.
 
-Ficha de campo #21 · ¿Por qué 500 kV? Por las pérdidas
+Ficha de campo #21: ¿Por qué 500 kV? Por las pérdidas
 
-P = √3 × V × I: para la misma potencia, más tensión significa menos corriente. Y las pérdidas van con el cuadrado de la corriente: 3 × I² × R.
+Para transportar la misma potencia, más tensión significa menos corriente. Y las pérdidas en el conductor dependen del cuadrado de esa corriente, así que bajarla a la mitad tiene un efecto enorme.
 
-Ejemplo didáctico: 100 MW por una línea de unos 100 km con R = 10 Ω por fase (mismo conductor, factor de potencia 1):
-▪️ 115 kV: 502 A → 7,56 MW de pérdidas (7,6 %)
-▪️ 230 kV: 251 A → 1,89 MW (1,9 %)
-▪️ 500 kV: 115 A → 0,40 MW (0,4 %)
+Un ejemplo didáctico: 100 MW por una línea de unos 100 km, con 10 ohmios por fase, el mismo conductor y factor de potencia 1.
 
-En la realidad cada nivel usa conductores distintos y también hay pérdidas por efecto corona, pero la idea se mantiene: la alta tensión es lo que hace rentable mover energía cientos de kilómetros. Por eso el sistema de transmisión nacional en Colombia trabaja en 230 y 500 kV.
+A 115 kV circulan 502 A y se pierden 7,56 MW.
+A 230 kV circulan 251 A y se pierden 1,89 MW.
+A 500 kV circulan 115 A y se pierden 0,40 MW.
 
-🤖 Prompt para tu IA: "Si transporto [MW] a [kV] por una línea de [km] con un conductor de [Ω/km], ¿cuánta corriente circula, cuántas pérdidas tengo y cuánto cambian si subo la tensión a [kV]?"
+En la realidad cada nivel usa conductores distintos y aparecen las pérdidas por efecto corona, pero la idea se mantiene: la alta tensión es lo que hace rentable mover energía cientos de kilómetros. Por eso el sistema de transmisión nacional en Colombia trabaja a 230 y 500 kV.
 
-Guárdala para el taller 📌 y sigue la página IA con Samuel para la próxima ficha.
+Si quieres probar con otros datos, pídele a tu IA: "Si transporto [MW] a [kV] por una línea de [km] con un conductor de [ohmios/km], ¿cuánta corriente circula, cuánto pierdo y cuánto cambia si subo la tensión a [kV]?".
 
-Para los que trabajan en transmisión: ¿qué pesa más en sus pérdidas reales, el efecto Joule o el corona?
+Una pregunta para los que trabajan en transmisión: en sus líneas, ¿qué tanto pesa el corona frente al efecto Joule?
 
 #LíneasDeTransmisión #SistemasDePotencia #Electricidad #Energía #IAconSamuel

@@ -1,21 +1,17 @@
-¿Sabías que muchas válvulas de bloqueo de un gasoducto abren y cierran sin motor y sin un solo cable… usando el mismo gas que transporta la tubería? ⚙️
+Muchas válvulas de bloqueo de un gasoducto abren y cierran sin motor eléctrico. Las mueve el mismo gas que va por la tubería.
 
-Taller 3D #7 · Se mueve con el mismo gas de la línea
+Taller 3D #7: Se mueve con el mismo gas de la línea
 
-Así trabaja un actuador gas sobre aceite de paletas:
-▪️ El bloque de control toma gas de la línea y lo manda a uno de los dos tanques.
-▪️ En el tanque, el gas empuja el aceite. El aceite, que casi no se comprime, entra al actuador y empuja las paletas.
-▪️ Las paletas giran el eje y la bola da un cuarto de vuelta (90°): abre. Para cerrar, el gas entra al otro tanque y el aceite empuja al revés.
-▪️ Si falta la presión de gas, una bomba hidráulica manual permite mover la válvula con una palanca.
+El actuador del video es de gas sobre aceite, de paletas. El bloque de control toma gas de la línea y lo manda a uno de los dos tanques. Ahí el gas empuja el aceite, y el aceite, que casi no se comprime, entra al actuador y mueve las paletas. El eje gira un cuarto de vuelta y la bola abre. Para cerrar, el gas entra al otro tanque y todo ocurre al revés.
 
-Por qué se usa: en sitios remotos del gasoducto no siempre hay energía eléctrica, pero gas siempre hay.
+Si falta presión de gas, queda una bomba hidráulica manual para mover la válvula con una palanca.
 
-En el mantenimiento: nivel y estado del aceite en los dos tanques, fugas en conexiones, filtros del gas de potencia y una prueba de recorrido completa.
+La ventaja está en el sitio: en un punto remoto del gasoducto no siempre hay energía eléctrica, pero en la línea normalmente sí hay gas a presión.
 
-(Simulación 3D ilustrativa: tiempos y presiones de ejemplo.)
+En mantenimiento hay cuatro cosas que no se deben saltar: el nivel y el estado del aceite en los dos tanques, las fugas en las conexiones, los filtros del gas de potencia y una prueba de recorrido completa, coordinada con operación.
 
-Guárdalo para el taller 📌 y sigue la página IA con Samuel.
+La simulación es ilustrativa, con tiempos y presiones de ejemplo.
 
-¿Qué falla les ha tocado más en estos actuadores: fugas de aceite, gas de potencia sucio o el bloque de control?
+¿Qué les ha dado más guerra en estos actuadores: las fugas de aceite, el gas de potencia sucio o el bloque de control?
 
 #Gasoductos #Válvulas #Mantenimiento #Instrumentación #IAconSamuel

@@ -1,21 +1,19 @@
-¿Sabías que con los mismos paneles y la misma batería, cambiar una letra en el inversor híbrido puede cambiar lo que le compras a la red cada día? ☀️🔋
+Los mismos paneles, la misma batería y el mismo inversor. Cambias un ajuste en el menú y cambia lo que le compras a la red cada día.
 
-Ficha de campo #23 · ¿SUB o SBU? El modo decide quién paga la noche
+Ficha de campo #23: ¿SUB o SBU? El modo decide quién paga la noche
 
-Las letras son el orden de prioridad para alimentar la casa:
-▪️ SUB = Solar → Utility (red) → Battery: la batería queda de respaldo para los cortes.
-▪️ SBU = Solar → Battery → Utility: la batería se usa todas las noches y la red entra de último.
+Esas letras son el orden en que el inversor híbrido busca energía para la casa.
 
-Hice una simulación didáctica de un día: 15 kWh de generación solar, 13,3 kWh de consumo y batería de 16 kWh con descarga mínima al 20 %:
-▪️ SUB: se compran ≈ 8,4 kWh/día a la red; la batería se queda llena.
-▪️ SBU: ≈ 0 kWh/día; la batería baja hasta ≈ 45 % en la madrugada.
+En SUB va primero el sol, después la red y de último la batería. La batería queda guardada para los cortes.
 
-Ninguno es "el bueno": SBU baja la factura pero cicla la batería todos los días; SUB la guarda para cuando se va la luz. Los nombres cambian según la marca, así que revisa el manual de tu inversor.
+En SBU va primero el sol, después la batería y de último la red. La batería trabaja todas las noches.
 
-🤖 Prompt para tu IA: "Mi sistema tiene [kWp] de paneles, batería de [kWh] y consumo de [kWh/día], con cortes de luz [frecuencia]. ¿Me conviene el modo SUB o SBU, y cuántos ciclos al año le daría a la batería?"
+Hice una simulación didáctica de un día, con 15 kWh de generación solar, 13,3 kWh de consumo y una batería de 16 kWh que no baja del 20 %. En SUB se le compran unos 8,4 kWh a la red y la batería amanece llena. En SBU no se compra casi nada, pero la batería baja hasta cerca del 45 % en la madrugada.
 
-Guárdala para el taller 📌 y sigue la página IA con Samuel para la próxima ficha.
+¿Cuál es mejor? Depende de lo que te duela. SBU baja la factura, a cambio de ciclar la batería todos los días. SUB la reserva para cuando se va la luz. Y ojo, que los nombres cambian según la marca: revisa el manual de tu inversor.
 
-¿Qué modo usan en sus instalaciones y por qué?
+Para aterrizarlo a tu caso, pídele a tu IA: "Mi sistema tiene [kWp] de paneles, batería de [kWh] y consumo de [kWh/día], con cortes de luz [frecuencia]. ¿Me conviene SUB o SBU, y cuántos ciclos al año le daría a la batería?".
+
+¿Qué modo usan en sus instalaciones?
 
 #EnergíaSolar #Fotovoltaica #InversorHíbrido #Baterías #IAconSamuel

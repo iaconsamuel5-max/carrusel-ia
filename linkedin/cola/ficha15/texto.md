@@ -1,25 +1,21 @@
-¿Sabías que el mismo cilindro, con el mismo PLC, puede quedarse a mitad de carrera o regresar a reposo cuando se va la energía… y lo decide la válvula, no el programa? ⚡
+Se va la energía con un cilindro a mitad de carrera. ¿Se queda ahí o se devuelve? Eso no lo decide el programa del PLC, lo decide la válvula.
 
-Ficha de campo #15 · Se va la luz: ¿dónde queda el cilindro?
+Ficha de campo #15: Se va la luz, ¿dónde queda el cilindro?
 
-Montaje típico: cilindro de doble efecto, válvula 5/2 y finales de carrera A+ (I0.2) y A− (I0.3).
-▪️ Marcha → Q0.0 energiza Y1 → avanza.
-▪️ Llega a A+ → Q0.1 energiza Y2 → retorna.
+Piensa en un montaje típico: cilindro de doble efecto, válvula 5/2 y dos finales de carrera.
 
-La diferencia está en el corte de energía:
-▪️ 5/2 de doble solenoide (biestable): tiene memoria. Sin energía, la corredera no se mueve y el cilindro se queda donde estaba.
-▪️ 5/2 con resorte (monoestable): sin energía, el resorte regresa la corredera y el cilindro vuelve a reposo.
+Si la válvula es de doble solenoide (biestable), tiene memoria. Sin energía la corredera no se mueve y el cilindro conserva la última orden que recibió.
 
-Ninguna es "la buena": si el cilindro sujeta una pieza, quizá conviene que no suelte; si es una prensa o una guarda, quizá conviene que vuelva a una posición segura. Eso se define en el análisis de riesgos, no al comprar la válvula.
+Si es de solenoide con resorte (monoestable), el resorte devuelve la corredera y, mientras haya aire, el cilindro vuelve a reposo.
 
-Y la fuerza no es la misma en los dos sentidos. A 6 bar, un cilindro Ø50 con vástago de 20 mm empuja 1.178 N (≈ 120 kgf) al avanzar y solo 990 N (≈ 101 kgf) al retornar, porque el vástago le quita área al pistón.
+Ninguna es mejor que la otra. Si el cilindro está sujetando una pieza, quizá no conviene que la suelte. Si mueve una prensa o una guarda, quizá conviene que regrese a una posición segura. Eso se define en el análisis de riesgos, no el día que se compra la válvula.
 
-En el PLC: enclava Q0.0 y Q0.1 para que nunca estén activas a la vez.
+Otro detalle que se olvida: el cilindro no tiene la misma fuerza en los dos sentidos. A 6 bar, uno de 50 mm con vástago de 20 mm empuja 1.178 N al avanzar y 990 N al retornar, porque el vástago le quita área al pistón.
 
-🤖 Prompt para tu IA: "Tengo un cilindro de doble efecto Ø[mm], vástago [mm], a [bar]. Calcula la fuerza de avance y de retorno, y dime si me conviene una 5/2 biestable o monoestable si ante un corte necesito que [se quede / vuelva a reposo]."
+Y en el PLC, enclava las dos salidas para que nunca estén activas al mismo tiempo.
 
-Guárdala para el taller 📌 y sigue la página IA con Samuel para la próxima ficha.
+Si quieres revisar el tuyo, pídele a tu IA: "Tengo un cilindro de doble efecto de [mm], vástago de [mm], a [bar]. Calcula la fuerza de avance y de retorno, y dime si me conviene una 5/2 biestable o monoestable si ante un corte necesito que [se quede / vuelva a reposo]".
 
-¿En tu planta qué usan más para cilindros: válvulas biestables o monoestables, y por qué?
+¿Cuál usan más en su planta y por qué?
 
 #Neumática #PLC #Automatización #MantenimientoIndustrial #IAconSamuel

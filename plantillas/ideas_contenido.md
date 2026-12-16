@@ -470,3 +470,13 @@ Datos (15-dic): 2.700 vistas, 3 suscriptores, 12 me gusta, 14 compartidos. Prome
 - Nada de trucos de IA sueltos ni del humor de Instagram: la IA, solo aplicada a mantenimiento.
 - VIDEO LARGO: uno cada 15 días, horizontal 1920x1080, 3-6 min, con la voz de Samuel. #1 "Por qué tu bomba se daña y gasta más energía": guion entregado el 15-dic (https://claude.ai/artifact/RMTdYBWsVBr9hVTi8VUzy1); se arma cuando mande sus 10 escenas. Luego, enlazarlo como "video relacionado" en los Shorts de bombas.
 - Meta: 50 suscriptores a finales de enero de 2027. Revisar en el informe semanal "Se vio vs. se deslizó", retención y suscriptores si Samuel manda capturas.
+
+## LINKEDIN: TEXTOS HUMANOS Y SIN EMOJIS (pedido de Samuel 2026-12-16) — REGLA PRIORITARIA, MANDA SOBRE TODO LO DEMÁS PARA LINKEDIN
+Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", guías IA, Taller 3D, Datos en campo, gemelo digital, analítica, resumen semanal. Manda sobre las plantillas, ejemplos y textos de tareas anteriores que traen emojis.
+- CERO emojis, íconos o símbolos decorativos: ni caritas, ni 📌 🤖 ⚙️, ni viñetas ▪️, ni números 1️⃣, ni flechas → ni ✅. Solo letras, números, signos de puntuación y unidades.
+- Que suene a Samuel hablándole a un colega: frases completas, cortas y largas mezcladas, conectores normales ("por eso", "ahora", "eso sí"). Explica con párrafos; máximo una lista corta de líneas simples cuando haya valores para comparar.
+- Evitar lo que suena a plantilla o a IA: abrir siempre con "¿Sabías que…?", puntos suspensivos de suspenso, MAYÚSCULAS para enfatizar, "Prompt para tu IA:", "Guárdala para el taller y sigue la página…" repetido en cada publicación, frases tipo "no es X, es Y" en cadena.
+- Se mantiene: gancho en la línea 1, serie y número en la línea 3 (con dos puntos, sin "·"), datos verificados, prompt integrado en una frase ("pídele a tu IA: …"), UNA pregunta final natural y 3-5 hashtags. 900-1.500 caracteres.
+- Humanizar NO es inventar: nunca agregar anécdotas, experiencias ni opiniones que Samuel no haya dado. Tono profesional y técnico.
+- Ejemplos de referencia: linkedin/cola/ficha22/texto.md, ficha18, taller3d_6, gemelo_1 (toda la COLA y el BANCO quedaron reescritos así el 2026-12-16).
+- Antes de enviar el correo, revisa el texto y borra cualquier emoji.

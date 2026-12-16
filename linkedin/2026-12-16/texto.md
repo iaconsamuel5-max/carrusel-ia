@@ -1,24 +1,20 @@
-¿Sabías que un analizador de vibraciones puede decirte si el daño está en la pista exterior o en la interior del rodamiento… antes de desarmar la máquina? ⚙️
+Un analizador de vibraciones puede decirte si el daño del rodamiento está en la pista exterior o en la interior, antes de desarmar la máquina.
 
-Ficha de campo #27 · ¿Dónde falla el rodamiento?
+Ficha de campo #27: ¿Dónde falla el rodamiento?
 
-Cada defecto golpea a una frecuencia que sale de la geometría del rodamiento:
-▪️ BPFO (pista exterior) = (n/2) · fr · (1 − d/D · cos α)
-▪️ BPFI (pista interior) = (n/2) · fr · (1 + d/D · cos α)
+Cada defecto golpea a su propio ritmo, y ese ritmo sale de la geometría del rodamiento. Un 6205, de 9 bolas, girando a 1.800 rpm (30 Hz), da esto:
 
-Ejemplo con un 6205 (9 bolas) a 1.800 rpm (fr = 30 Hz):
-▪️ BPFO = 3,585 × fr = 107,6 Hz
-▪️ BPFI = 5,415 × fr = 162,5 Hz
-Ninguna coincide con 1×, 2× o 3× del giro: por eso se distinguen del desbalance o la desalineación. Daño en la pista interior suele mostrar bandas laterales separadas a la velocidad de giro.
+Pista exterior (BPFO): 107,6 Hz.
+Pista interior (BPFI): 162,5 Hz.
 
-Pero el espectro dice DÓNDE. Al desmontar, el aspecto dice el modo de falla (ISO 15243: fatiga, desgaste, corrosión, erosión eléctrica, deformación plástica y fractura), y el análisis de causa raíz dice POR QUÉ.
+Ninguna de las dos cae en 1, 2 o 3 veces el giro, y por eso no se confunden con un desbalance o una desalineación. Si el daño está en la pista interior, además es común ver bandas laterales separadas a la velocidad de giro.
 
-Conserva y fotografía el rodamiento dañado: cambiarlo una y otra vez no es mantenimiento; eliminar la causa sí lo es.
+Ahora, el espectro solo te dice dónde. El cómo lo cuenta el rodamiento cuando lo desmontas: la ISO 15243 clasifica el daño en fatiga, desgaste, corrosión, erosión eléctrica, deformación plástica o fractura. Y el porqué hay que buscarlo con un análisis de causa raíz.
 
-🤖 Prompt para tu IA: "Tengo un rodamiento [referencia] a [rpm]. Calcula BPFO, BPFI, BSF y FTF y qué patrón del espectro indica daño en cada parte."
+Por eso, no botes el rodamiento dañado. Guárdalo y tómale fotos. Si lo cambias una y otra vez sin quitar la causa, va a volver a fallar.
 
-Guárdala para el taller 📌 y sigue la página IA con Samuel para la próxima ficha.
+Para hacerlo con el tuyo, pídele a tu IA: "Tengo un rodamiento [referencia] a [rpm]. Calcula BPFO, BPFI, BSF y FTF, y dime qué patrón del espectro indica daño en cada parte". Después compara el resultado con los datos del fabricante.
 
-¿Cuál de los 6 modos de falla encuentran con más frecuencia en su planta?
+¿Cuál de esos seis modos de falla ven más en su planta?
 
 #Rodamientos #AnálisisDeVibraciones #MantenimientoPredictivo #Confiabilidad #IAconSamuel

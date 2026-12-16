@@ -1,22 +1,21 @@
-¿Sabías que en una torre de enfriamiento la evaporación no se puede evitar… pero la purga sí se puede bajar a la cuarta parte? 💧
+En una torre de enfriamiento la evaporación no la puedes evitar. La purga sí la puedes bajar a la cuarta parte.
 
-Ficha de campo #18 · Tu torre bota agua por la purga
+Ficha de campo #18: Tu torre bota agua por la purga
 
-Regla práctica: evaporación ≈ 0,00153 × caudal × rango (°C). Con 500 m³/h y 5,5 °C de rango se evaporan unos 4,2 m³/h.
+Empecemos por lo que se evapora. La regla práctica es multiplicar 0,00153 por el caudal y por el rango en °C. Una torre de 500 m³/h con 5,5 °C de rango evapora unos 4,2 m³/h.
 
-La purga depende de los ciclos de concentración: purga = evaporación ÷ (ciclos − 1).
-▪️ 2 ciclos: purga 4,21 m³/h, reposición 8,41 m³/h.
-▪️ 3 ciclos: purga 2,10 m³/h, reposición 6,31 m³/h.
-▪️ 5 ciclos: purga 1,05 m³/h, reposición 5,26 m³/h.
+La purga es otra historia, porque depende de los ciclos de concentración: es la evaporación dividida entre los ciclos menos uno. En esa misma torre:
 
-Pasar de 2 a 5 ciclos ahorra ≈ 3,15 m³/h: unos 25.200 m³ al año con 8.000 horas de operación.
+Con 2 ciclos se purgan 4,21 m³/h.
+Con 3 ciclos, 2,10 m³/h.
+Con 5 ciclos, 1,05 m³/h.
 
-Los ciclos se miden fácil: conductividad del agua de la torre ÷ conductividad del agua de reposición. Pero ojo: el límite lo pone la química del agua; sin buen tratamiento llegan la incrustación y la corrosión.
+Pasar de 2 a 5 ciclos ahorra cerca de 3,15 m³/h. En 8.000 horas de operación son unos 25.200 m³ de agua al año.
 
-🤖 Prompt para tu IA: "Mi torre circula [m³/h] con un rango de [°C] y opera a [ciclos]. Calcula evaporación, purga y reposición, y cuánta agua ahorro al año si subo a [ciclos]."
+Saber en cuántos ciclos estás es fácil: divide la conductividad del agua de la torre entre la del agua de reposición. Eso sí, no se trata de subirlos a ciegas. El límite lo pone la química del agua, y sin un buen tratamiento llegan la incrustación y la corrosión.
 
-Guárdala para el taller 📌 y sigue la página IA con Samuel para la próxima ficha.
+Para hacer la cuenta con tu torre, pídele a tu IA: "Mi torre circula [m³/h] con un rango de [°C] y opera a [ciclos]. Calcula evaporación, purga y reposición, y cuánta agua ahorro al año si subo a [ciclos]".
 
-¿A cuántos ciclos operan las torres que tú mantienes?
+¿A cuántos ciclos operan las torres que ustedes mantienen?
 
 #TorresDeEnfriamiento #HVAC #TratamientoDeAgua #Eficiencia #IAconSamuel
