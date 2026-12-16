@@ -1,0 +1,13 @@
+TÍTULO:
+Rodamiento dañado: cómo saber qué pista falla sin desarmar
+
+DESCRIPCIÓN:
+El analizador de vibraciones muestra si el daño está en la pista exterior (BPFO) o en la interior (BPFI) del rodamiento antes de desarmar la máquina.
+Ejemplo con un 6205 a 1.800 rpm: BPFO = 107,6 Hz y BPFI = 162,5 Hz.
+Al desmontar, la ISO 15243 ayuda a clasificar el modo de falla y a buscar la causa.
+Ficha de campo #27 · IA con Samuel (valores de vibración de ejemplo)
+Suscríbete: mantenimiento explicado en 3D
+#Shorts #Rodamientos #Vibraciones #Mantenimiento #IAconSamuel
+
+ETIQUETAS:
+rodamiento dañado, falla de rodamiento, análisis de vibraciones, BPFO, BPFI, rodamiento 6205, ISO 15243, mantenimiento predictivo, motor eléctrico, bomba centrífuga, IA con Samuel
