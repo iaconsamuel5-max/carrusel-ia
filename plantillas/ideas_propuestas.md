@@ -260,7 +260,7 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - Por qué la enviarían: en plena época de regalos, se lo mandan al novio o al esposo ("lo que importa son los detalles") o lo comparten con "yo soy ella".
    - En pantalla: "Mándaselo a quien te dio tu primera boleta 💛".
 
-## MAÑANA (Te lo mando así)
+## 2026-12-15 (Te lo mando así)
 (Para el martes 2026-12-15. Propuesta enviada el 14-dic por la noche. Martes → REEL CORTO DE FRASE (6 s, 1080×1920, zona segura 1080×1350, 30 fps, música 'romantic' o suave + ancla suave). Frase entra a los 0,8-2,5 s, remate a más tardar en el segundo 3, luego quieto con un detalle vivo y "Mándaselo a … 💛" dentro del video; loop limpio. Primer reel corto de frase: la frase anterior fue imagen estilo 3 (página de libro, 10-dic), así que ninguna opción usa el estilo 3. Rotación de temas (decisión 13-dic): arranca en pareja/unión. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite ni se parece a nada del registro (torta partida, vela que se apaga, "Ella no es perfecta", "me basta con saber que me piensas", "Atte: tu yo del futuro", "Atte: la alarma de las 5 a. m.", "quién se quedó en los malos", aretes) ni a propuestas anteriores.)
 1. ★ **La misma mesa** (reel corto, estilo 4: ilustración romántica · pareja/unión) — "Lo bonito no es que nunca discutamos… es que siempre *volvemos* a sentarnos en la misma mesa."
    - Qué se mueve en 6 s: 0-0,8 s la pareja aparece de noche en una mesita junto a la ventana, cada uno mirando para un lado con los brazos cruzados; 0,8-2,5 s entra la frase en Fraunces blanco; a los 2,7 s ella le acerca un tinto, él lo recibe, se miran y "volvemos" se pinta en rojo; el vapor de las dos tazas se junta en un corazón; después solo titilan las luces de la ventana y sigue saliendo el vapor.
@@ -272,3 +272,20 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - Qué se mueve en 6 s: 0-0,8 s un muñequito de líneas sentado con un pocillo, cara cansada, parpadea; 0,8-2,5 s la frase en Caveat se escribe sola; a los 2,8 s el muñequito se echa una cobijita encima, se da una palmadita en la cabeza y le sale un corazoncito que sube; "paciencia" queda en color; luego solo sale vapor del pocillo.
    - A quién se la mandarían: "Mándaselo a esa amiga que es muy dura consigo misma 💛".
 
+## 2026-12-16 (Te lo mando así)
+(MAÑANA = miércoles 2026-12-16. Propuesta enviada el 15-dic por la noche. Tipo: REEL de SUPERACIÓN / MOTIVACIÓN con personajes. Primer día de "PRUEBA DE CRECIMIENTO": formato obligatorio con plantillas/frases/serie.py — frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. "Cosas de mi mamá #1" ya está lista, pero es para el JUEVES 17-dic, no para este día. No repite el registro (alarma de las 5 a. m., hueco de la loma, aretes, grupo de la novena) ni propuestas anteriores (tres empanadas, el de las canas en clase).)
+1. ★ **La guitarra de la novena** (reel, superación con humor: constancia) — "Desafinó cien días. En la *novena*, todos le pidieron otra."
+   - Portada: "Cien días *desafinando*".
+   - Mini historia: ÉL toca guitarra en la sala y salen notas torcidas desde el cuadro 0; el contador corre "Día 1 → Día 100" mientras el perro se tapa las orejas y a la mamá se le tuerce el cuadro de la pared. Sorpresa (2,8 s): el contador frena en 100, las notas se enderezan y se vuelven doradas, se prende el pesebre y aparece la familia con maracas y panderetas gritando "¡Otra!"; el perro mueve la cola al ritmo.
+   - Por qué la enviarían: todos conocen a alguien que está aprendiendo algo y todavía le sale mal; anima sin sermón y cae el primer día de la novena.
+   - En pantalla: "Envíaselo a quien está aprendiendo algo 🎸". Pregunta para el texto: "¿Qué estás aprendiendo tú? Dilo en una palabra".
+2. **La llamada 31** (reel, superación: conseguir empleo) — "Treinta veces le dijeron 'lo llamamos'. A la 31, *llamaron*."
+   - Portada: "A la 31, *llamaron*".
+   - Mini historia: ELLA con su carpeta entra y sale de una puerta a toda velocidad; el contador "Entrevistas" sube 1 → 30 y los papelitos "lo llamamos" se le van pegando encima. Sorpresa (2,8 s): suena el teléfono, los papelitos salen volando y queda ella con los ojos grandes y un carné que dice "¡Empieza el lunes!".
+   - Por qué la enviarían: casi todos tienen un familiar o amigo buscando trabajo; es una forma bonita de decirle "no pares".
+   - En pantalla: "Envíaselo a quien está buscando trabajo 💪". Pregunta para el texto: "¿Cuántas entrevistas hiciste antes del sí? Dime el número".
+3. **El calendario** (reel, superación: cierre de año) — "El año no salió como querías. *Tú* sí saliste."
+   - Portada: "*Tú* sí saliste".
+   - Mini historia: ELLA camina dentro de un calendario gigante; las hojas pasan ENE → DIC y cada mes le trae algo: lluvia, una llanta pinchada, una cuenta por pagar; se despeina, pero sigue. Sorpresa (2,8 s): rompe de un salto la hoja de DICIEMBRE y sale al otro lado, despeinada y sonriendo, con sol y confeti; detrás se asoma una hoja en blanco que dice "ENE".
+   - Por qué la enviarían: a mitad de diciembre la gente hace balance; se lo mandan a quien tuvo un año duro, con "mira, saliste".
+   - En pantalla: "Envíaselo a quien tuvo un año difícil 💛". Pregunta para el texto: "¿Cuál fue tu mes más duro?".
