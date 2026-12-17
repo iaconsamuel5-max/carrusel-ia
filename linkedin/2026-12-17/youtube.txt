@@ -1,0 +1,13 @@
+TÍTULO:
+Torre de enfriamiento: cómo gastar menos agua en la purga
+
+DESCRIPCIÓN:
+Si la torre de enfriamiento trabaja con pocos ciclos de concentración, bota agua de más por la purga.
+Ejemplo de 500 m³/h con 5,5 °C de rango: con 2 ciclos se purgan 4,21 m³/h y con 5 ciclos, 1,05 m³/h.
+Los ciclos se calculan dividiendo la conductividad del agua de la torre entre la del agua de reposición. El límite lo pone la química del agua.
+Ficha de campo #18 · IA con Samuel (valores de ejemplo)
+Suscríbete: mantenimiento explicado en 3D
+#Shorts #TorreDeEnfriamiento #HVAC #Mantenimiento #IAconSamuel
+
+ETIQUETAS:
+torre de enfriamiento, purga torre de enfriamiento, ciclos de concentración, conductividad del agua, conductímetro, ahorro de agua, tratamiento de agua, incrustación, HVAC industrial, mantenimiento, IA con Samuel
