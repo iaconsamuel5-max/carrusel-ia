@@ -490,4 +490,6 @@ Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", gu
 - Otras piezas en PDF o HTML (resumen semanal, índice "Empieza aquí"): sello.svg de 90-110 px en la portada y de unos 44 px en el pie de cada página, junto al nombre. En las guías, la frase "De la llave al dato" en la portada o en la última página.
 - Las piezas de la COLA, el BANCO y FASE2 quedaron con el sello el 2026-12-16, menos el PDF de la guía práctica de agente en Copilot (ponérselo el día que se use).
 - Las fichas conservan su estilo de cuaderno (Bitácora). En los textos que se pegan en LinkedIn no hace falta repetir la frase de marca en cada publicación.
+- PLAZO: Samuel decidió usar esta marca sin cambios durante un año, hasta diciembre de 2027; entonces se evalúa. No proponer otro logo, color ni frase antes.
+- Titular del perfil elegido por Samuel: empieza con "Especialista en Ciencia de Datos y Analítica | Ingeniero Electrónico". En firmas de piezas nuevas con espacio, usar ese orden.
 - No aplica a "Te lo mando así".
