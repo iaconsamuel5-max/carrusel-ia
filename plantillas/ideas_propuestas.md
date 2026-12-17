@@ -289,3 +289,21 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - Mini historia: ELLA camina dentro de un calendario gigante; las hojas pasan ENE → DIC y cada mes le trae algo: lluvia, una llanta pinchada, una cuenta por pagar; se despeina, pero sigue. Sorpresa (2,8 s): rompe de un salto la hoja de DICIEMBRE y sale al otro lado, despeinada y sonriendo, con sol y confeti; detrás se asoma una hoja en blanco que dice "ENE".
    - Por qué la enviarían: a mitad de diciembre la gente hace balance; se lo mandan a quien tuvo un año duro, con "mira, saliste".
    - En pantalla: "Envíaselo a quien tuvo un año difícil 💛". Pregunta para el texto: "¿Cuál fue tu mes más duro?".
+
+## 2026-12-17 (Te lo mando así)
+(MAÑANA = jueves 2026-12-17. Propuesta enviada el 16-dic por la noche. Tipo: REEL de HUMOR, serie "COSAS DE MI MAMÁ #1" (en el registro todavía no hay ninguna publicada). La opción 1 ★ YA ESTÁ HECHA en plantillas/frases/listos/serie_mama_01/: si se usa, copiar reel.mp4, portada.jpg y escena.jpg a 2026-12-17/telomando/ y crear solo historia_pregunta.jpg y threads.jpg. Si Samuel elige la 2 o la 3, esa sale como #1 con plantillas/frases/serie.py (formato de "PRUEBA DE CRECIMIENTO") y la ya hecha queda para otro día, cambiándole el número en el video y en la portada. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★.)
+1. ★ **La visita que "ya se va"** (reel, humor · YA ESTÁ LISTA) — "'Ya nos vamos', dijo la visita. *Hace dos horas.*"
+   - Portada: "Ya nos *vamos*".
+   - Mini historia: la TÍA se despide en la puerta y sigue conversando; el reloj corre de 8:00 a 10:00, sube la luna y el HIJO se queda dormido. Sorpresa (2,85 s): la MAMÁ pregunta "¿Otro tintico?" y la tía se devuelve.
+   - Por qué la enviarían: en casi todas las familias hay alguien que se despide y no se va.
+   - En pantalla: "Envíaselo a tu mamá (ella sabe) 😂". Pregunta para el texto: "¿Cuánto duró la despedida más larga en tu casa?".
+2. **El control perdido** (reel, humor) — "Lo busqué media hora. Mi mamá lo encontró *en tres segundos.*"
+   - Portada: "¿Buscaste *bien*?".
+   - Mini historia: el HIJO busca el control del televisor y vuelan cojines, medias y hasta el perro; el reloj corre de 0:00 a 30:00. A los 2 s entra la MAMÁ y arranca otro contador: 1, 2, 3. Sorpresa (3 s): sin mirar, mete la mano detrás del único cojín que él no movió y saca el control, brillando como un trofeo.
+   - Por qué la enviarían: a todos nos ha pasado con la mamá; se la mandan a ella o al hermano que nunca encuentra nada.
+   - En pantalla: "Envíaselo al que nunca encuentra nada 😂". Pregunta para el texto: "¿Qué es lo que más se pierde en tu casa?".
+3. **La natilla que volvió** (reel, humor de temporada) — "Mi mamá repartió natilla a los vecinos. *Volvieron ocho natillas.*"
+   - Portada: "Volvieron *ocho* natillas".
+   - Mini historia: la MAMÁ sale con un platico de natilla y vuelve con las manos vacías, feliz. Suena el timbre una y otra vez: cada vecino trae la suya, y el contador "Natillas" sube de 0 a 8 mientras la torre de platos crece. Sorpresa (2,9 s): el HIJO abre la nevera, está llena de natilla, y la mamá le dice "Pues desayunamos natilla".
+   - Por qué la enviarían: es diciembre puro; se la mandan a la vecina o al grupo de la familia.
+   - En pantalla: "Envíaselo al grupo de la familia 🎄". Pregunta para el texto: "¿Cuántas natillas hay hoy en tu nevera?".
