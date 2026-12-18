@@ -493,3 +493,9 @@ Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", gu
 - PLAZO: Samuel decidió usar esta marca sin cambios durante un año, hasta diciembre de 2027; entonces se evalúa. No proponer otro logo, color ni frase antes.
 - Titular del perfil elegido por Samuel: empieza con "Especialista en Ciencia de Datos y Analítica | Ingeniero Electrónico". En firmas de piezas nuevas con espacio, usar ese orden.
 - No aplica a "Te lo mando así".
+
+## LINKEDIN: COMENTARIO INICIAL EN CADA CORREO (pedido de Samuel 2026-12-18) — REGLA PRIORITARIA
+- Todo correo diario de LinkedIn trae, justo debajo del texto del perfil, la sección "COMENTARIO INICIAL (pégalo en tu publicación apenas salga y fíjalo: tres puntos del comentario → Fijar)".
+- El comentario suma valor y no repite el post: pasos prácticos para aplicarlo en campo (3-4 puntos numerados), la norma o el criterio de referencia si aplica (verificado), un prompt listo para usar y una pregunta técnica para expertos.
+- Sin emojis, tono profesional y técnico, redacción humana, 500-1.000 caracteres. Sin hashtags ni enlaces. Valores no normativos marcados como "ejemplo".
+- Guárdalo también en linkedin/AAAA-MM-DD/comentario.md.
