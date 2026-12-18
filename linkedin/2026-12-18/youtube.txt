@@ -1,0 +1,12 @@
+TÍTULO:
+Bomba centrífuga: el gemelo digital ve la falla del rodamiento
+
+DESCRIPCIÓN:
+Un gemelo digital es una copia virtual de un equipo real, conectada a sus sensores de vibración, temperatura y presión.
+La vibración del rodamiento sube aunque por fuera la bomba se vea normal. Con el historial, el modelo proyecta cuándo cruzará el límite de alarma y el cambio se simula antes de tocar el equipo.
+Gemelo digital #1 · IA con Samuel (valores de ejemplo)
+Suscríbete: mantenimiento explicado en 3D
+#Shorts #GemeloDigital #MantenimientoPredictivo #Bombas #IAconSamuel
+
+ETIQUETAS:
+gemelo digital, digital twin, bomba centrífuga, mantenimiento predictivo, vibración de rodamientos, falla de rodamiento, monitoreo de condición, industria 4.0, inteligencia artificial mantenimiento, IA con Samuel
