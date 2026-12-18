@@ -307,3 +307,22 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - Mini historia: la MAMÁ sale con un platico de natilla y vuelve con las manos vacías, feliz. Suena el timbre una y otra vez: cada vecino trae la suya, y el contador "Natillas" sube de 0 a 8 mientras la torre de platos crece. Sorpresa (2,9 s): el HIJO abre la nevera, está llena de natilla, y la mamá le dice "Pues desayunamos natilla".
    - Por qué la enviarían: es diciembre puro; se la mandan a la vecina o al grupo de la familia.
    - En pantalla: "Envíaselo al grupo de la familia 🎄". Pregunta para el texto: "¿Cuántas natillas hay hoy en tu nevera?".
+
+## 2026-12-18 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(MAÑANA = viernes 2026-12-18. Propuesta enviada el 17-dic por la noche. Tipo: REEL de PAREJA, ELLAS o ELLOS (calendario de "PRUEBA DE CRECIMIENTO"). Rotación: ellas (14-dic) → pareja (15-dic, reel corto) → ahora toca ELLOS (último: 4-dic), por eso la ★ es de ellos; la 3 es de pareja por si Samuel prefiere. Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. No hay pieza lista en plantillas/frases/listos/ para este día (serie_mama_01 ya se publicó el 17-dic). Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite el registro (billete "para el bus", tubo que gotea, torta partida, vela, la misma mesa, aretes) ni propuestas anteriores.)
+1. ★ **¿Ya llegaste?** (reel, ellos · ternura con humor) — "Él no dice 'te extraño'. Pregunta si llegaste bien… *cada diez minutos*."
+   - Portada: "¿Ya *llegaste*?".
+   - Mini historia: ÉL en el sofá con el celular desde el cuadro 0; el reloj corre de 9:00 a 10:30 p. m. y el contador "¿Ya llegaste?" sube 1 → 9 mientras él camina de un lado a otro y se muerde las uñas. Sorpresa (2,8 s): llega la respuesta "Llegué hace una hora 🙈 💛"; él se derrite en el sofá del alivio y se duerme al instante con el celular en el pecho.
+   - Por qué la enviarían: todos tienen ese novio, papá o hermano que no dice cosas bonitas pero no descansa hasta saber que llegaste; se lo mandan a él con "eres tú".
+   - En pantalla: "Envíaselo a quien te pregunta si llegaste 💛". Pregunta para el texto: "¿Cuántas veces te preguntan si llegaste? Dime el número".
+2. **El árbol sin instrucciones** (reel, ellos · humor de temporada) — "'Yo lo armo sin instrucciones', dijo. *Sobraron siete ramas.*"
+   - Portada: "Sobraron *siete* ramas".
+   - Mini historia: ÉL tira el instructivo por encima del hombro y arma el árbol de Navidad; el reloj corre de 7:00 a 11:00 p. m. y el árbol sube torcido entre cajas. Sorpresa (2,8 s): lo prende, queda brillando (un poco ladeado) y el contador "Ramas que sobraron" salta a 7; él las abraza y dice "son de repuesto".
+   - Por qué la enviarían: en todas las casas hay uno que nunca lee las instrucciones; cae justo en la semana de armar el árbol. Humor con cariño, sin pelea entre hombres y mujeres.
+   - En pantalla: "Envíaselo al que nunca lee las instrucciones 🎄". Pregunta para el texto: "¿Cuántas piezas sobraron la última vez en tu casa?".
+3. **Pajita en boca** (reel, pareja · humor de novena) — "Nueve días de 'pajita en boca'. Perdió porque *ella le sonrió*."
+   - Portada: "Pajita en *boca*".
+   - Mini historia: LA PAREJA en la novena, cada uno con una pajita en la boca, vigilándose de reojo; el contador "Novena: día 1 → 9" avanza y se van prendiendo velitas. Sorpresa (2,8 s): ella le sonríe, él se queda embobado, abre la boca, se le cae la pajita y ella grita "¡Pajita en boca! Me debes el regalo"; él se ríe y le sale un corazón.
+   - Por qué la enviarían: el aguinaldo es puro diciembre colombiano; se lo mandan a la pareja con quien están jugando (o al que siempre pierde).
+   - En pantalla: "Envíaselo a quien te ganó un aguinaldo 💛". Pregunta para el texto: "¿Qué aguinaldo juegas este año? Dilo en una palabra".
