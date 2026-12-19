@@ -1,3 +1,4 @@
+ESTILOS DE MARCA (Samuel 2026-12-19): fichas en COLA/BANCO #15 #19 #20 #21 #23 #24 #25 (estilo A) y #26 (estilo B) rehechas con fichalib2; analitica_1 en estilo Marca; Taller 3D #4-#6 con sonido ancla. Publicar como están. Ver ESTILOS VISUALES DE LA MARCA en plantillas/ideas_contenido.md.
 # Registro de LinkedIn
 
 REGLA PRIORITARIA (Samuel 2026-12-16): los textos de LinkedIn van SIN emojis ni símbolos decorativos y con redacción humana. Ver la última sección LINKEDIN de plantillas/ideas_contenido.md ("TEXTOS HUMANOS Y SIN EMOJIS"); manda sobre cualquier plantilla.

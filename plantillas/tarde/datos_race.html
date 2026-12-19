@@ -13,7 +13,8 @@ h1{position:absolute;top:100px;left:70px;right:70px;font:900 60px/1.08 Inter}
 .val{position:absolute;left:100%;margin-left:14px;top:9px;font:900 30px Inter;white-space:nowrap}
 .co .bar{background:#F28C28}.co .nm{color:#F7B267}
 .src{position:absolute;bottom:50px;left:70px;right:70px;font:400 22px/1.4 Inter;color:#8FA3B8}
-</style></head><body>
+</style><style>body{background:radial-gradient(ellipse 900px 700px at 50% 32%,rgba(0,168,232,.22),rgba(0,0,0,0) 70%),linear-gradient(170deg,#0B1626 0,#04070D 70%)!important;transform-origin:50% 30%}
+#fx{position:absolute;left:0;top:0;pointer-events:none;z-index:50}</style></head><body>
 <div class="k">DATOS QUE CUENTAN · AMÉRICA LATINA</div>
 <h1>Las 10 economías más grandes de América Latina</h1>
 <div class="sub">PIB en miles de millones de dólares (US$ corrientes)</div>
@@ -32,4 +33,9 @@ window.draw=function(t){ // t en años fraccionarios desde 2005
    r.querySelector('.bar').style.width=(o.v/mx*MAXW)+'px';r.querySelector('.val').textContent=fmt(o.v)});
  const Y=2005+Math.round(t);yr.innerHTML=Y==2026?'2026<small style="font-size:40px;display:block;text-align:right">estimación FMI</small>':Y;
 }
+</script><canvas id="fx" width="1080" height="1350"></canvas><script>
+/* Estilo C (corporativo cinematografico) de la marca, 2026-12-19: foco de luz, particulas, barrido inicial y acercamiento lento */
+(function(){const fx=document.getElementById('fx').getContext('2d');const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};const D0=window.draw;
+window.draw=function(t,...r){D0(t,...r);const T=window.FX_T!==undefined?window.FX_T:t;document.body.style.transform='scale('+(1+.03*Math.min(1,T/15))+')';fx.clearRect(0,0,1080,1350);
+ for(let i=0;i<70;i++){const y=(R(i+9)*1350-T*22*(1+R(i)));fx.globalAlpha=.35*R(i+2);fx.fillStyle='#BFE9FF';fx.beginPath();fx.arc(R(i)*1080,((y%1350)+1350)%1350,1+1.6*R(i+5),0,7);fx.fill()}fx.globalAlpha=1}})();
 </script></body></html>

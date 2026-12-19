@@ -15,7 +15,8 @@ h1{position:absolute;top:100px;left:70px;right:70px;font:900 60px/1.08 Inter}
 #end div{display:inline-block;background:rgba(255,255,255,.1);border:2px solid rgba(182,156,255,.6);border-radius:18px;padding:14px 22px;margin:0 12px 12px 0;font:800 30px Inter}
 #end b{color:#FFD84D}
 .src{position:absolute;bottom:46px;left:70px;right:70px;font:400 21px/1.4 Inter;color:#9A93BF}
-</style></head><body>
+</style><style>body{background:radial-gradient(ellipse 900px 700px at 50% 32%,rgba(0,168,232,.22),rgba(0,0,0,0) 70%),linear-gradient(170deg,#0B1626 0,#04070D 70%)!important;transform-origin:50% 30%}
+#fx{position:absolute;left:0;top:0;pointer-events:none;z-index:50}</style></head><body>
 <div class="k">DATOS QUE CUENTAN · INTELIGENCIA ARTIFICIAL</div>
 <h1>¿Qué IA está ganando terreno?</h1>
 <div class="sub">Participación en las visitas web a los chatbots de IA en el mundo (%)</div>
@@ -40,4 +41,9 @@ window.draw=function(t,e){const i=Math.min(Math.floor(t),2),f=Math.min(t-i,1);co
  vals.forEach((o,k)=>{const r=rows[o.n];const tg=k*88;if(P[o.n]===undefined)P[o.n]=tg;P[o.n]+=(tg-P[o.n])*0.3;r.style.top=P[o.n]+'px';r.style.zIndex=100-k;
   r.querySelector('.bar').style.width=(o.v/80*560)+'px';r.querySelector('.val').textContent=fmt(o.v)});
  yr.textContent=L[Math.round(t)];end.style.opacity=e||0;}
+</script><canvas id="fx" width="1080" height="1350"></canvas><script>
+/* Estilo C (corporativo cinematografico) de la marca, 2026-12-19: foco de luz, particulas, barrido inicial y acercamiento lento */
+(function(){const fx=document.getElementById('fx').getContext('2d');const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};const D0=window.draw;
+window.draw=function(t,...r){D0(t,...r);const T=window.FX_T!==undefined?window.FX_T:t;document.body.style.transform='scale('+(1+.03*Math.min(1,T/15))+')';fx.clearRect(0,0,1080,1350);
+ for(let i=0;i<70;i++){const y=(R(i+9)*1350-T*22*(1+R(i)));fx.globalAlpha=.35*R(i+2);fx.fillStyle='#BFE9FF';fx.beginPath();fx.arc(R(i)*1080,((y%1350)+1350)%1350,1+1.6*R(i+5),0,7);fx.fill()}fx.globalAlpha=1}})();
 </script></body></html>

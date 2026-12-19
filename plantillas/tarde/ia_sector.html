@@ -14,7 +14,12 @@ h1{font:900 54px/1.06 Inter;margin:12px 0 8px}h1 span{color:#F28C28}
 .p{margin-top:8px;background:#EEF6FB;border-radius:12px;padding:9px 12px;font:600 19px/1.3 Inter;color:#0F1B2D}
 .w{margin-top:16px;background:#FFF4E5;border-left:10px solid #F28C28;border-radius:14px;padding:14px 20px;font:600 22px/1.35 Inter}
 .f{position:absolute;bottom:30px;left:56px;right:56px;display:flex;justify-content:space-between;font:700 19px Inter;color:#7A8899}
-</style></head><body>
+</style><style>html{background:#EEF4FA}body{background:transparent!important}.c{background:rgba(255,255,255,.72)!important;backdrop-filter:blur(14px);}
+h1 span,h1 b{color:#00A8E8!important}#nb{position:absolute;left:0;top:0;z-index:-1}</style></head><body><canvas id="nb" width="1080" height="1350"></canvas><script>
+(function(){const g=document.getElementById('nb').getContext('2d');[[160,260,420,'#00A8E8'],[960,820,460,'#2F7BF5'],[260,1240,380,'#F2A33A']].forEach(([X,Y,r,c])=>{const q=g.createRadialGradient(X,Y,0,X,Y,r);q.addColorStop(0,c+'40');q.addColorStop(1,c+'00');g.fillStyle=q;g.fillRect(0,0,1080,1350)});
+const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};const N=[];for(let i=0;i<30;i++)N.push([R(i*3)*1080,R(i*3+1)*1350]);g.strokeStyle='#00A8E8';
+N.forEach((a,i)=>N.forEach((b,j)=>{if(j<=i)return;const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<230){g.globalAlpha=.2*(1-d/230);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}));g.globalAlpha=.35;g.fillStyle='#00A8E8';N.forEach(a=>{g.beginPath();g.arc(a[0],a[1],3,0,7);g.fill()})})();
+</script>
 <div class="k">IA POR SECTOR · #1</div>
 <h1>Qué IA usar en una <span>planta de alimentos</span></h1>
 <div class="sub">Una herramienta para cada área y la instrucción para empezar hoy.</div>

@@ -86,6 +86,8 @@ async def _render(num, out, html, static, still, D=18.0, FPS=30):
         pg = await b.new_page(viewport={"width": 1080, "height": 1440})
         await pg.goto("file://" + hp)
         await pg.evaluate("Promise.all(['700 20px Raj','500 20px Raj','600 20px Raj','500 20px Mono','700 20px Mono','700 20px Inter','500 20px Inter','600 20px Inter','400 20px Kalam','700 20px Kalam','400 20px Marker'].map(f=>document.fonts.load(f)))"); await pg.wait_for_timeout(500)
+        await pg.evaluate("""(()=>{const sel=['.card p','table','.lec','.prm p','.sub'];for(let k=0;k<10;k++){const b=document.getElementById('tprm').getBoundingClientRect().bottom;if(b<=1325)break;
+          sel.forEach(q=>document.querySelectorAll(q).forEach(e=>{const f=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(f-1)+'px'}))}})()""")
         if static is not None:
             for s in static:
                 await pg.evaluate(f"draw({s})"); await pg.screenshot(path=f"{out}/frame_{s}.jpg", type="jpeg", quality=90)
@@ -99,6 +101,9 @@ async def _render(num, out, html, static, still, D=18.0, FPS=30):
     music.write(out+"/m.wav", music.mix(D, os.environ.get("MUSIC") or music.style_for(int(num)), sfx=anchor(D)))
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",tmp,"-i",out+"/m.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",out+"/video_linkedin.mp4"], check=True)
     for f in (tmp, out+"/m.wav"): os.remove(f)
+    flag = out + "/con_logo.txt"
+    if os.path.exists(flag): os.remove(flag)
+    if os.path.exists(hp): os.remove(hp)
     subprocess.run([sys.executable, "/home/claude/carrusel-ia/plantillas/marca/poner_logo.py", out], check=True)
 
 def rehacer(py_path, estilo, out):

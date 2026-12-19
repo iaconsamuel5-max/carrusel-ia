@@ -16,7 +16,9 @@ h1{position:absolute;top:94px;left:64px;right:64px;font:900 58px/1.08 Inter}
 #note{position:absolute;left:64px;right:64px;top:1142px;font:700 27px/1.35 Inter;color:#E6F3F0;opacity:0}
 #note b{color:#FFD84D}
 .src{position:absolute;bottom:32px;left:64px;right:64px;font:400 19px/1.35 Inter;color:#7FA39C}
-</style></head><body>
+</style><style>body{background:radial-gradient(ellipse 900px 700px at 50% 32%,rgba(0,168,232,.22),rgba(0,0,0,0) 70%),linear-gradient(170deg,#0B1626 0,#04070D 70%)!important;transform-origin:50% 30%}
+.k{color:#00A8E8!important}.pos{color:#00A8E8!important}.bar{background:linear-gradient(90deg,#0B6FA8,#00A8E8)!important}.sub{color:#9FB2C6!important}.src{color:#7E93AA!important}.gap{color:#5B7186!important}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:5}.cr .bar{background:linear-gradient(90deg,#E07A1F,#F7B267)!important}</style></head><body>
 <div class="k">DATOS QUE CUENTAN · INTELIGENCIA ARTIFICIAL</div>
 <h1>Los países donde más gente usa IA</h1>
 <div class="sub">Personas en edad de trabajar que usan IA, segundo trimestre de 2026 (%)</div>
@@ -34,4 +36,9 @@ window.draw=function(t){ // t en segundos
   r.style.opacity=e;r.style.transform=`translateX(${(1-e)*-40}px)`;
   if(r._v!==undefined){r.querySelector('.bar').style.width=(r._v/73.3*400*e)+'px';r.querySelector('.val').textContent=(r._v*e).toFixed(1).replace('.',',')+' %'}});
  note.style.opacity=Math.max(0,Math.min(1,(t-12)/0.8));}
+</script><canvas id="fx" width="1080" height="1350"></canvas><script>
+(function(){const fx=document.getElementById('fx').getContext('2d');const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};const D0=window.draw;
+window.draw=function(t){D0(t);document.body.style.transform='scale('+(1+.03*Math.min(1,t/15))+')';fx.clearRect(0,0,1080,1350);
+ for(let i=0;i<70;i++){const y=(R(i+9)*1350-t*22*(1+R(i)));fx.globalAlpha=.35*R(i+2);fx.fillStyle='#BFE9FF';fx.beginPath();fx.arc(R(i)*1080,((y%1350)+1350)%1350,1+1.6*R(i+5),0,7);fx.fill()}
+ const fl=Math.max(0,Math.min(1,(t-.2)/.8))*(1-Math.max(0,Math.min(1,(t-1.4)/.8)));if(fl>0){const g=fx.createLinearGradient(0,0,1080,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.5,'rgba(190,235,255,'+.55*fl+')');g.addColorStop(1,'rgba(255,255,255,0)');fx.globalAlpha=1;fx.fillStyle=g;fx.fillRect(0,214,1080,5)}fx.globalAlpha=1}})();
 </script></body></html>

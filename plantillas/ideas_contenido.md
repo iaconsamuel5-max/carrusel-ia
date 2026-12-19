@@ -448,7 +448,7 @@ YouTube (3 suscriptores): 7. El Short = el video del perfil; esta semana faltaro
 
 ## ESTILOS VISUALES DE LA MARCA (aprobados por Samuel 2026-12-19) — MANDA sobre el estilo de las piezas NUEVAS de LinkedIn y YouTube
 Plantillas y muestras: linkedin/muestras/2026-12-19_estilos_ia/ (ficha_combos.html + fvid.py para fichas; estilos.html + vid.py para piezas de IA).
-- FICHAS DE CAMPO nuevas (desde la siguiente que se cree; las que ya están en COLA salen como están):
+- FICHAS DE CAMPO: se hacen con linkedin/cola/fichalib2.py → ficha(..., estilo='A' o 'B') (misma firma que fichalib; ajusta solo las letras si el contenido no cabe). Las fichas en COLA y BANCO (#15, #19, #20, #21, #23, #24, #25 en A; #26 en B) YA fueron rehechas el 19-dic con este estilo: publícalas como están. Para convertir una ficha vieja: fichalib2.rehacer('linkedin/cola/fichaN.py', 'A', 'linkedin/cola/fichaN').
   · Equipos, planta, gas, energía → A "Plano técnico → Realidad + Industrial" (arranca como plano azul con cotas y el equipo se vuelve metal real; paleta ámbar/acero, franja de peligro).
   · Instrumentos, calibración, metrología → B "HUD de ingeniería + Metrología futurista" (enfoque, números que se estabilizan, recuadros flotantes; verde agua/cian).
   · Se conservan: "Ficha de campo #N", instrumento, tabla, gráfica, lección, prompt, datos reales o marcados "de ejemplo", textos sin emojis.
@@ -458,6 +458,7 @@ Plantillas y muestras: linkedin/muestras/2026-12-19_estilos_ia/ (ficha_combos.ht
 - Taller 3D: "Gas fluyendo en 3D" (tubería transparente con flujo) cuando el tema sea de gas.
 - Máximo 2 estilos por pieza; se rotan según el tema. El estilo nunca tapa el dato: contraste alto y texto legible en el celular.
 - NO usar en LinkedIn: táctico/militar ("LOCK", retículas), mecha, cyberpunk, horror, steampunk, bio-tech. Los efectos con la cara de Samuel (holograma, portal, aura, corte épico, cómic, anime) son solo para sus estados de WhatsApp personales.
+- APLICADO 19-dic: analitica_1 ya está en estilo Marca; Taller 3D #4, #5 y #6 ya tienen sonido ancla (con_ancla.txt). Todo video nuevo o re-renderizado que no venga de fichalib2: `python plantillas/marca/sonido_ancla.py <video.mp4>` antes de publicar (incluido el Short de YouTube si se genera desde un video sin ancla). Plantillas de la tarde ya ajustadas (ver plantillas/tarde/LEEME.md).
 - SONIDO ANCLA en todos los videos de LinkedIn/YouTube: al final, 3 notas ascendentes + golpe grave (función anchor() en vid.py/fvid.py), junto con la frase de cierre. Música: corporativa o industrial.
 
 ## DISEÑO DE LAS PIEZAS DE IA (referencias de LinkedIn que mandó Samuel, 2026-12-19) — MANDA para guías IA y extras de IA

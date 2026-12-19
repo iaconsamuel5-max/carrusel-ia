@@ -6,3 +6,8 @@
 - datos_race_ia.html: carrera por fechas no anuales (etiquetas L) con puntos de color en vez de banderas (marcas de IA: sin logos). draw(t, e): t de 0 a N-1 entre mediciones; e = opacidad de los recuadros finales de crecimiento. Ejemplo: participación de tráfico web de chatbots (Similarweb), música 'tech'.
 - datos_ranking_reveal.html: ranking que aparece fila por fila con banderas (un solo año), barras que crecen y nota final. draw(segundos). Ejemplo: difusión de IA por país (AI Index 2026), música 'cinematic'.
 - Música de la tarde (Samuel 2026-12-19 pidió otro fondo para estos videos): 'tech' o 'cinematic' de music.py (NEW), alternadas. Las fichas de la mañana siguen con corporate/industrial.
+
+## ESTILOS DE MARCA (aprobados por Samuel 2026-12-19) — ya aplicados en estas plantillas
+- ia_sector.html, "IA en una imagen", "El futuro del trabajo" y guías PDF → estilo MARCA: fondo claro #EEF4FA con manchas suaves y red neuronal tenue, tarjetas de vidrio, azul #00A8E8 y navy #0F1B2D.
+- datos_race.html, datos_race_ia.html, datos_ranking_reveal.html → estilo C (corporativo cinematográfico): fondo azul noche con foco, partículas y acercamiento lento. En datos_race*.html el parámetro t no son segundos: antes de cada draw() pon `window.FX_T = segundos` para que las partículas se muevan bien.
+- Todos los videos de la tarde cierran con el SONIDO ANCLA: después de renderizar, `python plantillas/marca/sonido_ancla.py <video.mp4>`.
