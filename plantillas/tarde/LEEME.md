@@ -3,3 +3,6 @@
   Datos de PIB del Banco Mundial: https://raw.githubusercontent.com/datasets/gdp/main/data/gdp.csv (GitHub sí es accesible). Para otros indicadores busca datasets en GitHub o pide los datos a las fuentes oficiales con WebFetch.
 - ia_sector.html: una sola imagen 1080×1350, 6 áreas de un sector, con la IA sugerida, para qué sirve y un mini prompt.
 - ejemplos/: lo que se le mostró a Samuel el 2026-12-19.
+- datos_race_ia.html: carrera por fechas no anuales (etiquetas L) con puntos de color en vez de banderas (marcas de IA: sin logos). draw(t, e): t de 0 a N-1 entre mediciones; e = opacidad de los recuadros finales de crecimiento. Ejemplo: participación de tráfico web de chatbots (Similarweb), música 'tech'.
+- datos_ranking_reveal.html: ranking que aparece fila por fila con banderas (un solo año), barras que crecen y nota final. draw(segundos). Ejemplo: difusión de IA por país (AI Index 2026), música 'cinematic'.
+- Música de la tarde (Samuel 2026-12-19 pidió otro fondo para estos videos): 'tech' o 'cinematic' de music.py (NEW), alternadas. Las fichas de la mañana siguen con corporate/industrial.
