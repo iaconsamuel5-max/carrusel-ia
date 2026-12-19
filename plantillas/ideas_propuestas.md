@@ -309,7 +309,6 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - En pantalla: "Envíaselo al grupo de la familia 🎄". Pregunta para el texto: "¿Cuántas natillas hay hoy en tu nevera?".
 
 ## 2026-12-18 (Te lo mando así)
-## MAÑANA (Te lo mando así)
 (MAÑANA = viernes 2026-12-18. Propuesta enviada el 17-dic por la noche. Tipo: REEL de PAREJA, ELLAS o ELLOS (calendario de "PRUEBA DE CRECIMIENTO"). Rotación: ellas (14-dic) → pareja (15-dic, reel corto) → ahora toca ELLOS (último: 4-dic), por eso la ★ es de ellos; la 3 es de pareja por si Samuel prefiere. Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. No hay pieza lista en plantillas/frases/listos/ para este día (serie_mama_01 ya se publicó el 17-dic). Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite el registro (billete "para el bus", tubo que gotea, torta partida, vela, la misma mesa, aretes) ni propuestas anteriores.)
 1. ★ **¿Ya llegaste?** (reel, ellos · ternura con humor) — "Él no dice 'te extraño'. Pregunta si llegaste bien… *cada diez minutos*."
    - Portada: "¿Ya *llegaste*?".
@@ -326,3 +325,22 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - Mini historia: LA PAREJA en la novena, cada uno con una pajita en la boca, vigilándose de reojo; el contador "Novena: día 1 → 9" avanza y se van prendiendo velitas. Sorpresa (2,8 s): ella le sonríe, él se queda embobado, abre la boca, se le cae la pajita y ella grita "¡Pajita en boca! Me debes el regalo"; él se ríe y le sale un corazón.
    - Por qué la enviarían: el aguinaldo es puro diciembre colombiano; se lo mandan a la pareja con quien están jugando (o al que siempre pierde).
    - En pantalla: "Envíaselo a quien te ganó un aguinaldo 💛". Pregunta para el texto: "¿Qué aguinaldo juegas este año? Dilo en una palabra".
+
+## 2026-12-19 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(MAÑANA = sábado 2026-12-19. Propuesta enviada el 18-dic por la noche. Tipo: REEL de HUMOR LIBRE de casa/familia/vecinos, sin número (calendario de "PRUEBA DE CRECIMIENTO"; la serie "Cosas de mi mamá" vuelve el domingo 20 con el #2). No hay pieza lista en plantillas/frases/listos/ para este día (serie_mama_01 ya se publicó el 17-dic). Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite el registro (visita en 10 minutos, taladro del vecino, grupo de la novena, quincena, "ya nos vamos") ni propuestas anteriores (buñuelos planos, foto familiar, parqueadero, natilla que volvió, control perdido, árbol sin instrucciones) ni el banco reservado para la serie de la mamá.)
+1. ★ **Papá y las lucecitas** (reel, humor de temporada · papá) — "Papá apaga todos los bombillos… y prende 300 *lucecitas* en el balcón."
+   - Portada: "Papá y las *lucecitas*".
+   - Mini historia: el PAPÁ recorre la casa desde el cuadro 0 apagando bombillos ("¡Esto no es un hotel!") y el contador "Bombillos apagados" sube 1 → 8 mientras el HIJO queda a oscuras con la linterna del celular. Sorpresa (2,8 s): el papá sale al balcón, enchufa y se prenden de golpe 300 lucecitas que titilan, un reno y una estrella; el contador del medidor de luz empieza a girar como loco y él, feliz, dice "Eso es distinto: es Navidad".
+   - Por qué la enviarían: en casi todas las casas el papá cuida la luz todo el año y en diciembre se le olvida; se la mandan al papá o al grupo de la familia con "igualito". Es diciembre puro y es humor con cariño.
+   - En pantalla: "Envíaselo a tu papá 🎄". Pregunta para el texto: "¿Cuántas instalaciones de luces hay en tu casa? Dime el número".
+2. **Sin internet** (reel, humor de casa · familia) — "Se fue el internet cinco minutos y conocí a toda mi *familia*."
+   - Portada: "Cinco minutos sin *internet*".
+   - Mini historia: la familia en la sala, cada uno metido en su celular; desde el cuadro 0 el ícono del wifi se pone rojo y corre el contador "Sin internet 0:00 → 5:00". Todos levantan la cabeza, se miran, se ríen, sacan el parqués y la abuela gana. Sorpresa (2,9 s): "¡ding!", vuelve el wifi y todas las cabezas caen de nuevo a los celulares al mismo tiempo; la abuela se queda sola con el dado en la mano.
+   - Por qué la enviarían: a todos les ha pasado y da risa vernos así; se la mandan al grupo de la familia o al primo que no suelta el celular.
+   - En pantalla: "Envíaselo al grupo de la familia 📶". Pregunta para el texto: "¿Quién es el que no suelta el celular en tu casa?".
+3. **El perro a dieta** (reel, humor de casa · abuela y mascota) — "El perro está a dieta… pero la *abuela* no se enteró."
+   - Portada: "El perro está a *dieta*".
+   - Mini historia: el HIJO pega un letrero "DIETA" en el plato del perro desde el cuadro 0; el reloj corre de la mañana a la noche y cada vez que él voltea, la ABUELA le pasa al perro un pedacito de arepa, de pandequeso, de buñuelo; el contador "Comidas del perro" sube 1 → 9. Sorpresa (2,8 s): el perro llega rodando como una bolita feliz hasta los pies del hijo y la abuela le dice "Pobrecito, es que tenía hambre".
+   - Por qué la enviarían: toda familia tiene una abuela (o una tía) que consiente al perro a escondidas; la heroína es ella y se la mandan a la abuela o a quien tiene mascota.
+   - En pantalla: "Envíaselo a quien consiente a tu perro 🐶". Pregunta para el texto: "¿Quién consiente más al perro en tu casa?".
