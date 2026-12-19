@@ -521,3 +521,9 @@ Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", gu
   5. EL FUTURO DEL TRABAJO #N: habilidades que crecerán en 1, 3, 5 y 10 años, profesiones que cambian con la IA, qué aprender (Foro Económico Mundial "Future of Jobs", OIT, OCDE, LinkedIn Economic Graph), con la fuente y el año.
 - Texto del post sin emojis: gancho con el dato más fuerte, qué muestra la imagen, "Guárdala", pregunta y 3-5 hashtags. Siempre con COMENTARIO INICIAL.
 - Las piezas tipo 4 y 5 no son de mantenimiento: están aprobadas por Samuel para la tarde porque atraen público; conectar con IA o con la industria cuando se pueda.
+
+## DATOS LO MÁS ACTUALES POSIBLE (Samuel 2026-12-19) — REGLA PRIORITARIA PARA "DATOS QUE CUENTAN" Y TODA CIFRA DE LA TARDE
+- Siempre el dato MÁS RECIENTE publicado el día que se hace la pieza, hasta el año en curso cuando exista: primero fuentes trimestrales o mensuales (Microsoft AI Diffusion trimestral, Similarweb mensual, bancos centrales), después las estimaciones del año en curso de organismos oficiales (FMI WEO de abril/octubre para PIB, inflación y crecimiento del año actual, marcadas "estimación FMI"), y solo si no hay nada más nuevo el último año cerrado (Banco Mundial, PNUD, FAO, USGS).
+- Buscar con WebSearch modo extended el dato del año en curso ANTES de usar una base anual; si el último dato disponible es de un año anterior, decirlo en la pieza ("último dato publicado: 2025").
+- En la pieza y en el texto van la fuente, la edición y la fecha (ej. "FMI, oct-2026", "Microsoft, 2.º trimestre de 2026"). Si dos fuentes secundarias dan la cifra, compararlas antes de usarla.
+- Ejemplos aprobados (2026-12-19): economías de América Latina 2005-2026 (Banco Mundial + estimación FMI oct-2026) y países que más usan IA (Microsoft Q2 2026, con Colombia en el puesto 39).

@@ -5,7 +5,7 @@
 h1{position:absolute;top:94px;left:64px;right:64px;font:900 58px/1.08 Inter}
 .sub{position:absolute;top:240px;left:64px;right:64px;font:400 26px/1.35 Inter;color:#B9D6D0}
 #ch{position:absolute;top:330px;left:64px;right:64px}
-.row{display:flex;align-items:center;height:66px;opacity:0;transform:translateX(-40px)}
+.row{display:flex;align-items:center;height:60px;opacity:0;transform:translateX(-40px)}
 .pos{width:56px;font:900 30px Inter;color:#3DDC97}
 .row img{width:58px;height:43px;border-radius:5px;margin-right:14px;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 .nm{width:290px;font:700 29px Inter}
@@ -13,25 +13,25 @@ h1{position:absolute;top:94px;left:64px;right:64px;font:900 58px/1.08 Inter}
 .val{margin-left:14px;font:900 30px Inter}
 .cr .bar{background:linear-gradient(90deg,#E07A1F,#F7B267)}.cr .nm{color:#F7B267}
 .gap{height:22px;text-align:center;color:#6F8F89;font:700 24px Inter;line-height:22px;opacity:0}
-#note{position:absolute;left:64px;right:64px;top:1150px;font:700 27px/1.35 Inter;color:#E6F3F0;opacity:0}
+#note{position:absolute;left:64px;right:64px;top:1142px;font:700 27px/1.35 Inter;color:#E6F3F0;opacity:0}
 #note b{color:#FFD84D}
-.src{position:absolute;bottom:40px;left:64px;right:64px;font:400 20px/1.4 Inter;color:#7FA39C}
+.src{position:absolute;bottom:32px;left:64px;right:64px;font:400 19px/1.35 Inter;color:#7FA39C}
 </style></head><body>
 <div class="k">DATOS QUE CUENTAN · INTELIGENCIA ARTIFICIAL</div>
 <h1>Los países donde más gente usa IA</h1>
-<div class="sub">Personas en edad de trabajar que usan IA, segundo semestre de 2025 (%)</div>
+<div class="sub">Personas en edad de trabajar que usan IA, segundo trimestre de 2026 (%)</div>
 <div id="ch"></div>
-<div id="note">En modelos de IA destacados de 2025 mandan otros: <b>EE. UU. 59</b> · <b>China 35</b> · <b>Corea del Sur 8</b></div>
-<div class="src">Fuente: Stanford HAI, AI Index 2026 (fig. 4.3.12, difusión de IA) y fig. 1.1.1 (modelos destacados). Samuel Sánchez C · IA con Samuel</div>
+<div id="note">Pero en modelos de IA destacados (2025) mandan otros: <b>EE. UU. 59</b> · <b>China 35</b> · <b>Corea del Sur 8</b></div>
+<div class="src">Fuentes: Microsoft AI Economy Institute, Global AI Diffusion Q2 2026 (sep-2026), personas de 15 a 64 años que usan IA generativa. Stanford AI Index 2026 (modelos de 2025). Samuel Sánchez C · IA con Samuel</div>
 <script>
-const D=[['ae','Emiratos Árabes',64.0],['sg','Singapur',60.9],['no','Noruega',46.4],['ie','Irlanda',44.6],['fr','Francia',44.0],['es','España',41.8],['nz','Nueva Zelanda',40.5],['nl','Países Bajos',38.9],['gb','Reino Unido',38.9],['qa','Catar',38.3],['us','Estados Unidos',28.3,24],['cr','Costa Rica',26.5,30]];
+const D=[['ae','Emiratos Árabes',73.3],['sg','Singapur',64.3],['ie','Irlanda',49.9],['fr','Francia',49.6],['no','Noruega',49.4],['es','España',45.1],['nz','Nueva Zelanda',44.1],['gb','Reino Unido',43.7],['nl','Países Bajos',43.5],['qa','Catar',43.5],['us','Estados Unidos',33.0,21],['cr','Costa Rica',29.7,32],['co','Colombia',25.9,39]];
 const ch=document.getElementById('ch');const R=[];
 D.forEach((d,i)=>{if(i==10){const g=document.createElement('div');g.className='gap';g.textContent='· · ·';ch.appendChild(g);R.push(g)}
- const r=document.createElement('div');r.className='row'+(d[0]=='cr'?' cr':'');r.innerHTML=`<div class="pos">${d[3]||i+1}</div><img src="node_modules/flag-icons/flags/4x3/${d[0]}.svg"><div class="nm">${d[1]}</div><div class="bar"></div><div class="val"></div>`;ch.appendChild(r);R.push(r);r._v=d[2]});
+ const r=document.createElement('div');r.className='row'+(d[0]=='co'?' cr':'');r.innerHTML=`<div class="pos">${d[3]||i+1}</div><img src="node_modules/flag-icons/flags/4x3/${d[0]}.svg"><div class="nm">${d[1]}</div><div class="bar"></div><div class="val"></div>`;ch.appendChild(r);R.push(r);r._v=d[2]});
 const note=document.getElementById('note');
 window.draw=function(t){ // t en segundos
- R.forEach((r,k)=>{const st=0.4+k*0.85;const p=Math.max(0,Math.min(1,(t-st)/0.7));const e=1-Math.pow(1-p,3);
+ R.forEach((r,k)=>{const st=0.4+k*0.8;const p=Math.max(0,Math.min(1,(t-st)/0.7));const e=1-Math.pow(1-p,3);
   r.style.opacity=e;r.style.transform=`translateX(${(1-e)*-40}px)`;
-  if(r._v!==undefined){r.querySelector('.bar').style.width=(r._v/64*400*e)+'px';r.querySelector('.val').textContent=(r._v*e).toFixed(1).replace('.',',')+' %'}});
+  if(r._v!==undefined){r.querySelector('.bar').style.width=(r._v/73.3*400*e)+'px';r.querySelector('.val').textContent=(r._v*e).toFixed(1).replace('.',',')+' %'}});
  note.style.opacity=Math.max(0,Math.min(1,(t-12)/0.8));}
 </script></body></html>
