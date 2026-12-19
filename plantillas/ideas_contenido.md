@@ -291,6 +291,7 @@ Por qué: las imágenes de frase sacaron 18 vistas (8-9 de alcance) contra 138-1
 - Instagram (cuenta 17841444215512298): Reel con create_video_post; luego historia con el mismo video (create_story video_url) y una segunda historia-imagen con una pregunta ("¿A quién se lo mandarías?").
 - Facebook (página 1499660986554774): DESDE 2026-12-13 Windsor solo tiene Instagram conectado (plan gratis = 1 cuenta; Samuel eligió Instagram). Facebook, Threads y la página de LinkedIn ya NO se publican por Windsor: no los intentes; manda en el correo del día el video y el texto listos con "Súbelo también a Facebook y Threads (1 minuto)".
 - Texto (caption): 1-2 líneas que inviten a enviar + una pregunta + 4-6 hashtags en español (#frases #pareja #amor #humor #parati #telomandoasi, según el tipo). Sin mencionar IA ni a Samuel.
+- FACEBOOK CON VARIAS IMÁGENES (pedido de Samuel 2026-12-19): cuando el correo pida subir a mano 2 o más imágenes (carrusel, láminas) a la página de Facebook, NO pongas la línea corta: copia en el correo el bloque completo "FACEBOOK PÁGINA · VARIAS IMÁGENES" de plantillas/guia_publicar_a_mano.md (descargar cada lámina, ícono de imagen junto a "¿Qué estás pensando?" y no "Reel", "Seleccionar varios", elegir en orden, y el plan B desde la Galería revisando que diga "Te lo mando así").
 
 ## Correo de ideas (cómo leer la respuesta de Samuel)
 - El correo de ideas sale cada noche con asunto exacto: "Ideas para mañana – AAAA-MM-DD" donde la fecha es la del DÍA SIGUIENTE (el día del Reel).
