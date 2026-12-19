@@ -441,6 +441,16 @@ YouTube (3 suscriptores): 7. El Short = el video del perfil; esta semana faltaro
 - Las guías y las animaciones de datos (regresión lineal, normas AGA: muestras en linkedin/muestras/2026-12-14_guias_ia/) pueden alternar como extras cuando Samuel lo apruebe; por defecto la extra es la guía de la semana.
 - No usar logos de las marcas de IA; el nombre va solo en texto. Sin promesas exageradas.
 
+## DISEÑO DE LAS PIEZAS DE IA (referencias de LinkedIn que mandó Samuel, 2026-12-19) — MANDA para guías IA y extras de IA
+Samuel mandó publicaciones que funcionan en su feed para mejorar la presentación de las piezas de IA. Copiar la estructura, nunca el diseño ni el texto:
+1. TARJETAS IGUALES EN CUADRÍCULA (2 columnas × 3-4 filas, ej. "8 formas de sumarle IA a tu Power BI"): cada tarjeta con número + título corto, un dibujo simple de lo que hace y SIEMPRE 3 campos fijos: "Qué hace" · "MEJOR PARA" · "OJO" (la limitación real). Etiqueta tipo píldora en la esquina con el plan o licencia que necesita (verificada el mismo día). Fuente y fecha al pie ("licencias según … , dic-2026").
+2. TÍTULO con UNA palabra en bloque de color (píldora) y un subtítulo que promete algo práctico ("… y qué licencia necesitas para cada una").
+3. COMPARACIÓN EN EL TIEMPO: columnas por año o versión con el mismo orden, para que se vea quién sube y quién baja (estilo ranking 2016/2021/2026). Solo con datos reales y fuente al pie.
+4. "SISTEMA COMPLETO": árbol de carpetas tipo explorador a un lado y bloques por área con numeración continua (1-25) al otro; da sensación de kit completo y ordenado (ej. "Habilidades de Claude para mantenimiento": órdenes de trabajo, análisis de fallas, procedimientos, calibraciones, informes).
+5. CUADRO DE CONTROL: una franja que diga lo que la IA NO hace ("tú decides, la IA redacta y analiza; verifica antes de usar"). Va con la honestidad de la marca.
+6. Fondo claro con aire, íconos de línea sencillos, un color por categoría y máximo 3-4 colores por pieza. Sin logos de marcas de IA y sin emojis (reglas de arriba).
+7. No presentar como "comandos oficiales" lo que solo son instrucciones de texto (ej. "/ghost", "/roast"): llamarlos "instrucciones cortas" o prompts.
+
 ## PRUEBA DE CRECIMIENTO "TE LO MANDO ASÍ" · 16 al 29-dic-2026 (aprobada por Samuel 2026-12-15) — MANDA SOBRE EL CALENDARIO SEMANAL, LAS DURACIONES Y LAS DECISIONES DEL 13-DIC DE ESTA CUENTA
 Por qué (datos 30-nov a 15-dic): de 2.521 espectadores solo 18 visitaron el perfil (0,7 %); 75 seguidores; 2 envíos y 0 comentarios en los Reels. Vistas promedio: "Visita en 10 minutos" 1.268 (39,5 % omite, 6,2 s vistos) · otros 4 de humor 180 (53 %, 5,7 s) · 6 de frases/pareja/superación 138 (56 %, 4,2 s) · imágenes y carruseles 17. Es UN solo caso ganador: pista fuerte, no regla comprobada.
 CALENDARIO (todos los días hay un REEL, ~6 p. m.; también el domingo; NO hay carrusel; hoy 15-dic sale el reel corto que eligió Samuel, sin cambios):
