@@ -126,3 +126,43 @@ def track(D,style):
     return track_new(D,style) if style in NEW else _old_track(D,style)
 FICHA_ROTATION=['corporate','industrial']  # Samuel 2026-12-09: solo le gustan estos dos
 def style_for(n): return FICHA_ROTATION[n%len(FICHA_ROTATION)]
+
+# ---------- estilos suaves para "Te lo mando así" (2026-12-19): originales, sin percusión ----------
+def _piano(f,d):  # piano suave: armónicos que se apagan + ataque blando
+    n=int(d*SR);t=np.arange(n)/SR
+    s=sum(np.sin(2*np.pi*f*k*t*(1+.0004*k))*np.exp(-t*(.9+k*.9))/k**1.4 for k in range(1,7))
+    return s*np.minimum(1,t/.006)*np.minimum(1,(d-t)/.25)
+def _strings(fs,d):
+    n=int(d*SR);t=np.arange(n)/SR;vib=1+.003*np.sin(2*np.pi*5*t)
+    s=sum(np.sin(2*np.pi*f*vib*t)+.5*np.sin(2*np.pi*f*1.003*t)+.25*np.sin(2*np.pi*2*f*t) for f in fs)
+    return s*np.minimum(1,t/1.5)*np.minimum(1,(d-t)/1.2)
+def _bell(f,d):  # cajita de música
+    n=int(d*SR);t=np.arange(n)/SR
+    return (np.sin(2*np.pi*f*t)+.4*np.sin(2*np.pi*f*2.76*t)*np.exp(-t*4)+.2*np.sin(2*np.pi*f*5.4*t)*np.exp(-t*8))*np.exp(-t/1.1)*np.minimum(1,t/.003)
+def _reverb(x,mix=.35):  # eco suave tipo sala
+    o=x.copy()
+    for dl,g in((.031,.5),(.047,.42),(.071,.35),(.113,.28),(.157,.2),(.211,.14),(.293,.09)):
+        k=int(dl*SR);o[k:]+=g*mix*x[:-k]
+    return o
+SOFT={'romantico':dict(bpm=64,prog=[(40,[64,68,71]),(47,[63,66,71]),(37,[61,64,68]),(45,[61,64,69])],
+                       mel=[76,75,73,71, 73,71,68,66, 68,69,71,73, 71,-1,69,68]),
+      'cajita':dict(bpm=76,prog=[(48,[60,64,67]),(45,[57,60,64]),(41,[57,60,65]),(43,[55,59,62])],
+                    mel=[79,76,77,79, 81,79,76,-1, 77,76,74,72, 74,76,74,-1])}
+def track_soft(D,style):
+    S=SOFT[style];b=60/S['bpm'];N=int(D*SR);mus=np.zeros(N);nb=int(D/b)+1
+    for i in range(nb):
+        idx=int(i*b*SR);bar=(i//4)%4;root,ch=S['prog'][bar];m=S['mel'][i%16]
+        if style=='romantico':
+            if i%4==0:
+                add(mus,.05*_strings([nf(x) for x in ch],b*4),idx);add(mus,.30*_piano(nf(root-12),b*4),idx)
+            arp=[ch[0],ch[1],ch[2],ch[1]+12-12]
+            for q in range(2): add(mus,.16*_piano(nf(arp[(i*2+q)%4]),b*1.6),idx+int(q*b/2*SR))
+            if i>=8 and m>0: add(mus,.22*_piano(nf(m),b*1.8),idx)
+        else:
+            if i%4==0: add(mus,.04*_strings([nf(x) for x in ch],b*4),idx);add(mus,.18*_piano(nf(root-12),b*4),idx)
+            if m>0: add(mus,.2*_bell(nf(m),b*1.5),idx)
+            if i%2==1: add(mus,.07*_bell(nf(ch[i%3]+12),b),idx+int(b/2*SR))
+    out=_reverb(mus);return out/np.abs(out).max()
+_old_track2=track
+def track(D,style):
+    return track_soft(D,style) if style in SOFT else _old_track2(D,style)
