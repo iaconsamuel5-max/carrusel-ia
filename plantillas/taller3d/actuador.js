@@ -7,9 +7,17 @@ const M=(col,met,rou,cl=clip,extra={})=>new THREE.MeshStandardMaterial({color:co
 const steel=M(0x9AA3AE,0.85,0.33),blue=M(0x2E6FD0,0.35,0.45,topClip),blueS=M(0x2E6FD0,0.35,0.45,[]),dark=M(0x30353D,0.6,0.5,[]);
 const tube=M(0xD5D9DE,1,0.2,[]);
 const add=(g,m,x=0,y=0,z=0,rx=0,ry=0,rz=0,par=scene)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.rotation.set(rx,ry,rz);o.castShadow=true;o.receiveShadow=true;par.add(o);return o};
+// ---- ESTILO "GAS FLUYENDO EN 3D" (marca, 2026-12-19): tubería de vidrio + gas que brilla ----
+const GLASS=new THREE.MeshStandardMaterial({color:0xBFE6FF,metalness:0.05,roughness:0.06,transparent:true,opacity:0.17,side:THREE.DoubleSide,depthWrite:false});
+const glowMats=[];
+const glassPipe=(x,y,z,len,r,rx=0,ry=0,rz=Math.PI/2)=>{const g=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,48,1,true),GLASS);g.position.set(x,y,z);g.rotation.set(rx,ry,rz);g.renderOrder=2;scene.add(g);
+ const gm=new THREE.MeshBasicMaterial({color:0x00C8FF,transparent:true,opacity:0.07,blending:THREE.AdditiveBlending,depthWrite:false});glowMats.push(gm);
+ const core=new THREE.Mesh(new THREE.CylinderGeometry(r*0.92,r*0.92,len,40,1,true),gm);core.position.copy(g.position);core.rotation.copy(g.rotation);core.renderOrder=1;scene.add(core);return g};
+const glowP=(col)=>new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:0.95,blending:THREE.AdditiveBlending,depthWrite:false});
+const pulseGlow=t=>glowMats.forEach((m,i)=>m.opacity=0.06+0.035*(0.5+0.5*Math.sin(t*2.2+i)));
 // válvula de bola (cortada al frente)
 add(new THREE.SphereGeometry(1.05,64,48),steel,0,0.9,0);
-add(new THREE.CylinderGeometry(0.45,0.45,7.2,48,1,true),steel,0,0.9,0,0,0,Math.PI/2);
+glassPipe(-2.4,0.9,0,2.4,0.45);glassPipe(2.4,0.9,0,2.4,0.45);add(new THREE.CylinderGeometry(0.45,0.45,2.4,48,1,true),steel,0,0.9,0,0,0,Math.PI/2);
 for(const x of[-1.5,1.5,-3.6,3.6])add(new THREE.CylinderGeometry(0.68,0.68,0.16,48),steel,x,0.9,0,0,0,Math.PI/2);
 const ballG=new THREE.Group();ballG.position.set(0,0.9,0);scene.add(ballG);
 add(new THREE.SphereGeometry(0.78,48,36),M(0xCFD5DC,1,0.18),0,0,0,0,0,0,ballG);
@@ -58,7 +66,7 @@ line([[1.35,2.05,0.9],[1.1,2.4,0.6],[0.95,2.7,0.35]],0.035,redT);
 const NT=22,pg=new THREE.SphereGeometry(0.04,8,6);
 const mk=(col,em,n=NT,g=pg)=>{const m=new THREE.InstancedMesh(g,new THREE.MeshStandardMaterial({color:col,emissive:em,emissiveIntensity:0.9}),n);scene.add(m);return m};
 const tP=mk(0x6EC1FF,0x2F8DFF),tA=mk(0x6EC1FF,0x2F8DFF),tB=mk(0x6EC1FF,0x2F8DFF),tOA=mk(0xFF6B6B,0xE53935),tOB=mk(0xFF6B6B,0xE53935);
-const NF=140,flow=mk(0x6EC1FF,0x2F8DFF,NF,new THREE.SphereGeometry(0.05,10,8));
+const NF=380,flow=new THREE.InstancedMesh(new THREE.SphereGeometry(0.04,10,8),glowP(0x22D3FF),NF);flow.renderOrder=3;scene.add(flow);
 const rnd=[];for(let i=0;i<NF;i++)rnd.push([Math.random(),Math.random()*2-1,Math.random()*2-1]);
 const dm=new THREE.Object3D();
 const ez=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
@@ -66,7 +74,7 @@ const ez=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
 const pos=t=>t<3?0:t<6.0?ez((t-3.4)/2.4):t<9.4?1:t<11.6?1-ez((t-9.6)/1.8):0;
 let sF=0,sL=0,lt=0;
 return function(t){
- const T=Math.min(t,13.2),p=pos(T),dt=Math.max(0,t-lt);lt=t;
+ const T=Math.min(t,13.2),p=pos(T),dt=Math.max(0,t-lt);lt=t;pulseGlow(t);glowMats.forEach(m=>m.opacity*=0.3+0.7*p);
  const opening=T>=3&&T<6.6,closing=T>=9.4&&T<11.8,pumpPh=T>=11.8;
  const rot=-Math.PI/4+p*Math.PI/2;rotor.rotation.y=rot;ballG.rotation.y=rot-Math.PI/4;
  sectors(rot+Math.PI/2,!closing);

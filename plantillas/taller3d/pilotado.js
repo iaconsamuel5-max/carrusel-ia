@@ -6,18 +6,26 @@ const M=(col,met,rou,cl=true)=>new THREE.MeshStandardMaterial({color:col,metalne
 const steel=M(0x9AA3AE,0.85,0.33),cap=M(0xB9C0C8,0.8,0.3),dark=M(0x3A3F47,0.6,0.5);
 const black=M(0x1B1D21,0.4,0.45,false),tube=M(0xD5D9DE,1,0.2,false);
 const add=(g,m,x=0,y=0,z=0,rx=0,ry=0,rz=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.rotation.set(rx,ry,rz);o.castShadow=true;o.receiveShadow=true;scene.add(o);return o};
+// ---- ESTILO "GAS FLUYENDO EN 3D" (marca, 2026-12-19): tubería de vidrio + gas que brilla ----
+const GLASS=new THREE.MeshStandardMaterial({color:0xBFE6FF,metalness:0.05,roughness:0.06,transparent:true,opacity:0.17,side:THREE.DoubleSide,depthWrite:false});
+const glowMats=[];
+const glassPipe=(x,y,z,len,r,rx=0,ry=0,rz=Math.PI/2)=>{const g=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,48,1,true),GLASS);g.position.set(x,y,z);g.rotation.set(rx,ry,rz);g.renderOrder=2;scene.add(g);
+ const gm=new THREE.MeshBasicMaterial({color:0x00C8FF,transparent:true,opacity:0.07,blending:THREE.AdditiveBlending,depthWrite:false});glowMats.push(gm);
+ const core=new THREE.Mesh(new THREE.CylinderGeometry(r*0.92,r*0.92,len,40,1,true),gm);core.position.copy(g.position);core.rotation.copy(g.rotation);core.renderOrder=1;scene.add(core);return g};
+const glowP=(col)=>new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:0.95,blending:THREE.AdditiveBlending,depthWrite:false});
+const pulseGlow=t=>glowMats.forEach((m,i)=>m.opacity=0.06+0.035*(0.5+0.5*Math.sin(t*2.2+i)));
 // válvula principal (cortada)
 add(new THREE.SphereGeometry(0.95,64,48),steel,0,0.9,0);
-add(new THREE.CylinderGeometry(0.42,0.42,1.7,48,1,true),steel,-1.65,0.9,0,0,0,Math.PI/2);
-add(new THREE.CylinderGeometry(0.42,0.42,1.7,48,1,true),steel,1.65,0.9,0,0,0,Math.PI/2);
+glassPipe(-1.65,0.9,0,1.7,0.42);
+glassPipe(1.65,0.9,0,1.7,0.42);
 for(const x of[-2.5,2.5])add(new THREE.CylinderGeometry(0.62,0.62,0.16,48),steel,x,0.9,0,0,0,Math.PI/2);
 add(new THREE.BoxGeometry(0.08,0.95,1.6),dark,0,0.62,0);
 add(new THREE.TorusGeometry(0.26,0.06,24,64),M(0xC9A24A,1,0.28,false),0,1.12,0,Math.PI/2);
 const plug=add(new THREE.CylinderGeometry(0.22,0.32,0.22,48),M(0xC9A24A,1,0.3,false),0,1.0,0);
 const stem=add(new THREE.CylinderGeometry(0.05,0.05,1.3,24),M(0xDADDE2,1,0.2,false),0,1.7,0);
 // tubería extendida
-add(new THREE.CylinderGeometry(0.42,0.42,2.4,48,1,true),steel,-3.8,0.9,0,0,0,Math.PI/2);
-add(new THREE.CylinderGeometry(0.42,0.42,1.5,48,1,true),steel,3.35,0.9,0,0,0,Math.PI/2);
+glassPipe(-3.8,0.9,0,2.4,0.42);
+glassPipe(3.35,0.9,0,1.5,0.42);
 for(const x of[-5.0,4.1])add(new THREE.CylinderGeometry(0.62,0.62,0.16,48),steel,x,0.9,0,0,0,Math.PI/2);
 // válvulas de corte (bola) aguas arriba y aguas abajo
 const red=M(0xC8262E,0.3,0.45,false);
@@ -47,9 +55,9 @@ const motor=line([[PX-0.28,3.0,0.3],[1.3,2.95,0.4],[0.6,2.85,0.4],[0.35,2.72,0.3
 const sense=line([[2.1,1.32,0.3],[2.25,1.8,0.35],[PX,PY-0.75,0.3]]);                                 // toma de impulso aguas abajo
 const ssl=line([[2.85,1.32,-0.2],[2.95,4.35,-0.3],[SX,4.35,-0.3],[SX,2.68,-0.1]],0.04);            // impulso del bloqueo
 // partículas
-const N=150,pg=new THREE.SphereGeometry(0.045,10,8);
-const mk=(col,em)=>{const m=new THREE.InstancedMesh(pg,new THREE.MeshStandardMaterial({color:col,emissive:em,emissiveIntensity:0.7,roughness:0.4}),N);scene.add(m);return m};
-const pin=mk(0xFF8A4C,0xFF6B2C),pout=mk(0x6EC1FF,0x2F8DFF);
+const N=420,pg=new THREE.SphereGeometry(0.038,10,8);
+const mk=(col,em)=>{const m=new THREE.InstancedMesh(pg,glowP(col),N);m.renderOrder=3;scene.add(m);return m};
+const pin=mk(0xFFA04C,0xFF6B2C),pout=mk(0x22D3FF,0x2F8DFF);
 const NT=24,ptm=new THREE.SphereGeometry(0.035,8,6);
 const mkT=(col,em)=>{const m=new THREE.InstancedMesh(ptm,new THREE.MeshStandardMaterial({color:col,emissive:em,emissiveIntensity:0.9}),NT);scene.add(m);return m};
 const tf=mkT(0xFF8A4C,0xFF6B2C),tm=mkT(0xFFD34D,0xFFB000),ts=mkT(0x6EC1FF,0x2F8DFF),tb=mkT(0x6EC1FF,0x2F8DFF);
@@ -64,7 +72,7 @@ const TRIP=12.0;
 const st=t=>{for(let i=0;i<K.length-1;i++)if(t<=K[i+1][0]){const f=ez((t-K[i][0])/(K[i+1][0]-K[i][0]));return K[i].map((v,j)=>v+(K[i+1][j]-v)*f)}return K[K.length-1]};
 let s1=0,s2=0,s3=0,lt=0;
 return function(t){
- const [,op,p2,pd,pm]=st(Math.min(t,13.2));const dt=Math.max(0,t-lt);lt=t;
+ const [,op,p2,pd,pm]=st(Math.min(t,13.2));const dt=Math.max(0,t-lt);lt=t;pulseGlow(t);
  const lift=op*0.3;plug.position.y=1.0-lift;stem.position.y=1.7-lift;dia.position.y=2.46-lift*0.3;
  chamber.material.emissiveIntensity=0.2+(pm-2.2)*0.6;
  const tr=ez((t-TRIP)/0.35);gate.position.y=1.62-tr*0.72;const fl=1-tr;

@@ -455,7 +455,7 @@ Plantillas y muestras: linkedin/muestras/2026-12-19_estilos_ia/ (ficha_combos.ht
 - PIEZAS DE IA, Power BI/Tableau y analítica → estilo MARCA (sci-fi limpio + datos + industrial + neuronal; fondo claro, vidrio, azul #00A8E8 y navy #0F1B2D). Para piezas especiales: C "Corporativo cinematográfico + Datos".
 - TRON (y TRON + industrial + neuronal): solo Shorts, portadas o una pieza especial al mes.
 - Neuronal + Space-Ops: monitoreo remoto, RTU, IoT, gemelos digitales.
-- Taller 3D: "Gas fluyendo en 3D" (tubería transparente con flujo) cuando el tema sea de gas.
+- Taller 3D: "Gas fluyendo en 3D" (tubería transparente con flujo) cuando el tema sea de gas. YA APLICADO 19-dic en plantillas/taller3d/pilotado.js (#6) y actuador.js (#7): tramos de tubería de vidrio + gas que brilla (helpers glassPipe/glowP/pulseGlow dentro de cada .js; cópialos a los Taller 3D nuevos de gas). Los videos de taller3d_6 y taller3d_7 en COLA ya están rehechos con logo y sonido ancla: publícalos como están.
 - Máximo 2 estilos por pieza; se rotan según el tema. El estilo nunca tapa el dato: contraste alto y texto legible en el celular.
 - NO usar en LinkedIn: táctico/militar ("LOCK", retículas), mecha, cyberpunk, horror, steampunk, bio-tech. Los efectos con la cara de Samuel (holograma, portal, aura, corte épico, cómic, anime) son solo para sus estados de WhatsApp personales.
 - APLICADO 19-dic: analitica_1 ya está en estilo Marca; Taller 3D #4, #5 y #6 ya tienen sonido ancla (con_ancla.txt). Todo video nuevo o re-renderizado que no venga de fichalib2: `python plantillas/marca/sonido_ancla.py <video.mp4>` antes de publicar (incluido el Short de YouTube si se genera desde un video sin ancla). Plantillas de la tarde ya ajustadas (ver plantillas/tarde/LEEME.md).
