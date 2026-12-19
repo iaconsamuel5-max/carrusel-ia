@@ -1,0 +1,144 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@font-face{font-family:Raj;font-weight:500;src:url(/home/claude/bitacora/node_modules/@fontsource/rajdhani/files/rajdhani-latin-500-normal.woff2)}@font-face{font-family:Raj;font-weight:600;src:url(/home/claude/bitacora/node_modules/@fontsource/rajdhani/files/rajdhani-latin-600-normal.woff2)}@font-face{font-family:Raj;font-weight:700;src:url(/home/claude/bitacora/node_modules/@fontsource/rajdhani/files/rajdhani-latin-700-normal.woff2)}@font-face{font-family:Mono;font-weight:500;src:url(/home/claude/bitacora/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}@font-face{font-family:Mono;font-weight:700;src:url(/home/claude/bitacora/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}@font-face{font-family:Inter;font-weight:500;src:url(/home/claude/bitacora/node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}@font-face{font-family:Inter;font-weight:600;src:url(/home/claude/bitacora/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}@font-face{font-family:Inter;font-weight:700;src:url(/home/claude/bitacora/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}@font-face{font-family:Kalam;font-weight:400;src:url(/home/claude/bitacora/node_modules/@fontsource/kalam/files/kalam-latin-400-normal.woff2)}@font-face{font-family:Kalam;font-weight:700;src:url(/home/claude/bitacora/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}@font-face{font-family:Marker;font-weight:400;src:url(/home/claude/bitacora/node_modules/@fontsource/permanent-marker/files/permanent-marker-latin-400-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1440px;position:relative;overflow:hidden;padding:46px 60px 0;font-family:Raj}
+.top{display:flex;justify-content:space-between;align-items:center}.tag{font:700 22px Raj;letter-spacing:3px;padding:6px 18px;border-radius:30px}
+.num{font:700 40px Raj}h1{font:700 57px/1.05 Raj;margin-top:14px}.sub{font:500 27px Raj;margin-top:6px}
+.scr{position:relative;margin-top:14px;padding:6px}canvas{display:block}
+.card{margin-top:14px;padding:12px 22px;border-radius:10px}.who{font:700 19px Raj;letter-spacing:2px}.card p{font:500 28px/1.28 Raj;margin-top:4px}.card b[style]{color:#111}
+table{width:100%;border-collapse:collapse;margin-top:14px;font:600 27px Raj;text-align:center}.thd td{font:700 20px Raj;letter-spacing:1px}
+.note{font:500 18px Raj;margin-top:4px;opacity:.7}.lec{font:500 28px/1.25 Raj;margin-top:12px;padding:0 6px;border-radius:8px}
+.prm{border-left:7px solid}.prm{margin-top:12px}.prm p{font:500 23px/1.3 Mono}
+.foot{position:absolute;left:60px;right:60px;bottom:22px;display:flex;justify-content:space-between;font:700 27px Raj}
+body{background:linear-gradient(#15181C,#2A3038);color:#F2F4F6}
+ .haz{position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(135deg,#FF9F1C 0 22px,#111 22px 44px)}
+ .tag{border:2px solid #FF9F1C;color:#FF9F1C}.num{color:#fff}.hl{color:#FF9F1C}.sub{color:#A9B3BE}
+ .scr{border:4px solid #FF9F1C;border-radius:10px;background:#FFFDF7}
+ .card{background:#232930;border-left:7px solid #FF9F1C}.who{color:#FF9F1C}
+ table td{border:2px solid #3A424C;color:#F2F4F6}.thd{background:#FF9F1C;color:#111}tr.on td{background:#FFD166!important;color:#111}
+ .lec b{color:#FF9F1C}.prm{border-left-color:#FFD166}.prm .who{color:#FFD166}
+ #bp{position:absolute;inset:0;background-image:linear-gradient(rgba(220,235,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(220,235,255,.35) 1px,transparent 1px);background-size:30px 30px;pointer-events:none}</style></head><body><div class="haz"></div><div class="top"><span class="tag">FICHA DE CAMPO · NEUMÁTICA + PLC</span><span class="num">Ficha #15</span></div>
+<h1>Se va la luz: <span class="hl">¿dónde queda el cilindro?</span></h1><div class="sub">Cilindro de doble efecto, válvula 5/2 y finales de carrera A+ / A−.</div>
+<div class="scr" id="scr"><canvas id="c" width="866" height="420"></canvas><div id="bp"></div></div>
+<div id="tcard" class="card"><div class="who">LA VÁLVULA DECIDE, NO EL PLC</div><p><b>5/2 doble solenoide (biestable):</b> tiene memoria; sin energía <b style="background:#FFE14D;padding:0 6px">se queda donde estaba</b>.<br><b>5/2 con resorte (monoestable):</b> sin energía <b style="background:#FFE14D;padding:0 6px">vuelve a reposo</b>.</p></div>
+<table id="ttab"><tr class="thd"><td>Cilindro a 6 bar</td><td>Avance F = P × A</td><td>Retorno (A − vástago)</td></tr><tr id="r0"><td>Ø32 · vástago 12</td><td>483 N (≈ 49 kgf)</td><td>415 N (≈ 42 kgf)</td></tr><tr id="r1"><td>Ø50 · vástago 20</td><td>1.178 N (≈ 120 kgf)</td><td>990 N (≈ 101 kgf)</td></tr><tr id="r2"><td>Ø63 · vástago 20</td><td>1.870 N (≈ 191 kgf)</td><td>1.682 N (≈ 171 kgf)</td></tr></table><div class="note">Fuerza teórica, sin fricción ni contrapresión; en la práctica se dimensiona con margen. 1 kgf = 9,81 N. Franjas rojas de la gráfica: sin energía.</div>
+<div id="tlec" class="lec"><b>Lección:</b> elige la válvula por lo que debe pasar en un corte: sujetar la pieza (biestable) o volver a una posición segura (monoestable). En el PLC, enclava Q0.0 y Q0.1 para que nunca estén activas a la vez.</div>
+<div id="tprm" class="card prm"><div class="who">PROMPT IA (ChatGPT · Copilot · Gemini · Claude)</div><p>"Tengo un cilindro de doble efecto Ø[mm], vástago [mm], a [bar]. Calcula la fuerza de avance y de retorno, y dime si me conviene una 5/2 biestable o monoestable si ante un corte necesito que [se quede / vuelva a reposo]."</p></div>
+<div class="foot"><span>Samuel Sánchez · <span class="hl">IA con Samuel</span></span><span id="tsave" style="display:inline-block">Guárdala para el taller</span></div><script>
+function manometro(X,Y,r,val,max,unit,label,dec){ // aguja analoga + display
+ x.fillStyle='#555';x.fillRect(X-6,Y+r-2,12,18);
+ x.beginPath();x.arc(X,Y,r+6,0,7);x.fillStyle='#B0B0B0';x.fill();x.lineWidth=3;x.strokeStyle='#1E1E1E';x.stroke();
+ x.beginPath();x.arc(X,Y,r,0,7);x.fillStyle='#FFFDF7';x.fill();
+ const a0=Math.PI*0.75,a1=Math.PI*2.25;
+ for(let i=0;i<=10;i++){const a=a0+(a1-a0)*i/10;x.strokeStyle='#1E1E1E';x.lineWidth=i%5?1.5:3;x.beginPath();x.moveTo(X+Math.cos(a)*(r-3),Y+Math.sin(a)*(r-3));x.lineTo(X+Math.cos(a)*(r-(i%5?9:14)),Y+Math.sin(a)*(r-(i%5?9:14)));x.stroke()}
+ if(r>=50){x.font='600 '+Math.round(r*0.2)+'px Inter';x.fillStyle='#555';[0,0.5,1].forEach(f=>{const a=a0+(a1-a0)*f;x.fillText(String(+(max*f).toFixed(1)).replace('.',','),X+Math.cos(a)*(r-24),Y+Math.sin(a)*(r-24)+4)})}
+ const a=a0+(a1-a0)*Math.max(0,Math.min(1,val/max));x.strokeStyle='#E63946';x.lineWidth=3;x.beginPath();x.moveTo(X,Y);x.lineTo(X+Math.cos(a)*(r-12),Y+Math.sin(a)*(r-12));x.stroke();
+ x.fillStyle='#1E1E1E';x.beginPath();x.arc(X,Y,5,0,7);x.fill();
+ T(fmt(val,dec===undefined?1:dec)+' '+unit,X,Y+r*0.55,'700 '+Math.round(r*0.24)+'px Inter');
+ if(label)T(label,X,Y-r-12,'700 13px Inter')}
+
+// Grafica de tendencia
+function chart(o){const {X,Y,W,H}=o,px=X+46,py=Y+26,pw=W-60,ph=H-50;
+ rr(X,Y,W,H,12,'#FFFDF7',1);T(o.title,X+W/2,Y+19,'700 15px Inter','#2F6DB5');
+ const sx=v=>px+(v-o.xmin)/(o.xmax-o.xmin)*pw,sy=v=>py+ph-(v-o.ymin)/(o.ymax-o.ymin)*ph;
+ (o.bands||[]).forEach(b=>{x.fillStyle=b.col;x.fillRect(px,sy(b.y2),pw,sy(b.y1)-sy(b.y2))});
+ x.strokeStyle='#ccc';x.lineWidth=1;x.font='600 11px Inter';x.fillStyle='#555';
+ o.yt.forEach(v=>{x.beginPath();x.moveTo(px,sy(v));x.lineTo(px+pw,sy(v));x.stroke();x.textAlign='right';x.fillText(String(v).replace('.',','),px-4,sy(v)+4)});
+ (o.xt||[]).forEach(v=>{x.textAlign='center';x.fillText(String(v).replace('.',',')+(o.xu||''),sx(v),py+ph+14)});x.textAlign='center';
+ x.strokeStyle='#1E1E1E';x.lineWidth=2;x.beginPath();x.moveTo(px,py);x.lineTo(px,py+ph);x.lineTo(px+pw,py+ph);x.stroke();
+ if(o.xlabel)T(o.xlabel,px+pw/2,Y+H-4,'600 11px Inter','#555');x.save();x.translate(X+12,py+ph/2);x.rotate(-Math.PI/2);T(o.ylabel,0,0,'600 11px Inter','#555');x.restore();
+ (o.hl||[]).forEach(h=>{x.setLineDash([7,5]);x.strokeStyle=h.col;x.lineWidth=2.5;x.beginPath();x.moveTo(px,sy(h.y));x.lineTo(px+pw,sy(h.y));x.stroke();x.setLineDash([]);T(h.lab,px+6,sy(h.y)-5,'700 12px Inter',h.col,'left')});
+ o.series.forEach(se=>{if(se.pts.length<2)return;x.strokeStyle=se.col;x.lineWidth=se.w||4;x.beginPath();se.pts.forEach((q,i)=>{const a=sx(q[0]),b=sy(q[1]);i?x.lineTo(a,b):x.moveTo(a,b)});x.stroke();
+  const l=se.pts[se.pts.length-1];if(se.dot){x.fillStyle=se.col;x.beginPath();x.arc(sx(l[0]),sy(l[1]),6,0,7);x.fill()}if(se.lab)T(se.lab,sx(l[0])+(se.lx||8),sy(l[1])+(se.ly||4),'700 13px Inter',se.col,'left')});
+ return {sx,sy}}
+
+// Instrumentos de campo
+function lcd(X,Y,W,H,val,unit,col){rr(X,Y,W,H,6,'#C9D6C3',0);x.lineWidth=3;x.strokeStyle='#1E1E1E';x.strokeRect(X,Y,W,H);
+ let fs=Math.round(H*0.6);const uf=Math.round(H*0.3);x.font='700 '+uf+'px Inter';const uw=unit?x.measureText(unit).width+4:0;
+ do{x.font='700 '+fs+'px Inter';fs--}while(x.measureText(val).width>W-12-uw&&fs>8);
+ x.fillStyle=col||'#1E1E1E';x.textAlign='right';x.fillText(val,X+W-6-uw,Y+H*0.72);
+ if(unit){x.font='700 '+uf+'px Inter';x.fillText(unit,X+W-5,Y+H*0.72)}x.textAlign='center'}
+function multimetro(X,Y,val,unit,mode,col,leads){x.save();
+ if(leads){x.lineWidth=4;x.strokeStyle='#E63946';x.beginPath();x.moveTo(X+80,Y+187);x.quadraticCurveTo(X+80,Y+235,leads[0][0],leads[0][1]);x.stroke();
+  x.strokeStyle='#1E1E1E';x.beginPath();x.moveTo(X+30,Y+187);x.quadraticCurveTo(X+30,Y+240,leads[1][0],leads[1][1]);x.stroke()}
+ rr(X,Y,110,205,16,'#F2C230',1);rr(X+8,Y+8,94,189,10,'#2B2B2B',0);
+ lcd(X+14,Y+16,82,46,val,unit,col);
+ x.font='700 12px Inter';x.fillStyle='#FFE14D';x.fillText(mode,X+55,Y+80);
+ x.fillStyle='#555';x.beginPath();x.arc(X+55,Y+125,30,0,7);x.fill();x.strokeStyle='#ddd';x.lineWidth=3;x.stroke();
+ x.save();x.translate(X+55,Y+125);x.rotate(-0.6);x.fillStyle='#ddd';x.fillRect(-3,-28,6,24);x.restore();
+ [[X+30,'#1E1E1E'],[X+55,'#555'],[X+80,'#E63946']].forEach(([cx,c])=>{x.fillStyle=c;x.beginPath();x.arc(cx,Y+180,7,0,7);x.fill()});x.restore()}
+function pinza(X0,Y0,val,unit,col,sc){ // X0,Y0 = centro de la mordaza
+ sc=sc||1;x.save();x.translate(X0,Y0);x.scale(sc,sc);const X=0,Y=0;
+ x.lineWidth=14;x.strokeStyle='#1E1E1E';x.beginPath();x.arc(X,Y,30,-1.25,4.4);x.stroke();
+ x.lineWidth=9;x.strokeStyle='#F28C28';x.beginPath();x.arc(X,Y,30,-1.25,4.4);x.stroke();
+ rr(X-48,Y+28,96,150,14,'#F28C28',1);rr(X-41,Y+36,82,134,9,'#2B2B2B',0);
+ lcd(X-37,Y+44,74,40,val,unit,col);x.font='700 11px Inter';x.fillStyle='#FFE14D';x.fillText('A ∿ PINZA',X,Y+98);
+ x.fillStyle='#555';x.beginPath();x.arc(X,Y+132,20,0,7);x.fill();x.strokeStyle='#ddd';x.lineWidth=2;x.stroke();x.restore()}
+
+// Repaso guiado 13,2 a 18 s
+const TOUR=[['tcard',13.3,14.6],['ttab',14.6,16.0],['tlec',16.0,17.0],['tprm',17.0,18.1]];
+function tour(tt){
+ const on=tt>13.2;
+ TOUR.forEach(([id,a,b])=>{const e=document.getElementById(id);if(!e)return;const act=tt>=a&&tt<b;
+  e.style.transition='none';e.style.transform=act?'scale(1.025)':'';e.style.boxShadow=act?'0 0 0 6px #FFE14D, 0 10px 30px rgba(0,0,0,.25)':'';
+  e.style.opacity=(on&&!act)?'0.45':'1';e.style.position='relative';e.style.zIndex=act?'5':'';e.style.background=(id=='tlec'&&act)?'rgba(255,209,102,.18)':(id=='tlec'?'':e.style.background)});
+ const cv=document.getElementById('c').parentElement;cv.style.opacity=on?'0.45':'1';
+ if(tt>=14.6&&tt<16.0){const i=Math.min(2,Math.floor((tt-14.6)/0.47));for(let j=0;j<3;j++){const r=document.getElementById('r'+j);if(r)r.className=j==i?'on':''}}
+ const sv=document.getElementById('tsave');if(sv){const b=tt>=17.0?1+0.08*Math.abs(Math.sin((tt-17)*6)):1;sv.style.transform='scale('+b+')';sv.style.color=tt>=17?'#FF6B2C':''}
+ let bn=document.getElementById('tbanner');
+ if(!bn){bn=document.createElement('div');bn.id='tbanner';bn.style.cssText='position:absolute;left:50%;top:330px;transform:translateX(-50%);background:#1E1E1E;color:#FFE14D;font-family:Raj;font-weight:700;font-size:34px;padding:10px 28px;border-radius:14px;z-index:9;white-space:nowrap';document.body.appendChild(bn)}
+ const lab=[[13.2,'Repaso: lo que debes recordar ↓'],[14.6,'Los números clave ↓'],[16.0,'La lección ↓'],[17.0,'Pruébalo con tu IA ↓']].filter(z=>tt>=z[0]).pop();
+ bn.style.display=on?'block':'none';if(lab)bn.textContent=lab[1];
+}
+
+const c=document.getElementById('c'),x=c.getContext('2d');
+const ez=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
+const fmt=(v,d)=>v.toFixed(d).replace('.',',');
+function rr(X,Y,W,H,r,f,s){x.beginPath();x.roundRect(X,Y,W,H,r);x.fillStyle=f;x.fill();if(s){x.lineWidth=4;x.strokeStyle='#1E1E1E';x.stroke()}}
+function T(s,X,Y,f,col,al){x.font=f;x.fillStyle=col||'#1E1E1E';x.textAlign=al||'center';x.fillText(s,X,Y);x.textAlign='center'}
+function phase(tt){const t=Math.min(tt,13.19);const k=Math.min(3,Math.floor(t/3.3));return [k,(t-k*3.3)/3.3,t]}
+function rowsOn(k,tt,map){for(let i=0;i<3;i++){const e=document.getElementById('r'+i);if(e)e.className=(map[k]===i)?'on':''}}
+
+const N=['1. Marcha: Q0.0 → Y1 → avanza','2. A+ (I0.2) → Q0.1 → Y2 → retorna','3. Corte a mitad: biestable → se queda','4. Corte a mitad: monoestable → regresa'];
+function st(tq){const t=Math.min(tq,13.19),k=Math.min(3,Math.floor(t/3.3)),u=(t-k*3.3)/3.3;let pos,y1=0,y2=0,cut=false,spool;
+ if(k==0){y1=u<0.7;pos=ez(u/0.7);spool=1}else if(k==1){y2=u<0.7;pos=1-ez(u/0.7);spool=0}
+ else{if(u<0.35){y1=1;pos=ez(u/0.35)*0.5;spool=1}else{cut=true;spool=k==3?0:1;pos=k==3?0.5*(1-ez((u-0.35)/0.4)):0.5}}
+ return {k,u,pos,y1,y2,cut,spool,mono:k==3}}
+function led(X,Y,on,lab,col){x.fillStyle=on?(col||'#2E9E5B'):'#555';x.beginPath();x.arc(X,Y,8,0,7);x.fill();T(lab,X+15,Y+5,'600 14px Inter','#eee','left')}
+window.draw=function(tt){const s=st(tt),{k,u,pos,y1,y2,cut,spool,mono}=s;const A1=pos>0.97,A0=pos<0.03,on=!cut;
+ x.clearRect(0,0,866,420);
+ rr(14,14,560,44,10,cut?'#FBE3E1':'#FFFDF7',1);T(N[k],294,44,'700 21px Kalam',cut?'#E63946':'#2E9E5B');
+ T(mono?'Válvula 5/2 con resorte':'Válvula 5/2 doble solenoide',720,42,'700 17px Inter','#2F6DB5');
+ // PLC
+ rr(14,70,220,210,12,'#2B2B2B',1);T('PLC',124,94,'700 17px Inter','#FFE14D');
+ led(36,120,on&&k==0&&s.u<0.1,'I0.0 Marcha');led(36,146,on&&A1,'I0.2 A+');led(36,172,on&&A0,'I0.3 A−');
+ led(36,206,on&&y1,'Q0.0 → Y1','#FF6B2C');led(36,232,on&&y2,mono?'Q0.1 (sin uso)':'Q0.1 → Y2','#FF6B2C');
+ T(cut?'SIN ENERGÍA':'24 VCC OK',124,266,'700 14px Inter',cut?'#FF8A80':'#7CFC9A');
+ // cables a bobinas
+ x.strokeStyle='#FF6B2C';x.lineWidth=3;x.setLineDash([6,5]);x.beginPath();x.moveTo(234,206);x.lineTo(282,206);x.lineTo(282,190);if(!mono){x.moveTo(234,232);x.lineTo(468,232);x.lineTo(468,190)}x.stroke();x.setLineDash([]);
+ // valvula
+ const vx=300,vy=150,vw=150,vh=56;
+ rr(vx-32,vy,32,vh,6,(y1&&on)?'#FF6B2C':'#ccc',1);T('Y1',vx-16,vy+34,'700 14px Inter');
+ if(mono){x.strokeStyle='#1E1E1E';x.lineWidth=3;x.beginPath();for(let i=0;i<8;i++){x.lineTo(vx+vw+4+i*4,vy+(i%2?10:46))}x.stroke()}
+ else{rr(vx+vw,vy,32,vh,6,(y2&&on)?'#FF6B2C':'#ccc',1);T('Y2',vx+vw+16,vy+34,'700 14px Inter')}
+ rr(vx,vy,vw,vh,6,'#FFFDF7',1);rr(vx+10+spool*70,vy+10,60,36,6,'#7FA7D9',1);
+ // aire + manometro
+ x.strokeStyle='#4FA3E0';x.lineWidth=6;x.beginPath();x.moveTo(330,vy+vh);x.lineTo(330,244);x.stroke();
+ manometro(330,262,22,6,10,'bar',null,0);T('aire FRL',392,262,'700 13px Inter','#2F6DB5');
+ // cilindro
+ const cx=520,cy=150,cw=230,ch=80,ppx=cx+18+pos*(cw-56);
+ rr(cx,cy,cw,ch,10,'#D6DBE1',1);
+ x.fillStyle='rgba(79,163,224,.35)';if(spool==1)x.fillRect(cx+4,cy+4,ppx-cx-4,ch-8);else x.fillRect(ppx+18,cy+4,cx+cw-ppx-22,ch-8);
+ rr(ppx,cy+6,18,ch-12,4,'#555',1);
+ const rw=cx+cw-ppx-18+70*pos+12;x.fillStyle='#999';x.fillRect(ppx+18,cy+ch/2-7,rw,14);x.strokeStyle='#1E1E1E';x.lineWidth=3;x.strokeRect(ppx+18,cy+ch/2-7,rw,14);
+ x.strokeStyle='#4FA3E0';x.lineWidth=6;x.beginPath();x.moveTo(vx+40,vy);x.lineTo(vx+40,118);x.lineTo(cx+26,118);x.lineTo(cx+26,cy);x.moveTo(vx+110,vy);x.lineTo(vx+110,132);x.lineTo(cx+cw-26,132);x.lineTo(cx+cw-26,cy);x.stroke();
+ function ls(X,act,l){rr(X-20,cy+ch+10,40,24,6,act?'#2E9E5B':'#FFFDF7',1);T(l,X,cy+ch+27,'700 13px Inter',act?'#fff':'#1E1E1E')}
+ ls(cx+26,A0&&on,'A−');ls(cx+cw-26,A1&&on,'A+');
+ if(cut){rr(560,64,290,40,10,mono?'#2E9E5B':'#E63946',1);T(mono?'Vuelve a A− (reposo)':'Se queda a la mitad',705,90,'700 18px Inter','#fff')}
+ // grafica posicion
+ const pts=[],tm=Math.min(tt,13.19);for(let q=0;q<=tm;q+=0.05)pts.push([q,st(q).pos*100]);
+ const g=chart({X:14,Y:290,W:836,H:126,title:'Posición del vástago en el tiempo (0 % = A−, 100 % = A+)',xmin:0,xmax:13.2,ymin:0,ymax:100,yt:[0,50,100],xt:[],xlabel:'avance · retorno · corte biestable · corte monoestable',ylabel:'%',
+  bands:[{y1:0,y2:100,col:'rgba(0,0,0,0)'}],series:[{pts,col:'#2F6DB5',w:4,dot:true}]});
+ [[6.6+3.3*0.35,9.9],[9.9+3.3*0.35,13.2]].forEach(([a,b])=>{if(tm>a){x.fillStyle='rgba(230,57,70,.15)';x.fillRect(g.sx(a),g.sy(100),g.sx(Math.min(b,tm))-g.sx(a),g.sy(0)-g.sy(100))}});
+ for(let i=0;i<3;i++){const el=document.getElementById('r'+i);if(el)el.className=(tt>13.2&&i==1)?'on':''}
+};
+function sty(t){const f=Math.max(0,Math.min(1,(t-1.2)/1.3));const cv=document.getElementById('c');cv.style.filter=f<1?`invert(${1-f}) sepia(${1-f}) saturate(${1+5*(1-f)}) hue-rotate(${175*(1-f)}deg) brightness(${1-.15*(1-f)})`:'none';document.getElementById('bp').style.opacity=1-f;const a=[11,59,140],b=[255,253,247];document.getElementById('scr').style.background='rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*f)).join(',')+')';}
+const _d=window.draw;window.draw=function(t){_d(t);tour(t);sty(t)};</script></body></html>
