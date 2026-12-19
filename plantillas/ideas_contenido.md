@@ -527,3 +527,7 @@ Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", gu
 - Buscar con WebSearch modo extended el dato del año en curso ANTES de usar una base anual; si el último dato disponible es de un año anterior, decirlo en la pieza ("último dato publicado: 2025").
 - En la pieza y en el texto van la fuente, la edición y la fecha (ej. "FMI, oct-2026", "Microsoft, 2.º trimestre de 2026"). Si dos fuentes secundarias dan la cifra, compararlas antes de usarla.
 - Ejemplos aprobados (2026-12-19): economías de América Latina 2005-2026 (Banco Mundial + estimación FMI oct-2026) y países que más usan IA (Microsoft Q2 2026, con Colombia en el puesto 39).
+
+## SE PUBLICA TODOS LOS DÍAS DEL AÑO (Samuel 2026-12-19) — REGLA PRIORITARIA, ANULA CUALQUIER "NO SE PUBLICA" ANTERIOR
+- Lunes a domingo, incluidos 24-dic, 25-dic, 31-dic, 1-ene y festivos: mañana (ficha según el calendario) y tarde (pieza de IA o de datos). Ningún día queda sin publicación.
+- En fechas especiales (Navidad, fin de año, año nuevo) la pieza puede conectar con la fecha si el dato lo permite (por ejemplo, balance del año en IA o habilidades para el año nuevo), siempre con el tono técnico y sin mensajes de felicitación vacíos.

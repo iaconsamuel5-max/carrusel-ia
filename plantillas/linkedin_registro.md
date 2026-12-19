@@ -1,6 +1,7 @@
 # Registro de LinkedIn
 
 REGLA PRIORITARIA (Samuel 2026-12-16): los textos de LinkedIn van SIN emojis ni símbolos decorativos y con redacción humana. Ver la última sección LINKEDIN de plantillas/ideas_contenido.md ("TEXTOS HUMANOS Y SIN EMOJIS"); manda sobre cualquier plantilla.
+TODOS LOS DÍAS DEL AÑO (Samuel 2026-12-19): se publica mañana y tarde todos los días, también 25-dic, 31-dic, 1-ene y festivos. Ver "SE PUBLICA TODOS LOS DÍAS DEL AÑO" en plantillas/ideas_contenido.md.
 PIEZA DE LA TARDE DIARIA (Samuel 2026-12-19): todos los días que se publica va además una pieza de la tarde (≈ 5 p. m.) que rota: guía PDF → IA en una imagen → IA por sector → Datos que cuentan (banderas, carrera de barras) → El futuro del trabajo. Ver "PIEZA DE LA TARDE TODOS LOS DÍAS" en plantillas/ideas_contenido.md.
 FINES DE SEMANA (Samuel 2026-12-19): sábado y domingo SÍ se publica: ficha en la mañana (COLA → BANCO más antiguo → nueva) y pieza de IA en la tarde (alterna guía PDF / "IA en una imagen"). Ver "FINES DE SEMANA + IA EN UNA IMAGEN" en plantillas/ideas_contenido.md.
 COMENTARIO INICIAL (Samuel 2026-12-18): todo correo diario de LinkedIn incluye debajo del texto del perfil un COMENTARIO INICIAL listo para pegar y fijar (guardado en linkedin/AAAA-MM-DD/comentario.md). Ver "COMENTARIO INICIAL EN CADA CORREO" en plantillas/ideas_contenido.md.
