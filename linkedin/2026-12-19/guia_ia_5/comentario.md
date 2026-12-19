@@ -1,4 +1,4 @@
-Un truco que me sirve con Perplexity para datos técnicos:
+Tres cosas que conviene hacer con Perplexity cuando buscas datos técnicos:
 
 1. Pídele que use solo fuentes primarias: catálogo del fabricante, la norma o la entidad oficial. Los foros sirven para ideas, no para valores.
 2. Pídele que diga cuando dos fuentes no coinciden. Muchas veces el error está en una ficha vieja o en otra versión de la norma.
