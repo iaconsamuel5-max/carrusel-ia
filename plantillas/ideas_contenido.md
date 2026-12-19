@@ -446,6 +446,20 @@ YouTube (3 suscriptores): 7. El Short = el video del perfil; esta semana faltaro
 - Licencias, precios y nombres de funciones: verificarlos con WebSearch el mismo día en la documentación oficial y poner fecha y fuente al pie. Nombres solo en texto, sin logos.
 - Muestras de estilos visuales "modo IA" (TRON, cyberpunk, táctico, sci-fi limpio, industrial, neuronal/space-ops, mecha y combinaciones) sobre un tablero de mantenimiento: linkedin/muestras/2026-12-19_estilos_ia/ (estilos.html, shot.py, vid.py). Samuel decide cuáles se adoptan; hasta entonces no cambian las piezas automáticas.
 
+## ESTILOS VISUALES DE LA MARCA (aprobados por Samuel 2026-12-19) — MANDA sobre el estilo de las piezas NUEVAS de LinkedIn y YouTube
+Plantillas y muestras: linkedin/muestras/2026-12-19_estilos_ia/ (ficha_combos.html + fvid.py para fichas; estilos.html + vid.py para piezas de IA).
+- FICHAS DE CAMPO nuevas (desde la siguiente que se cree; las que ya están en COLA salen como están):
+  · Equipos, planta, gas, energía → A "Plano técnico → Realidad + Industrial" (arranca como plano azul con cotas y el equipo se vuelve metal real; paleta ámbar/acero, franja de peligro).
+  · Instrumentos, calibración, metrología → B "HUD de ingeniería + Metrología futurista" (enfoque, números que se estabilizan, recuadros flotantes; verde agua/cian).
+  · Se conservan: "Ficha de campo #N", instrumento, tabla, gráfica, lección, prompt, datos reales o marcados "de ejemplo", textos sin emojis.
+- PIEZAS DE IA, Power BI/Tableau y analítica → estilo MARCA (sci-fi limpio + datos + industrial + neuronal; fondo claro, vidrio, azul #00A8E8 y navy #0F1B2D). Para piezas especiales: C "Corporativo cinematográfico + Datos".
+- TRON (y TRON + industrial + neuronal): solo Shorts, portadas o una pieza especial al mes.
+- Neuronal + Space-Ops: monitoreo remoto, RTU, IoT, gemelos digitales.
+- Taller 3D: "Gas fluyendo en 3D" (tubería transparente con flujo) cuando el tema sea de gas.
+- Máximo 2 estilos por pieza; se rotan según el tema. El estilo nunca tapa el dato: contraste alto y texto legible en el celular.
+- NO usar en LinkedIn: táctico/militar ("LOCK", retículas), mecha, cyberpunk, horror, steampunk, bio-tech. Los efectos con la cara de Samuel (holograma, portal, aura, corte épico, cómic, anime) son solo para sus estados de WhatsApp personales.
+- SONIDO ANCLA en todos los videos de LinkedIn/YouTube: al final, 3 notas ascendentes + golpe grave (función anchor() en vid.py/fvid.py), junto con la frase de cierre. Música: corporativa o industrial.
+
 ## DISEÑO DE LAS PIEZAS DE IA (referencias de LinkedIn que mandó Samuel, 2026-12-19) — MANDA para guías IA y extras de IA
 Samuel mandó publicaciones que funcionan en su feed para mejorar la presentación de las piezas de IA. Copiar la estructura, nunca el diseño ni el texto:
 1. TARJETAS IGUALES EN CUADRÍCULA (2 columnas × 3-4 filas, ej. "8 formas de sumarle IA a tu Power BI"): cada tarjeta con número + título corto, un dibujo simple de lo que hace y SIEMPRE 3 campos fijos: "Qué hace" · "MEJOR PARA" · "OJO" (la limitación real). Etiqueta tipo píldora en la esquina con el plan o licencia que necesita (verificada el mismo día). Fuente y fecha al pie ("licencias según … , dic-2026").
