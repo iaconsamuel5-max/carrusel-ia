@@ -441,6 +441,11 @@ YouTube (3 suscriptores): 7. El Short = el video del perfil; esta semana faltaro
 - Las guías y las animaciones de datos (regresión lineal, normas AGA: muestras en linkedin/muestras/2026-12-14_guias_ia/) pueden alternar como extras cuando Samuel lo apruebe; por defecto la extra es la guía de la semana.
 - No usar logos de las marcas de IA; el nombre va solo en texto. Sin promesas exageradas.
 
+## HERRAMIENTAS DE TABLEROS EN LAS PIEZAS DE IA Y ESTADÍSTICA (Samuel 2026-12-19) — MANDA para IA, Datos en campo y analítica
+- En toda pieza de IA o de estadística/analítica incluir, cuando aplique, las herramientas de tableros y presentaciones inteligentes: Power BI (y Copilot en Power BI), Tableau (y su IA, Tableau Agent/Pulse), Looker Studio, Qlik y parecidas. Comparar qué hace cada una, para quién sirve y qué licencia pide.
+- Licencias, precios y nombres de funciones: verificarlos con WebSearch el mismo día en la documentación oficial y poner fecha y fuente al pie. Nombres solo en texto, sin logos.
+- Muestras de estilos visuales "modo IA" (TRON, cyberpunk, táctico, sci-fi limpio, industrial, neuronal/space-ops, mecha y combinaciones) sobre un tablero de mantenimiento: linkedin/muestras/2026-12-19_estilos_ia/ (estilos.html, shot.py, vid.py). Samuel decide cuáles se adoptan; hasta entonces no cambian las piezas automáticas.
+
 ## DISEÑO DE LAS PIEZAS DE IA (referencias de LinkedIn que mandó Samuel, 2026-12-19) — MANDA para guías IA y extras de IA
 Samuel mandó publicaciones que funcionan en su feed para mejorar la presentación de las piezas de IA. Copiar la estructura, nunca el diseño ni el texto:
 1. TARJETAS IGUALES EN CUADRÍCULA (2 columnas × 3-4 filas, ej. "8 formas de sumarle IA a tu Power BI"): cada tarjeta con número + título corto, un dibujo simple de lo que hace y SIEMPRE 3 campos fijos: "Qué hace" · "MEJOR PARA" · "OJO" (la limitación real). Etiqueta tipo píldora en la esquina con el plan o licencia que necesita (verificada el mismo día). Fuente y fecha al pie ("licencias según … , dic-2026").
