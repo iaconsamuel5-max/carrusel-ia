@@ -1,0 +1,12 @@
+TÍTULO:
+Calibre del cable: aguanta la corriente, pero no la distancia
+
+DESCRIPCIÓN:
+Un cable 12 AWG soporta 20 A, pero a 30 m y 120 V pierde 7,8 V (6,5 %).
+Ejemplo con cobre a 75 °C: 12 AWG cae 6,5 %, 10 AWG cae 4,1 % y 8 AWG cae 2,6 %. Con el criterio usual de máximo 3 % en el circuito ramal, el que cumple es el 8 AWG.
+Ficha de campo #22 · IA con Samuel (valores de ejemplo)
+Suscríbete: mantenimiento explicado en 3D
+#Shorts #InstalacionesEléctricas #Cables #Electricidad #IAconSamuel
+
+ETIQUETAS:
+caída de tensión, calibre de cable, ampacidad, AWG, NTC 2050, NEC 310.16, instalaciones eléctricas, cable eléctrico, motor eléctrico, electricidad industrial, IA con Samuel
