@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mont;font-weight:700;src:url(/home/claude/bitacora/node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(/home/claude/bitacora/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Mono;font-weight:700;src:url(/home/claude/bitacora/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1350"></canvas><script>
+const W=1080,H=1350,c=document.getElementById('c'),x=c.getContext('2d');
+const ez=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
+function R(i){const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)}
+function T(s,X,Y,f,col,al,gl){x.font=f;x.fillStyle=col;x.textAlign=al||'left';if(gl){x.shadowColor=col;x.shadowBlur=gl}x.fillText(s,X,Y);x.shadowBlur=0}
+// tuberia en perspectiva: eje de (x0,y) a (x1,y), radio r, elipses de seccion con rx = r*0.35
+const SEG=[{x0:-40,x1:470,y:640,r:130},{x0:470,x1:560,y:640,r:130,r2:70},{x0:560,x1:1120,y:640,r:70}];
+function radAt(X){for(const s of SEG){if(X>=s.x0&&X<=s.x1){return s.r2?s.r+(s.r2-s.r)*(X-s.x0)/(s.x1-s.x0):s.r}}return 70}
+function pipe(t,back){x.save();
+ // cuerpo
+ x.beginPath();x.moveTo(-40,640-130);x.lineTo(470,640-130);x.lineTo(560,640-70);x.lineTo(1120,640-70);x.lineTo(1120,640+70);x.lineTo(560,640+70);x.lineTo(470,640+130);x.lineTo(-40,640+130);x.closePath();
+ if(back){const g=x.createLinearGradient(0,500,0,780);g.addColorStop(0,'rgba(120,200,255,.10)');g.addColorStop(.5,'rgba(0,40,80,.25)');g.addColorStop(1,'rgba(120,200,255,.14)');x.fillStyle=g;x.fill()}
+ else{x.strokeStyle='rgba(170,225,255,.85)';x.lineWidth=2.5;x.shadowColor='#7FD8FF';x.shadowBlur=12;x.stroke();x.shadowBlur=0;
+  // brillos
+  x.strokeStyle='rgba(255,255,255,.35)';x.lineWidth=6;x.beginPath();x.moveTo(-40,640-95);x.lineTo(470,640-95);x.lineTo(560,640-48);x.lineTo(1120,640-48);x.stroke();
+  // bridas / secciones
+  [[120,130],[470,130],[560,70],[860,70]].forEach(([X,r])=>{x.strokeStyle='rgba(170,225,255,.9)';x.lineWidth=3;x.beginPath();x.ellipse(X,640,r*.32,r+10,0,0,7);x.stroke();x.fillStyle='rgba(140,160,180,.25)';x.fill()})}
+ x.restore()}
+// particulas de gas: posicion a lo largo + angulo en la seccion
+const NP=520,PS=[];for(let i=0;i<NP;i++)PS.push({u:R(i),a:R(i+999)*Math.PI*2,rr:Math.sqrt(R(i+77)),sp:.8+.4*R(i+5)});
+function gas(t,front){x.save();x.globalCompositeOperation='lighter';
+ PS.forEach((p,i)=>{// velocidad: mayor en el tubo pequeno (continuidad)
+  let X=((p.u*1160+t*120*p.sp*(1)))%1160-40;const r=radAt(X);const k=130/r;X=((p.u*1160+t*120*p.sp*Math.min(2.2,k*.9)))%1160-40;
+  const rad=radAt(X)*.88*p.rr,a=p.a+t*1.6*p.sp+X/180;const z=Math.cos(a);if((z>0)!=front)return;
+  const Y=640+rad*Math.sin(a)*1,Xp=X+rad*z*.32;const sz=2+2.2*(z+1)/2;
+  x.fillStyle=X>520?'rgba(0,229,255,'+(.35+.35*(z+1)/2)+')':'rgba(80,190,255,'+(.3+.35*(z+1)/2)+')';x.beginPath();x.arc(Xp,Y,sz,0,7);x.fill()});
+ x.restore()}
+window.draw=function(t){const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#03070F');g.addColorStop(1,'#0B1B2E');x.fillStyle=g;x.fillRect(0,0,W,H);
+ // camara: dolly lateral leve
+ x.save();const cam=1+.05*ez(t/9);x.translate(W/2,640);x.scale(cam,cam);x.translate(-W/2-30*ez(t/9),-640);
+ // piso reflejo
+ const fl=x.createLinearGradient(0,820,0,1100);fl.addColorStop(0,'rgba(0,168,232,.12)');fl.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=fl;x.fillRect(-100,820,W+200,300);
+ x.strokeStyle='rgba(0,168,232,.08)';for(let i=-10;i<20;i++){x.beginPath();x.moveTo(i*80,820);x.lineTo(i*160-500,1350);x.stroke()}
+ // soportes
+ [[220,770],[760,710],[980,710]].forEach(([X,Y])=>{x.fillStyle='#2A3B52';x.fillRect(X-12,Y,24,840-Y+40);x.fillRect(X-50,880,100,14)});
+ pipe(t,true);gas(t,false);pipe(t,false);gas(t,true);
+ // heat haze sobre la reduccion
+ x.restore();
+ if(t>.3){const f=ez((t-.3)/.6);x.globalAlpha=f;
+  [[220,420,'P1 aguas arriba','60 psi','#7FD8FF'],[760,470,'P2 aguas abajo','58 psi','#00E5FF']].forEach(([X,Y,l,v,col],i)=>{x.strokeStyle=col;x.lineWidth=2;x.beginPath();x.moveTo(X,Y+20);x.lineTo(X,Y+90);x.stroke();x.fillStyle='rgba(3,15,30,.8)';x.fillRect(X-130,Y-62,260,84);x.strokeStyle=col+'AA';x.strokeRect(X-130,Y-62,260,84);T(l,X,Y-32,'700 20px Mono','#9FC6DD','center');T(v,X,Y+8,'800 34px Mont',col,'center',12)});
+  x.globalAlpha=1}
+ if(t>2.5){const f=ez((t-2.5)/.6);x.globalAlpha=f;T('Reducción: menos área, el gas acelera',540,900,'700 28px Mont','#FFD166','center',8);T('mismo caudal másico, más velocidad (continuidad)',540,940,'700 22px Mont','#9FC6DD','center');x.globalAlpha=1}
+ // titulos
+ T('TALLER 3D · GAS NATURAL',60,92,'700 22px Mono','#00A8E8','left',8);T('Gas fluyendo en 3D',60,160,'800 56px Mont','#FFFFFF');T('Tubería transparente · valores de ejemplo',60,204,'700 22px Mont','#7E93AA');
+ // circulo de voz (lugar para Samuel)
+ x.save();x.strokeStyle='#00A8E8';x.lineWidth=4;x.beginPath();x.arc(950,1230,80,0,7);x.stroke();x.fillStyle='rgba(0,168,232,.12)';x.fill();T('tu voz',950,1238,'700 22px Mont','#9FC6DD','center');x.restore();
+ T('Samuel Sánchez · IA con Samuel',60,1290,'700 24px Mont','#FFFFFF');
+ if(t>6.6){const f=ez((t-6.6)/.5);x.globalAlpha=f;x.fillStyle='rgba(0,0,0,.8)';x.fillRect(0,1010,W,120);T('Si el gas acelera, también sube el ruido',W/2,1062,'800 32px Mont','#fff','center');T('y la erosión: por eso importan las velocidades de diseño',W/2,1104,'700 24px Mont','#00E5FF','center',10);x.globalAlpha=1}
+};
+</script></body></html>
