@@ -499,3 +499,14 @@ Aplica a TODO texto que se pega en LinkedIn: perfil, página "IA con Samuel", gu
 - El comentario suma valor y no repite el post: pasos prácticos para aplicarlo en campo (3-4 puntos numerados), la norma o el criterio de referencia si aplica (verificado), un prompt listo para usar y una pregunta técnica para expertos.
 - Sin emojis, tono profesional y técnico, redacción humana, 500-1.000 caracteres. Sin hashtags ni enlaces. Valores no normativos marcados como "ejemplo".
 - Guárdalo también en linkedin/AAAA-MM-DD/comentario.md.
+
+## FINES DE SEMANA + "IA EN UNA IMAGEN" (Samuel 2026-12-19) — REGLA PRIORITARIA, MANDA SOBRE "Sin publicación: sábados, domingos" DE LA FASE 1
+- SÁBADO y DOMINGO SÍ se publica en LinkedIn, desde el 19-dic-2026 en adelante:
+  - MAÑANA (6:30-8:30): una FICHA. Orden: COLA del día → la línea BANCO de tipo ficha más antigua → ficha nueva de los pilares.
+  - TARDE (≈ 5 p. m.): la pieza de IA de la tarde (ver abajo). El correo del día trae las dos.
+- 25-dic, 31-dic y 1-ene siguen sin publicación salvo que Samuel diga otra cosa.
+- PIEZA DE IA DE LA TARDE: alterna dos formatos, empezando por la guía PDF:
+  (A) GUÍA PDF (portada + 4 páginas), sección "SERIE GUÍAS IA", en su orden: #5 Perplexity, #6 NotebookLM, #7 DeepSeek, #8 Meta AI, luego comparativas y guías prácticas.
+  (B) "IA EN UNA IMAGEN" (serie "IA en una imagen #N"): UNA sola imagen 1080×1350 tipo hoja de trucos que se entiende de un vistazo y se guarda. Ejemplos: "10 funciones de <IA> que casi nadie usa", "Instrucciones que sirven para <tarea>", "Cómo hacer <X> en menos de 5 segundos" (atajo o prompt de una línea), "<IA> vs <IA>: cuál para qué". Bloques numerados con ícono simple dibujado (no logos de marcas, nombre de la IA solo en texto), una línea por función y un mini prompt o atajo en recuadro. Letra grande, mucho aire, legible en el celular (mínimo ~28 px en el texto pequeño), sello de la S (poner_logo.py). Todo verificado con WebSearch el mismo día (funciones vigentes y en qué plan están); nada inventado. Se publica como imagen (no PDF). Texto del post sin emojis: gancho, qué trae la imagen, "Guárdala", pregunta y 3-5 hashtags.
+- Registro: "AAAA-MM-DD | guia_ia | EXTRA · Guías IA #N ..." o "AAAA-MM-DD | ia_imagen | EXTRA · IA en una imagen #N ...". Para saber cuál toca, mira la última pieza de la tarde en el registro y usa el otro formato.
+- De lunes a viernes, la pieza de la tarde sigue lo que Samuel decida tras la semana de prueba 14-18 dic; si no hay decisión anotada, NO se hace entre semana.
