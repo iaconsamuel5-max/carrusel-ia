@@ -473,7 +473,7 @@ Samuel mandó publicaciones que funcionan en su feed para mejorar la presentaci�
 
 ## PRUEBA DE CRECIMIENTO "TE LO MANDO ASÍ" · 16 al 29-dic-2026 (aprobada por Samuel 2026-12-15) — MANDA SOBRE EL CALENDARIO SEMANAL, LAS DURACIONES Y LAS DECISIONES DEL 13-DIC DE ESTA CUENTA
 Por qué (datos 30-nov a 15-dic): de 2.521 espectadores solo 18 visitaron el perfil (0,7 %); 75 seguidores; 2 envíos y 0 comentarios en los Reels. Vistas promedio: "Visita en 10 minutos" 1.268 (39,5 % omite, 6,2 s vistos) · otros 4 de humor 180 (53 %, 5,7 s) · 6 de frases/pareja/superación 138 (56 %, 4,2 s) · imágenes y carruseles 17. Es UN solo caso ganador: pista fuerte, no regla comprobada.
-CALENDARIO (todos los días hay un REEL, ~6 p. m.; también el domingo; NO hay carrusel, SALVO la prueba de CARRUSELES DE PAREJA del 19 al 26-dic, ver su sección; hoy 15-dic sale el reel corto que eligió Samuel, sin cambios):
+CALENDARIO (todos los días hay un REEL, desde el 20-dic a las 2:35 p. m.; también el domingo; NO hay carrusel, SALVO la prueba de CARRUSELES DE PAREJA del 19 al 26-dic, ver su sección; hoy 15-dic sale el reel corto que eligió Samuel, sin cambios):
 - LUNES, JUEVES y DOMINGO: humor, serie "COSAS DE MI MAMÁ #N" (número consecutivo, el mayor del registro + 1).
 - SÁBADO: humor libre de casa/familia/vecinos (sin número).
 - MARTES: reel corto de frase (5-7 s).
@@ -494,7 +494,7 @@ CÓMO SE EVALÚA (informes del 20 y 27-dic y evaluación del 30-dic): cada Reel 
 
 ## CARRUSELES DE PAREJA "TE LO MANDO ASÍ" · PRUEBA 19 al 26-dic-2026 (aprobada por Samuel 2026-12-19) — MANDA SOBRE "NO HAY CARRUSEL" DE LA PRUEBA DE CRECIMIENTO
 Samuel aprobó los 3 estilos (A crayón, B lápiz, C cuadrícula) y pidió probarlos 8 días, del sábado 19 al sábado 26-dic. Origen: referencias de cuentas de frases de pareja con mucho público (dibujo a crayón o lápiz, una frase por lámina, listas numeradas, planes en cuadrícula). Nada se copia: textos y dibujos 100 % originales.
-- TODOS LOS DÍAS del 19 al 26-dic: un CARRUSEL en Instagram, ADEMÁS del reel del día (el reel sigue igual). Lo publica la tarea diaria en la misma corrida, ANTES del reel.
+- TODOS LOS DÍAS del 19 al 26-dic: un CARRUSEL en Instagram, ADEMÁS del reel del día. HORARIOS (Samuel 2026-12-19, para que no compitan): REEL a las 2:35 p. m. (tarea "Te lo mando así diario: reel"; la elección del correo de ideas vale hasta la 1:30 p. m.) y CARRUSEL a las 5:38 p. m. (tarea "Te lo mando así: carrusel de pareja", que se apaga sola después del 26-dic). El 19-dic, por excepción, el carrusel sale a las 5:38 p. m. y el reel a las 7:10 p. m.
 - ROTACIÓN: 19 A · 20 B · 21 C · 22 A · 23 B · 24 C · 25 A (Navidad en pareja o en familia, tierno) · 26 B.
 - 19-dic: YA HECHO en plantillas/frases/listos/2026-12-19_carrusel_A/ (lamina_1..7.jpg, caption.txt, threads.txt). Se publica tal cual.
 - Desde el 20-dic: crear uno NUEVO con plantillas/frases/carruseles_pareja.py como base (copia la función del estilo que toca a HOY/telomando/carrusel.py y cambia textos y escenas; reutiliza o combina las escenas esc_*). Láminas 1080×1350, JPG.
