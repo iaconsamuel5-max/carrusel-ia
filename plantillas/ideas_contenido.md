@@ -473,7 +473,7 @@ Samuel mandó publicaciones que funcionan en su feed para mejorar la presentaci�
 
 ## PRUEBA DE CRECIMIENTO "TE LO MANDO ASÍ" · 16 al 29-dic-2026 (aprobada por Samuel 2026-12-15) — MANDA SOBRE EL CALENDARIO SEMANAL, LAS DURACIONES Y LAS DECISIONES DEL 13-DIC DE ESTA CUENTA
 Por qué (datos 30-nov a 15-dic): de 2.521 espectadores solo 18 visitaron el perfil (0,7 %); 75 seguidores; 2 envíos y 0 comentarios en los Reels. Vistas promedio: "Visita en 10 minutos" 1.268 (39,5 % omite, 6,2 s vistos) · otros 4 de humor 180 (53 %, 5,7 s) · 6 de frases/pareja/superación 138 (56 %, 4,2 s) · imágenes y carruseles 17. Es UN solo caso ganador: pista fuerte, no regla comprobada.
-CALENDARIO (todos los días hay un REEL, ~6 p. m.; también el domingo; NO hay carrusel; hoy 15-dic sale el reel corto que eligió Samuel, sin cambios):
+CALENDARIO (todos los días hay un REEL, ~6 p. m.; también el domingo; NO hay carrusel, SALVO la prueba de CARRUSELES DE PAREJA del 19 al 26-dic, ver su sección; hoy 15-dic sale el reel corto que eligió Samuel, sin cambios):
 - LUNES, JUEVES y DOMINGO: humor, serie "COSAS DE MI MAMÁ #N" (número consecutivo, el mayor del registro + 1).
 - SÁBADO: humor libre de casa/familia/vecinos (sin número).
 - MARTES: reel corto de frase (5-7 s).
@@ -491,6 +491,23 @@ SERIE "COSAS DE MI MAMÁ": siempre MAMÁ (delantal amarillo) e HIJO; a veces la 
 - Banco para los siguientes: "Eso no se toca, es para la visita" · tu camiseta favorita amanece convertida en trapero · la visita se fue: ahora abre la puerta de tu cuarto (secuela del ganador).
 TAREAS DE SAMUEL (recordar en el correo del día, una línea): fijar los Reels de la visita, el taladro y la reunión; presentación nueva: "Humor de casa, mamá y familia 😂 Un video nuevo cada día. Sígueme y mándaselo a tu mamá 📩"; enviar el Reel a 5 personas a las que de verdad les quede; encuesta real en historias 2 veces por semana (lunes y jueves).
 CÓMO SE EVALÚA (informes del 20 y 27-dic y evaluación del 30-dic): cada Reel se compara a las 24-48 h y al cierre. Meta: humor con mediana > 300 vistas (la mediana evita que un solo éxito engañe), omisión < 45 % y 100 seguidores. Revisar también envíos, comentarios, visitas al perfil y tipo de contenido. Al llegar a 200 seguidores, proponer a Samuel los Reels de prueba (trial_params). Después del 29-dic se sigue con este plan hasta que Samuel decida.
+
+## CARRUSELES DE PAREJA "TE LO MANDO ASÍ" · PRUEBA 19 al 26-dic-2026 (aprobada por Samuel 2026-12-19) — MANDA SOBRE "NO HAY CARRUSEL" DE LA PRUEBA DE CRECIMIENTO
+Samuel aprobó los 3 estilos (A crayón, B lápiz, C cuadrícula) y pidió probarlos 8 días, del sábado 19 al sábado 26-dic. Origen: referencias de cuentas de frases de pareja con mucho público (dibujo a crayón o lápiz, una frase por lámina, listas numeradas, planes en cuadrícula). Nada se copia: textos y dibujos 100 % originales.
+- TODOS LOS DÍAS del 19 al 26-dic: un CARRUSEL en Instagram, ADEMÁS del reel del día (el reel sigue igual). Lo publica la tarea diaria en la misma corrida, ANTES del reel.
+- ROTACIÓN: 19 A · 20 B · 21 C · 22 A · 23 B · 24 C · 25 A (Navidad en pareja o en familia, tierno) · 26 B.
+- 19-dic: YA HECHO en plantillas/frases/listos/2026-12-19_carrusel_A/ (lamina_1..7.jpg, caption.txt, threads.txt). Se publica tal cual.
+- Desde el 20-dic: crear uno NUEVO con plantillas/frases/carruseles_pareja.py como base (copia la función del estilo que toca a HOY/telomando/carrusel.py y cambia textos y escenas; reutiliza o combina las escenas esc_*). Láminas 1080×1350, JPG.
+  - A · CRAYÓN: portada "<Tema> también es…" + 5 láminas, una frase tierna por lámina con su escena + cierre naranja con "Envíaselo a…" y una pregunta. 7 láminas.
+  - B · LÁPIZ: portada "N cosas que… (y ninguna cuesta plata)" + 5 consejos numerados en gris con un solo toque rojo + cierre "¿Cuál les falta?". 7 láminas.
+  - C · CUADRÍCULA: portada + 2 láminas de 4 recuadros numerados con dibujito + cierre con pregunta. 4 láminas.
+  - Revisa TODAS las láminas con Read antes de publicar: nada cortado, encimado ni ilegible; la última frase dentro de y=1250.
+- TEMAS (banco aprobado, no repetir; anotarlos en registro_frases.md): lo que sí es amor (lo cotidiano), intimidad cotidiana, cosas que salvan una relación, planes sin plata, cómo volver a empezar después de una pelea, lo que nadie te dice de convivir, señales de que estás con la persona correcta, pequeños detalles que valen más que un regalo, lo que dos personas quieren igual ("los dos quieren lo mismo"), amor en Navidad.
+- REGLAS: nada de desnudos, sexo explícito ni insinuaciones; nada de "los hombres quieren / las mujeres quieren" ni de pelea hombres contra mujeres; sin mencionar IA ni a Samuel; pareja de personajes de personajes.py; pie "Te lo mando así · @telomandoasi".
+- PUBLICAR: Windsor instagram_create_carousel_post (cuenta 17841444215512298; primero list_actions para ver los parámetros) con las URL raw de las láminas en orden + caption: línea para enviar + UNA pregunta que se conteste con un número o una palabra + "Sigue a @telomandoasi para la de mañana" + máximo 5 hashtags. Después, create_story con la lámina 1. Antes de reintentar un fallo, revisa con get_data si ya salió (no duplicar). Facebook (álbum de fotos) y Threads (lámina 1 + texto) van a mano en el correo, con enlaces de descarga.
+- REELS: del 19 al 26-dic, el reel del VIERNES (pareja) y el del MIÉRCOLES (superación) toman su tema del banco de arriba (amor real, volver a empezar), con el formato obligatorio de siempre.
+- REGISTRO: línea en registro_frases.md "AAAA-MM-DD · carrusel estilo A/B/C · <tema> · <nº láminas> · facebook y threads: a mano".
+- EVALUACIÓN: el 27-dic una tarea compara los carruseles contra los reels de la misma semana (alcance, guardados, compartidos, seguidores, % no seguidores) y se lo manda a Samuel. Hasta que él decida, el 27-dic se vuelve al calendario de solo reels.
 
 ## YOUTUBE · PLAN DESDE 2026-12-16 (aprobado por Samuel 2026-12-15) — MANDA PARA YOUTUBE
 Datos (15-dic): 2.700 vistas, 3 suscriptores, 12 me gusta, 14 compartidos. Promedios por Short: Taller 3D 271 (2) · fichas 146 (6) · trucos de IA 104 (9; 69 sin la novena, que es de temporada). Los videos 3:4 de LinkedIn salen con el título cortado en la cuadrícula.
