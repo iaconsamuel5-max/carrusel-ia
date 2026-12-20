@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url(node_modules/@fontsource/inter/400.css);@import url(node_modules/@fontsource/inter/600.css);@import url(node_modules/@fontsource/inter/700.css);@import url(node_modules/@fontsource/inter/900.css);
+*{margin:0;box-sizing:border-box}html{background:#EEF4FA}
+body{width:1080px;height:1350px;background:transparent;color:#0F1B2D;font-family:Inter;padding:46px 52px;position:relative;overflow:hidden}
+#nb{position:absolute;left:0;top:0;z-index:-1}
+.k{font:700 22px Inter;letter-spacing:3px;color:#00A8E8}
+h1{font:900 56px/1.04 Inter;margin:10px 0 6px}h1 b{color:#00A8E8}
+.sub{font:400 26px/1.3 Inter;color:#4A5B70;margin-bottom:20px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.r{background:rgba(255,255,255,.74);backdrop-filter:blur(14px);border-radius:20px;padding:16px 18px;box-shadow:0 4px 14px rgba(15,27,45,.07);border-top:8px solid var(--a);display:flex;flex-direction:column}
+.hd{display:flex;align-items:center;gap:14px}
+.ic{width:60px;height:60px;border-radius:16px;background:var(--a);flex:none;display:flex;align-items:center;justify-content:center;position:relative}
+.ic svg{width:36px;height:36px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ic i{position:absolute;top:-8px;left:-8px;width:28px;height:28px;border-radius:50%;background:#0F1B2D;color:#fff;font:900 16px/28px Inter;text-align:center;font-style:normal}
+.tx{display:contents}
+.t{font:900 28px/1.1 Inter}
+.d{font:400 23px/1.28 Inter;color:#22324A;margin-top:10px;flex:1}
+.p{align-self:flex-start;margin-top:10px;background:#0F1B2D;color:#fff;border-radius:10px;padding:5px 12px;font:600 21px/1.3 Inter}
+.w{margin-top:16px;font:600 20px/1.3 Inter;color:#4A5B70}
+.f{position:absolute;bottom:26px;left:52px;right:52px;display:flex;justify-content:space-between;font:700 20px Inter;color:#7A8899}
+</style></head><body><canvas id="nb" width="1080" height="1350"></canvas><script>
+(function(){const g=document.getElementById('nb').getContext('2d');[[160,260,420,'#00A8E8'],[960,820,460,'#2F7BF5'],[260,1240,380,'#F2A33A']].forEach(([X,Y,r,c])=>{const q=g.createRadialGradient(X,Y,0,X,Y,r);q.addColorStop(0,c+'40');q.addColorStop(1,c+'00');g.fillStyle=q;g.fillRect(0,0,1080,1350)});
+const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};const N=[];for(let i=0;i<30;i++)N.push([R(i*3)*1080,R(i*3+1)*1350]);g.strokeStyle='#00A8E8';
+N.forEach((a,i)=>N.forEach((b,j)=>{if(j<=i)return;const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<230){g.globalAlpha=.2*(1-d/230);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}));g.globalAlpha=.35;g.fillStyle='#00A8E8';N.forEach(a=>{g.beginPath();g.arc(a[0],a[1],3,0,7);g.fill()})})();
+</script>
+<div class="k">IA EN UNA IMAGEN · #1</div>
+<h1>8 funciones de <b>ChatGPT</b> que casi nadie usa</h1>
+<div class="sub">Dónde está cada una y cómo arrancarla hoy.</div>
+<div class="g">
+
+<div class="r" style="--a:#00A8E8"><div class="hd"><div class="ic"><i>1</i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><div class="t">Instrucciones personalizadas</div></div><div class="d">Le dices una vez quién eres y cómo quieres las respuestas.</div><div class="p">Configuración › Personalización</div></div>
+
+<div class="r" style="--a:#F28C28"><div class="hd"><div class="ic"><i>2</i><svg viewBox="0 0 24 24"><path d="M3 7h7l2 2h9v10H3z"/></svg></div><div class="t">Proyectos</div></div><div class="d">Una carpeta por equipo o tema, con sus archivos e instrucciones.</div><div class="p">Barra lateral › Nuevo proyecto</div></div>
+
+<div class="r" style="--a:#2BB673"><div class="hd"><div class="ic"><i>3</i><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div><div class="t">Chat temporal</div></div><div class="d">No queda en el historial ni crea memorias.</div><div class="p">Ctrl + Shift + N</div></div>
+
+<div class="r" style="--a:#8E5CF0"><div class="hd"><div class="ic"><i>4</i><svg viewBox="0 0 24 24"><path d="M9 4a4 4 0 0 0-4 4c-2 1-2 5 0 6a4 4 0 0 0 4 6h1V4zM15 4a4 4 0 0 1 4 4c2 1 2 5 0 6a4 4 0 0 1-4 6h-1V4z"/></svg></div><div class="t">Revisar la memoria</div></div><div class="d">Mira qué guardó de ti y borra lo que no quieras.</div><div class="p">"¿Qué recuerdas de mí?"</div></div>
+
+<div class="r" style="--a:#E2445C"><div class="hd"><div class="ic"><i>5</i><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6M7.5 10h5M10 7.5v5"/></svg></div><div class="t">Investigación profunda</div></div><div class="d">Informe con fuentes citadas. Puedes editar el plan y limitar los sitios.</div><div class="p">Escribe /Deepresearch</div></div>
+
+<div class="r" style="--a:#0F1B2D"><div class="hd"><div class="ic"><i>6</i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2 2 4-4"/></svg></div><div class="t">Tareas programadas</div></div><div class="d">Recordatorios o resúmenes que se repiten solos.</div><div class="p">"Cada lunes a las 7 a. m., recuérdame…"</div></div>
+
+<div class="r" style="--a:#00A8E8"><div class="hd"><div class="ic"><i>7</i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div><div class="t">Modo estudio</div></div><div class="d">Te explica paso a paso y te pregunta en vez de darte la respuesta.</div><div class="p">Escribe @study o usa el botón +</div></div>
+
+<div class="r" style="--a:#F28C28"><div class="hd"><div class="ic"><i>8</i><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h1M10 10h1M14 10h1M18 10h0M7 14h10"/></svg></div><div class="t">Lista de atajos</div></div><div class="d">Todos los atajos de teclado en una ventana (web y escritorio).</div><div class="p">Ctrl + /   (Mac: Cmd + /)</div></div>
+</div>
+<div class="w">Los límites cambian según el plan y el país; las tareas programadas y los límites de investigación dependen del plan. Revisado el 20-dic-2026 con guías actualizadas a oct-dic 2026; menús en español pueden variar.</div>
+<div class="f"><span>Samuel Sánchez C · IA con Samuel</span><span>Guárdala</span></div>
+</body></html>

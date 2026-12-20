@@ -1,0 +1,13 @@
+TÍTULO:
+Inversor híbrido: SUB o SBU, el modo que cambia tu factura
+
+DESCRIPCIÓN:
+Mismos paneles, misma batería, mismo inversor. Cambias un ajuste y cambia lo que le compras a la red cada día. En SUB la batería queda de respaldo para los cortes; en SBU trabaja todas las noches y baja la factura, a cambio de más ciclos. Simulación didáctica de un día (15 kWh solares, 13,3 kWh de consumo, batería de 16 kWh con mínimo del 20 %): valores de ejemplo. Los nombres de los modos cambian según la marca: revisa el manual de tu inversor.
+
+IA con Samuel · Ficha de campo #23
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #EnergíaSolar #InversorHíbrido #Baterías #Fotovoltaica
+
+ETIQUETAS:
+inversor híbrido, SUB SBU, energía solar, batería litio, autoconsumo, fotovoltaica, prioridad de carga, ciclos de batería, paneles solares, mantenimiento eléctrico, IA con Samuel
