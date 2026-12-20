@@ -327,7 +327,6 @@ Cada bloque = fecha de publicación. Samuel responde el correo con 1, 2 o 3; si 
    - En pantalla: "Envíaselo a quien te ganó un aguinaldo 💛". Pregunta para el texto: "¿Qué aguinaldo juegas este año? Dilo en una palabra".
 
 ## 2026-12-19 (Te lo mando así)
-## MAÑANA (Te lo mando así)
 (MAÑANA = sábado 2026-12-19. Propuesta enviada el 18-dic por la noche. Tipo: REEL de HUMOR LIBRE de casa/familia/vecinos, sin número (calendario de "PRUEBA DE CRECIMIENTO"; la serie "Cosas de mi mamá" vuelve el domingo 20 con el #2). No hay pieza lista en plantillas/frases/listos/ para este día (serie_mama_01 ya se publicó el 17-dic). Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. Samuel responde 1, 2, 3 o su propia frase antes de las 5 p. m.; si no, se usa la ★. No repite el registro (visita en 10 minutos, taladro del vecino, grupo de la novena, quincena, "ya nos vamos") ni propuestas anteriores (buñuelos planos, foto familiar, parqueadero, natilla que volvió, control perdido, árbol sin instrucciones) ni el banco reservado para la serie de la mamá.)
 1. ★ **Papá y las lucecitas** (reel, humor de temporada · papá) — "Papá apaga todos los bombillos… y prende 300 *lucecitas* en el balcón."
    - Portada: "Papá y las *lucecitas*".
@@ -358,3 +357,22 @@ Referencias que mandó Samuel (cuentas de frases de pareja con dibujos a crayón
 - B · Lápiz + lista numerada: "5 cosas que salvan una relación (y ninguna cuesta plata)" (7 láminas).
 - C · Cuadrícula ilustrada: "8 planes de pareja para un domingo sin plata" (4 láminas, para guardar).
 Reglas que se mantienen: nada sexual explícito ni desnudos; nada de "hombres contra mujeres"; siempre "Envíaselo a…" y una pregunta con respuesta corta.
+
+## 2026-12-20 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(MAÑANA = domingo 2026-12-20. Propuesta enviada el 19-dic por la noche. Tipo: REEL de HUMOR, serie "COSAS DE MI MAMÁ #2" (en el registro la mayor es la #1, del 17-dic). Reel a las 2:35 p. m. No hay pieza lista en plantillas/frases/listos/ para este día (serie_mama_01 ya se publicó). Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. Siempre MAMÁ (delantal amarillo) e HIJO; la mamá es la heroína. Samuel responde 1, 2, 3 o su propia frase antes de la 1:30 p. m.; si no, se usa la ★. No repite el registro ni propuestas anteriores (control perdido, natilla que volvió). La 2 y la 3 salen del banco de la guía. A las 5:38 p. m. sale aparte el carrusel de pareja estilo B (lápiz), que arma otra tarea.)
+1. ★ **La ovejita del pesebre** (reel, humor de temporada) — "Moví una ovejita del pesebre un centímetro. *Mi mamá se dio cuenta.*"
+   - Portada: "¿Quién movió la *oveja*?".
+   - Mini historia: el HIJO, de puntillas frente al pesebre, empuja una ovejita mientras la MAMÁ está de espaldas en la cocina, al fondo, revolviendo la natilla; el contador "Distancia: 0 → 1 cm" avanza con una regla. Sorpresa (2,7 s): sin voltear, la mamá grita "¡Pon esa oveja donde estaba!" y al hijo se le paran los pelos; la ovejita vuelve sola a su sitio con un "¡tin!".
+   - Por qué la enviarían: todas las mamás tienen ese "radar" para el pesebre y la casa; se lo mandan a la mamá con "eres tú" o al hermano que siempre la regaña. Es diciembre puro y la mamá queda como heroína.
+   - En pantalla: "Envíaselo a tu mamá (ella todo lo ve) 🐑". Pregunta para el texto: "¿Quién arma el pesebre en tu casa? Dilo en una palabra".
+2. **Para la visita** (reel, humor de casa) — "Hay galletas en la casa… pero son *para la visita*."
+   - Portada: "Son para la *visita*".
+   - Mini historia: el HIJO abre la alacena y ve una lata de galletas brillando; el contador "Días esperando la visita" sube 1 → 30 mientras a la lata le sale polvo y él la mira con hambre. Sorpresa (2,8 s): por fin suena el timbre, la MAMÁ abre la lata con orgullo y la visita dice "Ay no, gracias, ya comí"; la mamá la guarda otra vez y el hijo cae de rodillas.
+   - Por qué la enviarían: en casi todas las casas hay algo que "no se toca, es para la visita"; se lo mandan a la mamá o al grupo de la familia.
+   - En pantalla: "Envíaselo a quien guarda todo para la visita 🍪". Pregunta para el texto: "¿Qué no se podía tocar en tu casa? Dilo en una palabra".
+3. **Mi camiseta favorita** (reel, humor de casa) — "Busqué mi camiseta favorita toda la mañana. Mi mamá *trapeaba con ella*."
+   - Portada: "¿Y mi *camiseta*?".
+   - Mini historia: el HIJO vacía el clóset y los cajones; el reloj corre de 8:00 a 11:00 a. m. y el contador "Cajones revisados" sube 1 → 6 mientras la ropa vuela. Sorpresa (2,8 s): la MAMÁ pasa trapeando la sala y el trapero tiene el estampado de su camiseta; ella, tranquila: "¿Esa? Ya estaba vieja". Él se queda con la boca abierta y el perro le trae la otra manga.
+   - Por qué la enviarían: a todos nos han convertido una camiseta en trapo; se lo mandan al hermano o a la mamá. Humor con cariño, sin burlarse de ella.
+   - En pantalla: "Envíaselo a quien perdió una camiseta así 😂". Pregunta para el texto: "¿Qué prenda tuya terminó de trapo? Dilo en una palabra".
