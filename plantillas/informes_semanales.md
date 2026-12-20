@@ -196,3 +196,43 @@ Sin datos (Windsor estaba en pausa y ahora la página quedó desconectada).
 - LinkedIn: la caída es contra una semana viral; aun así ninguna pieza nueva pasó de 283 impresiones y la mayor parte del alcance vino de la Ficha #8 vieja. Ninguna pieza publicada en el perfil fue de bombas/motores (la de bomba, Taller 3D #2, no se subió al perfil) — hipótesis: por eso faltó alcance. Los seguidores sí crecieron (+≈200).
 - Instagram: el humor de casa/familia con situación reconocible arrasa (visita en 10 min = 7 veces cualquier otra, menor omisión). Las imágenes casi no se reparten (18 vistas). Cero guardados y compartidos y no suma seguidores.
 - YouTube: canal pequeño (3 suscriptores); el 3D de la reguladora rindió mejor allá que la ficha de cuaderno. Faltan por subir 3 piezas de la semana.
+
+## Semana 2026-12-14 → 2026-12-20
+
+📸 No llegaron capturas del PERFIL personal de LinkedIn ni de YouTube (búsqueda en sasanchez00@uan.edu.co, últimos 4 días). Windsor solo tiene Instagram conectado (ni YouTube ni la página de LinkedIn).
+
+### LinkedIn — PERFIL PERSONAL (Samuel Sánchez C) — principal
+PENDIENTE: no llegaron capturas. Base de comparación: 7-13 dic = 2.440 impresiones, 1.393 alcanzados, 859 seguidores.
+Publicado en la semana (según linkedin_registro.md, a mano): 14 Datos en campo #2 bomba avisó 60 h + Guía IA #1 ChatGPT · 15 Taller 3D #3 contactor + Guía IA #2 Gemini · 16 Ficha #27 rodamiento + Guía IA #3 Copilot · 17 Ficha #18 purga de la torre + Guía IA #4 Claude · 18 Gemelo digital #1 bomba centrífuga · 19 Ficha #22 calibre/distancia + Ficha #28 paneles o red + Guía IA #5 Perplexity · 20 Ficha #23 SUB o SBU + IA en una imagen #1.
+
+### LinkedIn — página (secundario)
+Sin datos (desconectada de Windsor desde el 13-dic).
+
+### YouTube Shorts
+PENDIENTE: no llegaron capturas y Windsor no tiene YouTube conectado. Comparación con Instagram: no aplica (contenidos distintos desde el 30-nov).
+
+### Instagram (@telomandoasi) — Windsor
+| Métrica | 14-20 dic | 7-13 dic |
+|---|---|---|
+| Vistas totales | 3.504 | 1.988 (+76 %) |
+| Vistas de no seguidores | 3.278 (94 %) | 1.678 |
+| Me gusta / guardados / compartidos / comentarios | 33 / 1 / 3 / 0 | 18 / 0 / 0 / 0 |
+| Seguidores | 73 | 75 (−2) |
+
+| Fecha (hora Col.) | Tipo | Tema | Vistas | Alcance | Me gusta | Guard./Comp. | Prom. visto | Omisión |
+|---|---|---|---|---|---|---|---|---|
+| 19-dic 7:16 p. m. | Reel humor | Papá y las lucecitas | 2.386 | 1.324 | 25 | 0/2 | 8,2 s | 40 % |
+| 17-dic 5:40 p. m. | Reel humor | Cosas de mi mamá #1: "Ya nos vamos" | 632 | 445 | 2 | 0/1 | 6,5 s | 37 % |
+| 18-dic 5:42 p. m. | Reel ellos | ¿Ya llegaste? | 155 | 107 | 1 | 0/0 | 5,7 s | 49 % |
+| 15-dic 8:57 p. m. | Reel informativo | Salario mínimo 2027 | 143 | 115 | 1 | 0/0 | 5,6 s | 75 % |
+| 14-dic 5:42 p. m. | Reel ellas | Los aretes | 130 | 114 | 2 | 0/0 | 3,9 s | 63 % |
+| 15-dic 5:41 p. m. | Reel corto pareja | La misma mesa | 125 | 101 | 1 | 0/0 | 3,8 s | 70 % |
+| 19-dic 5:40 p. m. | Carrusel A | Intimidad también es… | 22 | 8 | 0 | 0/0 | — | — |
+| 16-dic 5:43 p. m. | Reel superación | El año no salió como querías | 9 | 6 | 0 | 0/0 | 4,7 s | 83 % |
+Todas las piezas de registro_frases.md (14-19 dic) aparecen en los datos; el reel del salario mínimo no está en el registro. El reel del 20-dic (2:35 p. m.) aún no salía al hacer el informe. Comentarios: 0.
+Prueba de crecimiento: humor desde el 11-dic mediana 951 (meta > 300 ✅), omisión 37-40 % en los 3 mejores (meta < 45 % ✅), seguidores 73 (meta 100 ❌).
+
+### Conclusiones
+- Instagram: el humor de familia multiplica por 7 a las frases (mediana 951 vs 128) y retiene mejor; el mejor reel de la cuenta hasta hoy es "Papá y las lucecitas". Pero las vistas no se convierten en seguidores (−2).
+- Carrusel de pareja: 22 vistas, como todos los carruseles; se evalúa el 27-dic.
+- LinkedIn perfil y YouTube: sin datos, sin conclusiones.
