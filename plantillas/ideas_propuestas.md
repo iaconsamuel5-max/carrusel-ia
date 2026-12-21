@@ -376,3 +376,22 @@ Reglas que se mantienen: nada sexual explícito ni desnudos; nada de "hombres co
    - Mini historia: el HIJO vacía el clóset y los cajones; el reloj corre de 8:00 a 11:00 a. m. y el contador "Cajones revisados" sube 1 → 6 mientras la ropa vuela. Sorpresa (2,8 s): la MAMÁ pasa trapeando la sala y el trapero tiene el estampado de su camiseta; ella, tranquila: "¿Esa? Ya estaba vieja". Él se queda con la boca abierta y el perro le trae la otra manga.
    - Por qué la enviarían: a todos nos han convertido una camiseta en trapo; se lo mandan al hermano o a la mamá. Humor con cariño, sin burlarse de ella.
    - En pantalla: "Envíaselo a quien perdió una camiseta así 😂". Pregunta para el texto: "¿Qué prenda tuya terminó de trapo? Dilo en una palabra".
+
+
+## 2026-12-21 (Te lo mando así)
+(MAÑANA = lunes 2026-12-21. Propuesta enviada el 20-dic por la noche. Tipo: REEL de HUMOR, serie "COSAS DE MI MAMÁ #3" (en el registro la mayor es la #2, del 20-dic). Reel a las 2:35 p. m. No hay pieza lista en plantillas/frases/listos/ para este día. Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. Siempre MAMÁ (delantal amarillo) e HIJO; la mamá es la heroína. Las 3 siguen la lección del 20-dic: un familiar que se contradice en casa, en temporada, sin pantalla de celular. Samuel responde 1, 2, 3 o su propia frase antes de la 1:30 p. m.; si no, se usa la ★. A las 5:38 p. m. sale aparte el carrusel de pareja estilo C (cuadrícula), que arma otra tarea.)
+1. ★ **El regalo escondido** (reel, humor de temporada) — "“Este año no quiero regalos”, dijo mi mamá. *Ya revisó todas las bolsas.*"
+   - Portada: "No quiero *regalos*".
+   - Mini historia: la MAMÁ, con cara de inocente, busca por toda la sala: detrás del sofá, bajo el árbol, dentro del clóset; las bolsas vuelan y el contador "Bolsas revisadas" sube 0 → 9 desde el cuadro 0, mientras el HIJO la mira escondido detrás del árbol. Sorpresa (2,8 s): abre la última bolsa y sale un resorte con una nota: "Sabía que ibas a buscar aquí, mamá 💛". Ella se pone roja y suelta la risa; el hijo asoma con el regalo de verdad en la mano.
+   - Por qué la enviarían: muchas mamás dicen "no me regalen nada" y luego preguntan qué hay en la bolsa; se la mandan a la mamá con "eres tú" o a los hermanos para ponerse de acuerdo en el regalo. Faltan 4 días para Navidad.
+   - En pantalla: "Envíaselo a tu mamá (la que no quiere nada) 🎁". Pregunta para el texto: "¿Qué le vas a regalar a tu mamá? Dilo en una palabra".
+2. **Coman poquito** (reel, humor de novena) — "“Coman poquito, que falta la novena”, dijo mi mamá. *Sirvió tres platos.*"
+   - Portada: "Coman *poquito*".
+   - Mini historia: el HIJO se sienta con un plato pequeño; la MAMÁ sirve y sirve: arroz, carne, papa, natilla, buñuelos; la torre de comida crece y el contador "Poquito" sube 1 → 3 platos desde el cuadro 0. Sorpresa (2,8 s): la torre le tapa la cara al hijo, suena el timbre de la novena y la mamá, con todo el cariño, le pone un buñuelo en la punta como estrella de árbol: "¿Y por qué tan poquito?".
+   - Por qué la enviarían: en casi todas las casas "poquito" es un plato lleno y así dicen "te quiero"; se la mandan a la mamá o al grupo de la familia.
+   - En pantalla: "Envíaselo a quien te sirve “poquito” 🍽️". Pregunta para el texto: "¿Cuántos buñuelos te comes en una novena? Dime el número".
+3. **Sonó su canción** (reel, humor de casa) — "Mi mamá apagó la música: “ya es tarde”. *Sonó su canción.*"
+   - Portada: "Sonó su *canción*".
+   - Mini historia: sala con luces de Navidad, el HIJO baila; el reloj corre de 10:00 a 12:00 y la MAMÁ sale seria, en pantuflas, a apagar el parlante. Sorpresa (2,6 s): del parlante salen unas notas doradas, a ella se le abren los ojos, el volumen salta de 0 a 10 y termina bailando con la escoba mientras el hijo se queda con la boca abierta. (Música propia, sin usar ni nombrar canciones reales.)
+   - Por qué la enviarían: toda mamá tiene una canción que le quita el sueño; se la mandan a la mamá o a la tía que siempre arma el baile.
+   - En pantalla: "Envíaselo a la que baila en tu casa 💃". Pregunta para el texto: "¿Quién baila más en tu casa? Dilo en una palabra".
