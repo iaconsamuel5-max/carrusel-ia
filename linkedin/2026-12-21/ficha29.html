@@ -1,0 +1,135 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Raj;src:url(node_modules/@fontsource/rajdhani/files/rajdhani-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Raj;src:url(node_modules/@fontsource/rajdhani/files/rajdhani-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Int;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2);font-weight:700}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1440px;overflow:hidden;background:linear-gradient(#15181C,#2A3038);position:relative}
+#bg{position:absolute;left:0;top:236px;width:1080px;height:600px}
+#gl{position:absolute;left:0;top:236px}#hud{position:absolute;left:0;top:0}
+</style><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="bg" width="1080" height="600"></canvas><canvas id="gl" width="1080" height="600"></canvas><canvas id="hud" width="1080" height="1440"></canvas>
+<script type="module">
+// Ficha de campo #29: dos bombas en paralelo. Escena 3D protagonista (three.js) + caudalimetro + curva Q-H + repaso.
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const W=1080,GH=600,GY=236;
+const R=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,alpha:true,preserveDrawingBuffer:true});
+R.setPixelRatio(1);R.setSize(W,GH,false);R.shadowMap.enabled=true;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.1;R.localClippingEnabled=true;
+const scene=new THREE.Scene();scene.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.03).texture;
+const cam=new THREE.PerspectiveCamera(21.8,W/GH,.1,200);
+const key=new THREE.DirectionalLight(0xffffff,2.3);key.position.set(5,11,9);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-9,right:9,top:8,bottom:-6});scene.add(key);
+const fill=new THREE.DirectionalLight(0xffb866,.7);fill.position.set(-8,3,-3);scene.add(fill);
+const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const cP=new THREE.Plane(new THREE.Vector3(-1,0,0),0),cL=new THREE.Plane(new THREE.Vector3(1,0,0),0);
+const mt=(c,m,r,o={})=>new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:r,clippingPlanes:[cP],...o});
+const M={skid:mt(0x39444e,.6,.55),motor:mt(0x1f5fa8,.45,.42),pump:mt(0xd9771a,.45,.42),steel:mt(0xa7b0b9,.9,.32),dark:mt(0x1a1d21,.5,.6),guard:mt(0xe8b021,.3,.5),bolt:mt(0x50565c,.85,.4),
+ glass:mt(0xbfe4ff,.1,.08,{transparent:true,opacity:.22,depthWrite:false,side:THREE.DoubleSide}),meter:mt(0x2b6fc4,.4,.4)};
+const lineM=new THREE.LineBasicMaterial({color:0xdcebff,transparent:true,opacity:.5,clippingPlanes:[cL]});
+const cx=(a,b,l,s=48)=>{const g=new THREE.CylinderGeometry(a,b,l,s);g.rotateZ(Math.PI/2);return g},cy=(a,b,l,s=48)=>new THREE.CylinderGeometry(a,b,l,s);
+const cz=(a,b,l,s=48)=>{const g=new THREE.CylinderGeometry(a,b,l,s);g.rotateX(Math.PI/2);return g};
+function add(p,geo,mat,x,y,z,edge=true){const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);if(mat!==M.glass){m.castShadow=m.receiveShadow=true}p.add(m);
+ if(edge)m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo,6),lineM));return m}
+function pump(px){const g=new THREE.Group();g.position.x=px;scene.add(g);const a=(...q)=>add(g,...q);
+ a(new THREE.BoxGeometry(4.6,.22,1.5),M.skid,0,-.11,0);
+ a(new THREE.BoxGeometry(1.5,.4,.9),M.motor,-1.15,.2,0);a(cx(.58,.58,1.7),M.motor,-1.15,.82,0);
+ for(let i=0;i<14;i++){const q=i/14*Math.PI*2;a(new THREE.BoxGeometry(1.5,.05,.05),M.motor,-1.15,.82+.6*Math.sin(q),.6*Math.cos(q),false)}
+ a(cx(.61,.61,.25),M.dark,-2.1,.82,0);a(cx(.61,.61,.06),M.steel,-1.95,.82,0);a(new THREE.BoxGeometry(.5,.32,.5),M.motor,-1,1.52,0);
+ a(cx(.13,.13,.35),M.steel,-.13,.82,0);
+ const cpl=new THREE.Group();cpl.position.set(.15,.82,0);g.add(cpl);add(cpl,cx(.29,.29,.2,6),M.guard,-.12,0,0);add(cpl,cx(.29,.29,.2,6),M.steel,.12,0,0);
+ a(new THREE.BoxGeometry(.7,.62,.55),M.pump,.75,.31,0);a(cx(.36,.36,.7),M.pump,.75,.82,0);
+ a(cx(.9,.9,.55,64),M.pump,1.45,.92,0);a(cx(.6,.75,.25),M.pump,1.83,.92,0);a(new THREE.BoxGeometry(.5,.55,.6),M.pump,1.45,.28,0);
+ a(cx(.36,.36,.4),M.pump,2.1,.92,0);a(cx(.48,.48,.1),M.steel,2.33,.92,0);
+ a(cy(.28,.28,.75),M.pump,1.45,1.95,0);a(cy(.42,.42,.1),M.steel,1.45,2.33,0);
+ // valvula de retencion
+ a(cy(.42,.42,.1),M.steel,1.45,2.44,0);a(cy(.36,.36,.62),M.steel,1.45,2.8,0);a(cy(.42,.42,.1),M.steel,1.45,3.16,0);a(cz(.2,.2,.5),M.steel,1.45,2.8,.3);
+ const led=new THREE.Mesh(new THREE.SphereGeometry(.13,20,12),new THREE.MeshBasicMaterial({color:0xff4d4d,clippingPlanes:[cP]}));led.position.set(1.45,2.8,.6);g.add(led);
+ return {g,cpl,led}}
+const X1=-3.05,X2=2.55,D=1.45,HY=3.75;const P1=pump(X1),P2=pump(X2);
+// tuberia de vidrio
+const jx1=X1+D,jx2=X2+D,XE=9.6,XM=6.3;
+add(scene,cy(.24,.24,.55),M.glass,jx1,3.45,0,false);add(scene,cy(.24,.24,.55),M.glass,jx2,3.45,0,false);
+add(scene,cx(.3,.3,XE-jx1+.3),M.glass,(XE+jx1-.3)/2,HY,0,true);add(scene,cx(.36,.36,.08),M.steel,jx1-.32,HY,0);
+// caudalimetro electromagnetico
+add(scene,cx(.5,.5,.1),M.steel,XM-.55,HY,0);add(scene,cx(.5,.5,.1),M.steel,XM+.55,HY,0);add(scene,cx(.46,.46,1),M.meter,XM,HY,0);
+add(scene,cy(.09,.09,.35),M.steel,XM,HY+.6,0);add(scene,new THREE.BoxGeometry(.95,.62,.5),M.meter,XM,HY+1.02,0);add(scene,new THREE.BoxGeometry(.78,.42,.04),M.dark,XM,HY+1.03,.26);
+// succion hacia un colector atras
+const zS=-1.7;[X1,X2].forEach(p=>{const x=p+2.62;add(scene,cx(.3,.3,.5),M.glass,p+2.55,.92,0,false);add(scene,cz(.3,.3,-zS),M.glass,x+.1,.92,zS/2,false)});
+add(scene,cx(.34,.34,16),M.glass,0,.92,zS,true);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(60,40),new THREE.ShadowMaterial({opacity:.42}));floor.rotation.x=-Math.PI/2;floor.position.y=-.23;floor.receiveShadow=true;scene.add(floor);
+// agua: particulas por tramos
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);const wG=new THREE.SphereGeometry(.085,10,8),wM=new THREE.MeshBasicMaterial({color:0x35b6ff,clippingPlanes:[cP]});
+function path(pts,n){const c=new THREE.CurvePath();for(let i=0;i<pts.length-1;i++)c.add(new THREE.LineCurve3(pts[i],pts[i+1]));const L=c.getLength();const m=[];for(let i=0;i<n;i++){const q=new THREE.Mesh(wG,wM);q.userData.o=[(Math.sin(i*91.7)*.5),(Math.sin(i*47.3)*.5)];scene.add(q);m.push(q)}
+ return {upd(s,vis){m.forEach((q,i)=>{q.visible=vis;if(!vis)return;const p=c.getPointAt(((s/L+i/n)%1+1)%1);q.position.set(p.x+q.userData.o[0]*.16,p.y+q.userData.o[1]*.24,p.z+q.userData.o[1]*.2)})}}}
+const S1=path([V(-8,.92,zS),V(X1+2.72,.92,zS),V(X1+2.72,.92,0),V(X1+2.3,.92,0)],26),S2=path([V(-8,.92,zS),V(X2+2.72,.92,zS),V(X2+2.72,.92,0),V(X2+2.3,.92,0)],40);
+const F1=path([V(jx1,3.2,0),V(jx1,HY,0),V(XE,HY,0)],62),F2=path([V(jx2,3.2,0),V(jx2,HY,0),V(XE,HY,0)],34);
+// ---------- hidraulica (misma bomba de las fichas 4 y 8) ----------
+const k=.005,r=.004,ETA=.7;const Hp=(q,n)=>50-k*(q/n)**2,Hs=q=>10+r*q*q;
+const Q1=Math.sqrt(40/(k+r)),Q2=Math.sqrt(40/(k/4+r));const kW=(q,h)=>q*h*9.81/3600/ETA;
+const T2=5.4;                                     // arranca la segunda bomba
+const u2=t=>ez((t-T2)/1.8);const Qt=t=>t<1.6?0:Q1*ez((t-1.6)/1)+(Q2-Q1)*u2(t);
+const n2=t=>1/(1-(0)) ;
+const q1=t=>{const Q=Qt(t);return Q-(Q2/2)*u2(t)},q2=t=>(Q2/2)*u2(t);
+const acc=(f)=>{const a=[0];for(let i=1;i<=18*60;i++)a.push(a[i-1]+f(i/60)/60);return t=>{const i=Math.min(a.length-1,Math.max(0,t*60));const j=Math.floor(i);return lerp(a[j],a[Math.min(j+1,a.length-1)],i-j)}};
+const A1=acc(q1),A2=acc(q2),AR2=acc(t=>ez((t-T2)/1.2)),AR1=acc(t=>ez((t-1.5)/.8));
+// ---------- HUD ----------
+const h=document.getElementById('hud').getContext('2d'),bg=document.getElementById('bg').getContext('2d');
+const fm=(v,d=1)=>v.toFixed(d).replace('.',',');const AM='#FF9F1C',YE='#FFD166',BL='#4CC2FF';
+function rr(x,y,w,hh,r,f,s,lw=3){h.beginPath();h.roundRect(x,y,w,hh,r);if(f){h.fillStyle=f;h.fill()}if(s){h.lineWidth=lw;h.strokeStyle=s;h.stroke()}}
+function T(s,x,y,sz,col,al='left',wt=700,ff='Raj'){h.font=`${wt} ${sz}px ${ff}`;h.fillStyle=col;h.textAlign=al;h.textBaseline='alphabetic';h.fillText(s,x,y)}
+const v3=new THREE.Vector3();const pr=(x,y,z)=>{v3.set(x,y,z).project(cam);return [(v3.x+1)/2*W,(1-v3.y)/2*GH+GY]};
+function tag(s,x,y,col,fg='#111',sz=27){h.font=`700 ${sz}px Raj`;const w=h.measureText(s).width+30;rr(x-w/2,y-23,w,44,10,col);T(s,x,y+9,sz,fg,'center')}
+function alpha(a,f){if(a<=0)return;h.save();h.globalAlpha=a;f();h.restore()}
+const ETAPAS=[[1.5,T2-.1,'Una bomba encendida','66,7 m³/h con 7,2 kW en el eje'],
+ [T2,9.4,'Enciendes la segunda','Esperabas 133. Llegan 87,3 m³/h'],
+ [9.4,13.2,'¿Por qué? La misma tubería','Más caudal es más fricción, y crece con Q²']];
+function hud(t){h.clearRect(0,0,1080,1440);
+ h.save();h.beginPath();h.rect(0,0,1080,14);h.clip();h.fillStyle='#111';h.fillRect(0,0,1080,14);h.fillStyle=AM;for(let i=-1;i<26;i++){h.beginPath();h.moveTo(i*46,14);h.lineTo(i*46+23,14);h.lineTo(i*46+37,0);h.lineTo(i*46+14,0);h.fill()}h.restore();
+ rr(60,38,342,46,23,null,AM);T('FICHA DE CAMPO · BOMBAS',231,70,25,AM,'center');T('Ficha #29',1020,74,42,'#fff','right');
+ T('Dos bombas ',60,146,72,'#fff');h.font='700 72px Raj';const w0=h.measureText('Dos bombas ').width;T('no dan el doble',60+w0,146,72,AM);
+ T('Pagas 91 % más de potencia y llega 31 % más de agua.',60,192,36,'#D5DCE4','left',500);
+ h.strokeStyle=AM;h.lineWidth=4;h.strokeRect(2,GY,1076,GH);
+ T('Simulación 3D · ejemplo',1056,GY+GH-18,24,'#C9D3DE','right',500);
+ if(t<1.7)alpha(1-ez((t-1.2)/.5),()=>T('PLANO: DOS BOMBAS EN PARALELO',30,GY+42,30,'#DCEBFF'));
+ // etiquetas 3D
+ alpha(ez((t-2)/.5)*(1-ez((t-13)/.3)),()=>{let p=pr(X1-1.15,-.2,.9);tag('BOMBA 1 · EN MARCHA',p[0]+60,p[1]+38,'#7BE0A2');
+  p=pr(X2-1.15,-.2,.9);const on=t>T2;tag(on?'BOMBA 2 · EN MARCHA':'BOMBA 2 · APAGADA',p[0]+60,p[1]+38,on?'#7BE0A2':'#B9C2CC');
+  p=pr(XM,HY+1.5,0);tag('CAUDALÍMETRO',p[0]-28,p[1]-22,YE);
+  p=pr(jx2-.4,2.8,0);tag(on?'retención abierta':'retención cerrada',p[0]-125,p[1],on?'#7BE0A2':'#FF8A8A','#111',25)});
+ // pantalla del caudalimetro en 3D
+ {const a=pr(XM-.36,HY+1.2,.29),b=pr(XM+.36,HY+.86,.29);if(t>1.9){rr(a[0],a[1],b[0]-a[0],b[1]-a[1],3,'#C9D6C3');T(fm(Qt(t)),(a[0]+b[0])/2,b[1]-5,Math.round((b[1]-a[1])*.85),'#10331c','center')}}
+ // franja de etapa
+ ETAPAS.forEach(([a,b,s,d])=>alpha(ez((t-a)/.3)*(1-ez((t-b)/.2)),()=>{rr(30,852,1020,112,14,'#232930');h.fillStyle=AM;h.fillRect(30,852,9,112);T(s,60,898,42,AM);T(d,60,944,38,'#fff','left',500)}));
+ if(t<1.5)alpha(1-ez((t-1.2)/.3),()=>{rr(30,852,1020,112,14,'#232930');h.fillStyle=AM;h.fillRect(30,852,9,112);T('Mismas bombas, misma tubería',60,898,42,AM);T('¿Cuánto sube el caudal al encender la segunda?',60,944,38,'#fff','left',500)});
+ // instrumento
+ const Q=Qt(t),u=u2(t),H=Q>1?lerp(Hs(Q),Hs(Q),1):0,P=t<1.6?0:kW(Q,Hs(Q))*ez((t-1.6)/1);
+ const inst=(y,t1,val,un,col)=>{rr(30,y,400,158,16,'#0F1215','#4A5563');T(t1,54,y+34,25,YE);rr(50,y+46,360,96,8,'#C9D6C3');h.font='700 82px Raj';T(val,275,y+124,86,col,'right');T(un,288,y+122,36,'#26352a')};
+ inst(982,'CAUDALÍMETRO · TOTAL',fm(Q),'m³/h','#0b3a1b');inst(1152,'MEDIDOR · POTENCIA EN EL EJE',fm(P),'kW',u>.5?'#9b1c1c':'#0b3a1b');
+ // grafica
+ const GX=520,GT=1030,GWd=490,GHt=228,sx=q=>GX+q/140*GWd,sy=v=>GT+GHt-v/60*GHt;
+ rr(446,982,604,328,16,'#FFFDF7',AM);T('Altura (m)',462,1015,25,'#333');T('Caudal (m³/h)',1030,1015,25,'#333','right');
+ h.strokeStyle='#D9D4C6';h.lineWidth=1.5;[0,20,40,60].forEach(v=>{h.beginPath();h.moveTo(GX,sy(v));h.lineTo(GX+GWd,sy(v));h.stroke();T(v,GX-10,sy(v)+8,23,'#444','right')});[0,40,80,120].forEach(v=>T(v,sx(v),GT+GHt+28,23,'#444','center'));
+ h.strokeStyle='#222';h.lineWidth=3;h.beginPath();h.moveTo(GX,GT);h.lineTo(GX,GT+GHt);h.lineTo(GX+GWd,GT+GHt);h.stroke();
+ const cur=(f,qm,col,w=5,dash)=>{h.strokeStyle=col;h.lineWidth=w;h.setLineDash(dash||[]);h.beginPath();let first=1;for(let q=0;q<=qm;q+=1){const y=f(q);if(y<0||y>60)break;first?h.moveTo(sx(q),sy(y)):h.lineTo(sx(q),sy(y));first=0}h.stroke();h.setLineDash([])};
+ const g=ez((t-1.6)/1);cur(q=>Hp(q,1),100*g,'#E07A00',5);cur(Hs,112*g,'#1F6FC0',5);
+ if(g>.9){T('1 bomba',sx(76),sy(8),25,'#B85F00','right');T('sistema',sx(100),sy(56),25,'#1F6FC0','right')}
+ if(t>T2){const q=ez((t-T2)/1.6);cur(x=>Hp(x,2),140*q,'#C0262D',5);if(q>.9)T('2 bombas',sx(139),sy(37),25,'#C0262D','right')}
+ if(g>.95){const pt=(q,hh,c,rd=11)=>{h.beginPath();h.arc(sx(q),sy(hh),rd,0,7);h.fillStyle=c;h.fill();h.lineWidth=3;h.strokeStyle='#fff';h.stroke()};
+  if(u>0){pt(Q1,Hs(Q1),'#E07A00',8);}
+  if(t>9.4){alpha(ez((t-9.4)/.4),()=>{h.setLineDash([7,6]);h.strokeStyle='#666';h.lineWidth=3;h.beginPath();h.moveTo(sx(Q1),sy(Hs(Q1)));h.lineTo(sx(Q2),sy(Hs(Q1)));h.lineTo(sx(Q2),sy(Hs(Q2)));h.stroke();h.setLineDash([]);T('+12,7 m',sx(Q2)+10,sy(29),27,'#C0262D')})}
+  pt(Q,Hs(Q),u>.5?'#C0262D':'#E07A00',12+2*Math.sin(t*6))}
+ // repaso guiado
+ alpha(ez((t-13.2)/.35),()=>{rr(20,846,1040,474,18,'#171B20',AM,4);T('REPASO',540,896,40,AM,'center');
+  const it=[['1','El caudal sube 31 %, no 100 %','66,7 a 87,3 m³/h con la misma tubería'],['2','La potencia sube 91 %','7,2 a 13,8 kW: cada m³ cuesta 46 % más'],['3','Antes de comprar otra bomba','cruza las curvas: ¿es fricción o falta bomba?']];
+  it.forEach((q,i)=>{const t0=13.5+i*1.25;alpha(ez((t-t0)/.3),()=>{const y=914+i*132,on=t<t0+1.25||i==2;rr(44,y,992,120,14,on?'#343C46':'#232930',on?YE:null);T(q[0],92,y+82,66,AM,'center');T(q[1],140,y+52,43,'#fff');T(q[2],140,y+97,36,'#D5DCE4','left',500)})})});
+ T('Samuel Sánchez · ',60,1398,32,'#fff');h.font='700 32px Raj';T('IA con Samuel',60+h.measureText('Samuel Sánchez · ').width,1398,32,AM);T('Guárdala para el taller',1020,1398,32,'#fff','right')}
+function back(f){const a=[11,59,140],b=[27,33,40];const c=a.map((v,i)=>Math.round(lerp(v,b[i],f)));bg.fillStyle=`rgb(${c})`;bg.fillRect(0,0,W,GH);
+ bg.globalAlpha=1-f;bg.strokeStyle='rgba(220,235,255,.22)';bg.lineWidth=1;for(let i=0;i<W;i+=30){bg.beginPath();bg.moveTo(i,0);bg.lineTo(i,GH);bg.stroke()}for(let i=0;i<GH;i+=30){bg.beginPath();bg.moveTo(0,i);bg.lineTo(W,i);bg.stroke()}bg.globalAlpha=f;
+ const g=bg.createRadialGradient(540,260,40,540,300,700);g.addColorStop(0,'#5b6a7a');g.addColorStop(1,'rgba(20,24,30,0)');bg.fillStyle=g;bg.fillRect(0,0,W,GH);bg.globalAlpha=1}
+window.draw=t=>{const s=ez((t-.9)/1.3),x=lerp(-9,11,s);cP.constant=x;cL.constant=-x;back(s);
+ const o=.05*Math.sin(t*.35);const z=ez((t-T2-.2)/2)*(1-ez((t-9.2)/1.5));
+ cam.position.set(1.6+22*Math.sin(.17+o)+z*.6,7.2-z*.4,25.5-z*2.2);cam.lookAt(1.5+z*.35,1.85,0);floor.material.opacity=.42*s;
+ P1.cpl.rotation.x=AR1(t)*19;P2.cpl.rotation.x=AR2(t)*19;P1.led.material.color.set(t>1.7?0x4cff8f:0xff4d4d);P2.led.material.color.set(t>T2+.3?0x4cff8f:0xff4d4d);
+ const sc=.055;S1.upd(A1(t)*sc,t>1.6);F1.upd(A1(t)*sc,t>1.6);S2.upd(A2(t)*sc,t>T2);F2.upd(A2(t)*sc,t>T2+.3);
+ R.render(scene,cam);hud(t)};
+for(const f of ['500 30px Raj','700 30px Raj'])await document.fonts.load(f);
+window.draw(0);window.READY=true;
+</script></body></html>

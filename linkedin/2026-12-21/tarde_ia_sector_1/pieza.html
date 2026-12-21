@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url(node_modules/@fontsource/inter/400.css);@import url(node_modules/@fontsource/inter/700.css);@import url(node_modules/@fontsource/inter/900.css);
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#F4F7FA;color:#0F1B2D;font-family:Inter;padding:52px 56px;position:relative}
+.k{font:700 22px Inter;letter-spacing:3px;color:#00A8E8}
+h1{font:900 54px/1.06 Inter;margin:12px 0 8px}h1 span{color:#F28C28}
+.sub{font:400 25px/1.35 Inter;color:#4A5B70;margin-bottom:24px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.c{background:#fff;border-radius:20px;padding:18px 20px;box-shadow:0 4px 14px rgba(15,27,45,.07);border-top:8px solid var(--a)}
+.h{display:flex;align-items:center;gap:12px}
+.n{width:44px;height:44px;border-radius:50%;background:var(--a);color:#fff;font:900 24px/44px Inter;text-align:center;flex:none}
+.t{font:900 26px/1.1 Inter}
+.ia{display:inline-block;margin:10px 0 6px;background:#0F1B2D;color:#fff;border-radius:30px;padding:5px 16px;font:700 21px Inter}
+.d{font:400 21px/1.32 Inter;color:#22324A}
+.p{margin-top:8px;background:#EEF6FB;border-radius:12px;padding:9px 12px;font:600 19px/1.3 Inter;color:#0F1B2D}
+.w{margin-top:16px;background:#FFF4E5;border-left:10px solid #F28C28;border-radius:14px;padding:14px 20px;font:600 22px/1.35 Inter}
+.f{position:absolute;bottom:30px;left:56px;right:56px;display:flex;justify-content:space-between;font:700 19px Inter;color:#7A8899}
+</style><style>html{background:#EEF4FA}body{background:transparent!important}.c{background:rgba(255,255,255,.72)!important;backdrop-filter:blur(14px);}
+h1 span,h1 b{color:#00A8E8!important}#nb{position:absolute;left:0;top:0;z-index:-1}</style></head><body><canvas id="nb" width="1080" height="1350"></canvas><script>
+(function(){const g=document.getElementById('nb').getContext('2d');[[160,260,420,'#00A8E8'],[960,820,460,'#2F7BF5'],[260,1240,380,'#F2A33A']].forEach(([X,Y,r,c])=>{const q=g.createRadialGradient(X,Y,0,X,Y,r);q.addColorStop(0,c+'40');q.addColorStop(1,c+'00');g.fillStyle=q;g.fillRect(0,0,1080,1350)});
+const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};const N=[];for(let i=0;i<30;i++)N.push([R(i*3)*1080,R(i*3+1)*1350]);g.strokeStyle='#00A8E8';
+N.forEach((a,i)=>N.forEach((b,j)=>{if(j<=i)return;const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<230){g.globalAlpha=.2*(1-d/230);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}));g.globalAlpha=.35;g.fillStyle='#00A8E8';N.forEach(a=>{g.beginPath();g.arc(a[0],a[1],3,0,7);g.fill()})})();
+</script>
+<style>body{padding:30px 44px}h1{font-size:62px;margin:8px 0 6px}.sub{font-size:29px;margin-bottom:18px}.g{gap:14px}.c{padding:14px 18px}.t{font-size:30px}.ia{font-size:25px;margin:8px 0 5px}.d{font-size:26px;line-height:1.24}.p{font-size:24.5px;line-height:1.24;padding:9px 12px;font-weight:700}.w{font-size:25px;line-height:1.28;margin-top:14px;padding:12px 18px}.f{left:44px;right:44px;bottom:34px;font-size:24px;color:#4A5B70;align-items:center}.k{font-size:25px}</style><div class="k">IA POR SECTOR · #1</div>
+<h1>Qué IA usar en <span>petróleo y gas</span></h1>
+<div class="sub">Seis áreas, una herramienta para cada una y el prompt inicial.</div>
+<div class="g">
+<div class="c" style="--a:#00A8E8"><div class="h"><div class="n">1</div><div class="t">Entrega de turno</div></div><div class="ia">Copilot</div><div class="d">Si usas Microsoft 365: resume correos y arma la entrega.</div><div class="p">"Resume los correos de la semana sobre la estación y lista los pendientes."</div></div>
+<div class="c" style="--a:#F28C28"><div class="h"><div class="n">2</div><div class="t">Integridad y corrosión</div></div><div class="ia">Claude</div><div class="d">Sube el Excel de potenciales y pide la gráfica por abscisa.</div><div class="p">"Grafica potencial contra abscisa y marca los puntos menos negativos que −850&nbsp;mV."</div></div>
+<div class="c" style="--a:#2BB673"><div class="h"><div class="n">3</div><div class="t">Medición y balance</div></div><div class="ia">ChatGPT</div><div class="d">Sube el CSV de los medidores y pide las diferencias por día.</div><div class="p">"Compara los dos medidores por día y marca diferencias mayores al 1&nbsp;%."</div></div>
+<div class="c" style="--a:#8E5CF0"><div class="h"><div class="n">4</div><div class="t">Procedimientos y HSE</div></div><div class="ia">Gemini Notebook</div><div class="d">Antes NotebookLM. Responde con la cita de tus documentos.</div><div class="p">"¿Qué pasos exige el procedimiento antes de abrir la línea? Cita la página."</div></div>
+<div class="c" style="--a:#E2445C"><div class="h"><div class="n">5</div><div class="t">Regulación</div></div><div class="ia">Perplexity</div><div class="d">Busca la norma y te deja la fuente al lado para revisarla.</div><div class="p">"¿Qué resoluciones CREG modifican el RUT (071 de 1999)? Usa la fuente oficial."</div></div>
+<div class="c" style="--a:#0F1B2D"><div class="h"><div class="n">6</div><div class="t">Placas e instrumentos</div></div><div class="ia">Gemini</div><div class="d">Toma la foto de la placa y la convierte en tabla.</div><div class="p">"Pasa esta placa a una tabla y dime qué dato no se lee bien."</div></div>
+</div>
+<div class="w">Tú decides; la IA lee, ordena y redacta. Verifica cada dato y usa solo la IA que tu empresa autorizó: nada confidencial en cuentas personales.</div>
+<div class="f"><span>Samuel Sánchez C · IA con Samuel</span><span>Revisado: dic-2026</span></div>
+</body></html>

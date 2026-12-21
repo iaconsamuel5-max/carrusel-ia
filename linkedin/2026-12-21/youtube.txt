@@ -1,0 +1,13 @@
+TÍTULO:
+Bombas en paralelo: por qué no dan el doble de caudal
+
+DESCRIPCIÓN:
+Enciendes la segunda bomba y el caudal sube 31 %, pero la potencia sube 91 %. En 3D: por qué la fricción de la tubería se come el resto y cómo se ve en la curva de la bomba y del sistema. Valores de ejemplo: 66,7 m³/h con una bomba y 87,3 m³/h con dos, eficiencia supuesta de 70 %.
+
+IA con Samuel · Ficha de campo #29
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #Bombas #BombaCentrífuga #Mantenimiento #EficienciaEnergética
+
+ETIQUETAS:
+bombas en paralelo, bomba centrífuga, curva de la bomba, curva del sistema, punto de operación, caudal, pérdidas por fricción, eficiencia energética, mantenimiento industrial, válvula de retención, IA con Samuel
