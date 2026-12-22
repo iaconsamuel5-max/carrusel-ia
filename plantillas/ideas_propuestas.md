@@ -395,3 +395,20 @@ Reglas que se mantienen: nada sexual explícito ni desnudos; nada de "hombres co
    - Mini historia: sala con luces de Navidad, el HIJO baila; el reloj corre de 10:00 a 12:00 y la MAMÁ sale seria, en pantuflas, a apagar el parlante. Sorpresa (2,6 s): del parlante salen unas notas doradas, a ella se le abren los ojos, el volumen salta de 0 a 10 y termina bailando con la escoba mientras el hijo se queda con la boca abierta. (Música propia, sin usar ni nombrar canciones reales.)
    - Por qué la enviarían: toda mamá tiene una canción que le quita el sueño; se la mandan a la mamá o a la tía que siempre arma el baile.
    - En pantalla: "Envíaselo a la que baila en tu casa 💃". Pregunta para el texto: "¿Quién baila más en tu casa? Dilo en una palabra".
+
+## 2026-12-22 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(MAÑANA = martes 2026-12-22. Propuesta enviada el 21-dic por la noche. Tipo: REEL CORTO DE FRASE (6 s, 1080×1920, zona segura 1080×1350, 30 fps, música 'romantic' o suave + ancla suave). Reel a las 2:35 p. m. Cumple los puntos 1, 3, 4 y 5 del formato de la prueba de crecimiento: frase de máx. 12 palabras, "Mándaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia. El reel corto anterior (15-dic) fue estilo 4, así que ninguna opción usa el estilo 4. No hay pieza lista en plantillas/frases/listos/ para este día. No repite el registro ni propuestas anteriores (aguacero, "háblate bonito", página 365, celular que se carga). Samuel responde 1, 2, 3 o su propia frase antes de la 1:30 p. m.; si no, se usa la ★. A las 5:38 p. m. sale aparte el carrusel de pareja estilo A (crayón), que arma otra tarea.)
+1. ★ **La tortuga** (reel corto, estilo 1: dibujito tierno · autocomprensión) — "La tortuga no se compara con nadie. Por eso llega *tranquila*."
+   - Qué se mueve en 6 s: 0-0,8 s una tortuguita de líneas camina sobre fondo crema y el contador "Pasitos" sube desde 1; 0,8-2,5 s la frase en Caveat se escribe sola mientras un conejo pasa zumbando con rayas de velocidad y se va de la pantalla; a los 2,8 s la tortuga llega a una florecita, se sienta y sonríe, sale un corazoncito y "tranquila" queda en color; luego solo se mece la flor.
+   - Portada: "La tortuga no se *compara*".
+   - Mándaselo a: "Mándaselo a quien siente que va tarde 💛" (el amigo que se compara con todos, el que aún no termina la carrera).
+   - Por qué ★: es tierna y tiene una mini historia con contraste (el conejo que pasa volando) que hace sonreír, algo más cercano al humor, que es lo que más rinde; y casi todo el mundo conoce a alguien que siente que va atrasado a fin de año.
+2. **Descansa** (reel corto, estilo 2: noche con lluvia · mal momento/resurgir) — "Descansa. Lo que hoy no pudiste *espera* a mañana. Atte: tu almohada"
+   - Qué se mueve en 6 s: 0-0,8 s calle de noche con lluvia y una ventana prendida con un reloj que corre de 11:57 a 11:59; 0,8-2,5 s la frase amarilla aparece línea por línea; a los 2,9 s el reloj marca 12:00, la luz de la ventana se apaga suavecito y entra la firma "Atte: tu almohada"; luego la lluvia afloja y sale una luna.
+   - Portada: "Eso *espera* a mañana".
+   - Mándaselo a: "Mándaselo a quien no ha parado en todo el día 💛".
+3. **El abrazo** (reel corto, estilo 3: página de libro · familia/Navidad) — "Hay abrazos que arreglan lo que un año entero *desordenó*."
+   - Qué se mueve en 6 s: 0-0,8 s las hojas de un libro pasan rápido y se asientan en una página; 0,8-2,5 s la frase en Fraunces aparece por líneas y "desordenó" queda en rojo; a los 2,8 s en el margen se dibujan solos, en tinta, dos muñequitos que se acercan y se abrazan; firma "— @telomandoasi"; luego solo flota un poco de polvito de luz sobre el papel.
+   - Portada: "El abrazo que *arregla*".
+   - Mándaselo a: "Mándaselo a quien le debes un abrazo este diciembre 💛" (la mamá, el hermano, el amigo con el que hubo distancia).
