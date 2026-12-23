@@ -412,3 +412,22 @@ Reglas que se mantienen: nada sexual explícito ni desnudos; nada de "hombres co
    - Qué se mueve en 6 s: 0-0,8 s las hojas de un libro pasan rápido y se asientan en una página; 0,8-2,5 s la frase en Fraunces aparece por líneas y "desordenó" queda en rojo; a los 2,8 s en el margen se dibujan solos, en tinta, dos muñequitos que se acercan y se abrazan; firma "— @telomandoasi"; luego solo flota un poco de polvito de luz sobre el papel.
    - Portada: "El abrazo que *arregla*".
    - Mándaselo a: "Mándaselo a quien le debes un abrazo este diciembre 💛" (la mamá, el hermano, el amigo con el que hubo distancia).
+
+## 2026-12-23 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(MAÑANA = miércoles 2026-12-23. Propuesta enviada el 22-dic por la noche. Tipo: REEL de SUPERACIÓN / MOTIVACIÓN; por la prueba de CARRUSELES DE PAREJA (19 al 26-dic), el tema sale del banco de pareja (volver a empezar, amor real, detalles cotidianos), tierno, sin insinuaciones ni "hombres contra mujeres". Reel a las 2:35 p. m. Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. Personajes: LA PAREJA de personajes.py. No hay pieza lista en plantillas/frases/listos/ para este día. No repite el registro (vela, misma mesa, hueco en la bicicleta, calendario del año). La ★ lleva algo de humor, que es lo que más rinde (lección del 20-dic). Samuel responde 1, 2, 3 o su propia frase antes de la 1:30 p. m.; si no, se usa la ★. A las 5:38 p. m. sale aparte el carrusel de pareja estilo B (lápiz), que arma otra tarea.)
+1. ★ **El mueble** (reel, superación en pareja · volver a intentarlo) — "Se nos cayó dos veces. A la tercera, *lo armamos juntos*."
+   - Portada: "A la tercera, *juntos*".
+   - Mini historia: LA PAREJA en el piso de la sala con una caja de mueble para armar, tornillos y el instructivo al revés; el contador "Intento 1" está desde el cuadro 0. Al 1,0 s el mueble se desarma con un "¡cataplum!" y pasa a "Intento 2"; al 1,8 s se vuelve a caer y ella se ríe tapándose la cara. Sorpresa (2,8 s): "Intento 3", el mueble queda firme, chocan las manos y sale un corazón; a él le sobra un tornillo en la mano, se miran y se encogen de hombros.
+   - Por qué la enviarían: casi todas las parejas han peleado (y se han reído) armando un mueble; es una forma tierna y graciosa de decir "contigo vuelvo a intentarlo". Se lo mandan a la pareja con "somos nosotros".
+   - En pantalla: "Envíaselo a quien arma la vida contigo 🔧💛". Pregunta para el texto: "¿A qué intento lo lograron ustedes? Dime el número".
+2. **El colchón en el piso** (reel, superación en pareja · empezar de cero) — "Empezamos con un colchón en el piso… *y nunca nos soltamos*."
+   - Portada: "Empezamos con un *colchón*".
+   - Mini historia: LA PAREJA sentada en un colchón en un cuarto vacío, comiendo de una misma olla con dos cucharas; el contador de años avanza 2019 → 2026 desde el cuadro 0 y el cuarto se va llenando solo (una matica que crece, la nevera, la mesa, un cuadro, la cortina). Sorpresa (2,8 s): ya están en un sofá nuevo, con todo… y siguen comiendo de la misma olla, con las dos cucharas, tomados de la mano.
+   - Por qué la enviarían: muchas parejas empezaron sin nada y se reconocen; se lo mandan a la pareja para recordar de dónde vienen. Es superación sin drama.
+   - En pantalla: "Envíaselo a quien empezó contigo de cero 💛". Pregunta para el texto: "¿Con qué empezaron ustedes? Dilo en una palabra".
+3. **Los trasnochos** (reel, superación en pareja · detalles cotidianos) — "El título es de ella. *Los trasnochos fueron de los dos.*"
+   - Portada: "Los trasnochos de *dos*".
+   - Mini historia: ELLA estudia de noche en la mesa con libros y la lámpara; el reloj corre de 9:00 p. m. a 2:00 a. m. y el contador "Tintos" sube 1 → 5 mientras ÉL le pone otra taza al lado cada vez, cada vez más dormido. Sorpresa (2,8 s): corte al grado, ella con toga y birrete recibe el diploma, se quita el birrete y se lo pone a él; salen confeti y un corazón.
+   - Por qué la enviarían: quien estudió trabajando sabe que la meta se logra acompañado; se lo mandan a la pareja, a la mamá o al amigo que les aguantó los trasnochos. Diciembre es temporada de grados.
+   - En pantalla: "Envíaselo a quien te acompañó a lograrlo 🎓💛". Pregunta para el texto: "¿Quién te aguantó los trasnochos? Dilo en una palabra".
