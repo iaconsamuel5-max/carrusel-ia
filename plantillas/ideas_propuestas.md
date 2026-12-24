@@ -431,3 +431,22 @@ Reglas que se mantienen: nada sexual explícito ni desnudos; nada de "hombres co
    - Mini historia: ELLA estudia de noche en la mesa con libros y la lámpara; el reloj corre de 9:00 p. m. a 2:00 a. m. y el contador "Tintos" sube 1 → 5 mientras ÉL le pone otra taza al lado cada vez, cada vez más dormido. Sorpresa (2,8 s): corte al grado, ella con toga y birrete recibe el diploma, se quita el birrete y se lo pone a él; salen confeti y un corazón.
    - Por qué la enviarían: quien estudió trabajando sabe que la meta se logra acompañado; se lo mandan a la pareja, a la mamá o al amigo que les aguantó los trasnochos. Diciembre es temporada de grados.
    - En pantalla: "Envíaselo a quien te acompañó a lograrlo 🎓💛". Pregunta para el texto: "¿Quién te aguantó los trasnochos? Dilo en una palabra".
+
+## 2026-12-24 (Te lo mando así)
+## MAÑANA (Te lo mando así)
+(MAÑANA = jueves 2026-12-24, Nochebuena. Propuesta enviada el 23-dic por la noche. Tipo: REEL de HUMOR, serie "COSAS DE MI MAMÁ #4" (en el registro la mayor es la #3, del 21-dic). Reel a las 2:35 p. m. Formato obligatorio con plantillas/frases/serie.py: frase de máx. 12 palabras completa desde el cuadro 0, 6-8 s, algo que avanza y sorpresa a más tardar en el segundo 3, "Envíaselo a…" + "Sigue a @telomandoasi · uno nuevo cada día" a los 3,3-3,5 s, todo entre y=250 y y=1480, portada.jpg propia, se entiende sin sonido. Personajes: MAMÁ (delantal amarillo) e HIJO. Humor con cariño: la mamá es la heroína. Según la lección del 20-dic, la escena es una contradicción de la mamá en la casa en temporada, sin pantalla de celular. No hay pieza lista en plantillas/frases/listos/ para este día (serie_mama_01 ya salió el 17-dic). No repite el registro ni propuestas anteriores (natilla "que no íbamos a hacer", "poquito", "eso no se toca", camiseta de trapero, regalos revisados). Samuel responde 1, 2, 3 o su propia frase antes de la 1:30 p. m.; si no, se usa la ★. A las 5:38 p. m. sale aparte el carrusel de pareja estilo C (cuadrícula), que arma otra tarea.)
+1. ★ **El estreno** (reel, humor · Cosas de mi mamá #4) — "Mi estreno de Navidad: dos tallas más grande. *“Para que le dure”*."
+   - Portada: "Para que le *dure*".
+   - Mini historia: Nochebuena, el HIJO frente al espejo con la camisa nueva: las mangas le tapan las manos y le llega a las rodillas. La MAMÁ le va subiendo las mangas con ganchos y el contador "Ganchos" sube 1 → 12 desde el cuadro 0. Sorpresa (2,8 s): ella se aleja feliz, "¡Quedó perfecta! Te dura hasta 2030", y cuando él levanta los brazos la camisa se queda quieta como una carpa.
+   - Por qué la enviarían: casi todos estrenaron alguna vez algo "para que le dure"; es la ropa del 24 y se lo mandan a la mamá o al hermano con "¡somos nosotros!".
+   - En pantalla: "Envíaselo a tu mamá (y a tu hermano) 👕😂". Pregunta para el texto: "¿Cuántas tallas más grande te compraban? Dime el número".
+2. **Los abrazos de las doce** (reel, humor tierno · Cosas de mi mamá #4) — "A las doce, mi mamá llora en cada abrazo. *Son veinte.*"
+   - Portada: "Llora en cada *abrazo*".
+   - Mini historia: la sala con luces; el reloj salta de 11:59 a 12:00 y la MAMÁ empieza a abrazar a todos uno por uno; el contador "Abrazos" sube 1 → 20 y salen lagrimitas y pañuelos volando. Sorpresa (2,8 s): el HIJO le pasa un rollo entero de papel higiénico, ella se ríe llorando… y abraza también al perro.
+   - Por qué la enviarían: en casi todas las casas hay alguien que llora en el abrazo de las doce; se lo mandan a la mamá o al grupo de la familia esa misma noche.
+   - En pantalla: "Envíaselo a quien llora a las doce 🎄💛". Pregunta para el texto: "¿Quién llora primero en tu casa a las doce? Dilo en una palabra".
+3. **El papel de regalo** (reel, humor · Cosas de mi mamá #4) — "Mi mamá guarda el papel de regalo. *Es el mismo desde 2015.*"
+   - Portada: "El papel de *2015*".
+   - Mini historia: el HIJO va a rasgar el papel de un regalo y la MAMÁ lo detiene con la mano: "¡Despacio!". Lo despega con cuidado, lo dobla y lo plancha, y el contador "Usado en" pasa 2015 → 2026 con el papel cada vez más arrugado. Sorpresa (2,8 s): ella abre el clóset y cae una avalancha de papeles doblados, moños y bolsas guardadas dentro de bolsas.
+   - Por qué la enviarían: la mamá que guarda papel, moños y bolsas está en todas las casas; se lo mandan a la mamá o a la tía que lo hace.
+   - En pantalla: "Envíaselo a quien guarda el papel de regalo 🎁". Pregunta para el texto: "¿Desde qué año es el papel de regalo de tu casa? Dime el número".
