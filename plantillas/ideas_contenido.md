@@ -1,10 +1,10 @@
-REGLA PRIORITARIA · PAUSA DE PUBLICACIONES A MANO (Samuel 2026-12-21) — vigente hasta que Samuel diga "reanuda"; MANDA sobre los textos de las tareas y sobre el resto de esta guía:
+REGLA PRIORITARIA · PAUSA DE FACEBOOK Y THREADS (Samuel 2026-12-21; LinkedIn y YouTube REANUDADOS el 2026-12-26) — vigente hasta que Samuel diga "reanuda Facebook y Threads"; MANDA sobre los textos de las tareas y sobre el resto de esta guía:
 - "Te lo mando así": se publica normal SOLO en Instagram por Windsor (reel, historias y carrusel de pareja).
 - Facebook y Threads en pausa: NO incluir en los correos del reel ni del carrusel la sección "SÚBELO TAMBIÉN", ni pasos, enlaces de descarga, caption para Facebook o TEXTO_THREADS. No crear threads.jpg ni threads.txt. La notificación final tampoco menciona Facebook ni Threads (termina en "publicado en Instagram").
 - En el registro de frases escribir "facebook y threads: en pausa".
 - Si Instagram falla, sí se avisa con el PLAN B, solo para Instagram.
-- LinkedIn (perfil y página) y YouTube en pausa: no crear ni entregar piezas. Al reanudar, reprogramar las fechas de las líneas COLA que hayan vencido en plantillas/linkedin_registro.md, para que no se acumulen.
-- Al reanudar, borrar esta regla.
+- LinkedIn (perfil y página) y YouTube Shorts: REANUDADOS el 2026-12-26 ("Vamos a continuar con la publicación en LinkedIn como veníamos"). Se publica como antes de la pausa (mañana + tarde, todos los días). Las líneas COLA vencidas ya se reprogramaron en plantillas/linkedin_registro.md.
+- Al reanudar Facebook y Threads, borrar esta regla.
 
 # Bitácora de ideas de contenido (referencias de Samuel)
 
