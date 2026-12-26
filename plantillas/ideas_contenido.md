@@ -6,6 +6,17 @@ REGLA PRIORITARIA · PAUSA DE FACEBOOK Y THREADS (Samuel 2026-12-21; LinkedIn y 
 - LinkedIn (perfil y página) y YouTube Shorts: REANUDADOS el 2026-12-26 ("Vamos a continuar con la publicación en LinkedIn como veníamos"). Se publica como antes de la pausa (mañana + tarde, todos los días). Las líneas COLA vencidas ya se reprogramaron en plantillas/linkedin_registro.md.
 - Al reanudar Facebook y Threads, borrar esta regla.
 
+REGLA PRIORITARIA · ARTEFACTOS DE CLAUDE EN LAS PIEZAS DE LINKEDIN (Samuel 2026-12-26)
+Samuel pidió que, cuando aplique, las piezas muestren cómo los artefactos de Claude ayudan a sus contactos (mantenimiento, industria y también oficina u hogar). Verificado el 26-dic-2026 (cuenta de Samuel + aicodex.to, unite.ai, aicoder.com):
+- Tipos que Samuel SÍ tiene: Docs, Slides, Design, Sheets (hojas con fórmulas, exporta .xlsx/CSV), Data (paneles de KPI; solo planes pagos), Whiteboard (pizarra compartida), apps/código (calculadoras y herramientas en HTML), 3D Builds (piezas CAD, simulación, archivos para imprimir).
+- Motion (video MP4) es solo Team y Enterprise: NO lo ofrezcas como algo que cualquiera tiene.
+- Funciones verificadas: compartir con permiso de ver, comentar o editar; apps con IA dentro (cada usuario gasta SU plan, sin clave de API); conectores con Slack, Calendar, Asana (Pro en adelante); memoria de hasta 20 MB (Pro en adelante); instalar un artefacto como app de Mac/Windows (beta desde 24-nov-2026; Docs, Slides y Sheets no se instalan). Según las fuentes, quien abre un artefacto compartido necesita cuenta de Claude: dilo cuando hables de compartir.
+- No verificado (no usar): fechas de "Plantillas 16-sep", "Sección Artefactos 8-oct", "Claude Meetings 12-nov" de la infografía de Growit. Sheets y Whiteboards salieron el 10-nov-2026, no el 18.
+CÓMO SE APLICA:
+1. FICHAS DE LA MAÑANA (nuevas y COLA/BANCO): cuando encaje con el tema, UNA línea práctica en el texto (junto al prompt) o, si la pieza viene de COLA y no se toca el texto, en el COMENTARIO INICIAL: qué artefacto convierte la ficha en herramienta y el prompt para pedirlo. Guía: cálculos y registros (fuerza de cilindro, caídas de tensión, calibraciones, U de intercambiador) → Sheets o una calculadora (app); KPI de mantenimiento (MTBF, MTTR, disponibilidad, consumos) → Data; análisis de falla (5 porqués, Ishikawa, árbol de fallas) → Whiteboard; procedimientos, informes y permisos de trabajo → Docs; capacitación de cuadrillas → Slides; repuestos o soportes simples → 3D Builds. Sin forzarlo: si no aplica, no va. Tono neutro y técnico, no publicidad: "en Claude es un artefacto tipo Sheets; en otras IA, un lienzo o una hoja".
+2. PIEZA DE LA TARDE: la próxima "IA en una imagen" (#2) es "Artefactos de Claude: 8 herramientas para mantenimiento" (diseño propio en estilo Marca, sin copiar a Growit; por cada artefacto: uso en planta + uso en oficina u hogar, y qué plan lo trae). Más adelante, "IA por sector" puede repetir la idea para otros oficios.
+3. Nunca usar el cebo "comenta X y te envío la guía": la pregunta final sigue siendo técnica.
+
 # Bitácora de ideas de contenido (referencias de Samuel)
 
 > ## ⚠️ REGLAS PRIORITARIAS (DECISIONES DE SAMUEL 2026-11-29) — PREVALECEN SOBRE TODO LO DEMÁS DE ESTA GUÍA
