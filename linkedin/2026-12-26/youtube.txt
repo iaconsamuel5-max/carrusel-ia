@@ -1,0 +1,13 @@
+TÍTULO:
+Cilindro neumático: ¿se queda o regresa si se va la luz?
+
+DESCRIPCIÓN:
+Se va la energía con el cilindro a mitad de carrera. Con una válvula 5/2 biestable se queda donde estaba; con una 5/2 de resorte (monoestable) vuelve a reposo. Además: a 6 bar, un cilindro de 50 mm con vástago de 20 mm empuja 1.178 N al avanzar y 990 N al retornar (fuerza teórica).
+
+IA con Samuel · Ficha de campo #15
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #Neumática #PLC #Automatización #Mantenimiento
+
+ETIQUETAS:
+cilindro neumático, válvula 5/2, válvula biestable, válvula monoestable, doble solenoide, corte de energía, fuerza de cilindro, PLC, automatización industrial, mantenimiento industrial, IA con Samuel
