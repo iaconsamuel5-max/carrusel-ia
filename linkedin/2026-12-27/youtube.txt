@@ -1,0 +1,13 @@
+TÍTULO:
+Intercambiador de calor: 1 mm de incrustación te quita la mitad
+
+DESCRIPCIÓN:
+La incrustación se suma como una resistencia más al paso del calor: 1/U = 1/U limpio + resistencia de ensuciamiento. Un intercambiador con U limpio de 1.000 W/m²·K baja a unos 741 con el ensuciamiento de diseño típico para agua de torre (0,00035 m²·K/W) y a unos 500 con 1 mm de caliza (k supuesta 1 W/m·K). Mismo equipo, la mitad del calor. Vigila la tendencia del approach y de la caída de presión para decidir cuándo limpiar.
+
+IA con Samuel · Ficha de campo #20
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #IntercambiadoresDeCalor #Mantenimiento #Procesos #IngenieríaQuímica
+
+ETIQUETAS:
+intercambiador de calor, incrustación, ensuciamiento, coeficiente U, fouling factor, TEMA, agua de torre, caliza, LMTD, mantenimiento industrial, procesos industriales, IA con Samuel

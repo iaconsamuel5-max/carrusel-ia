@@ -1,4 +1,4 @@
-GUION PARA GRABAR – Taller 3D #4: NPT, BSPT o BSPP, no son iguales (se publica el martes 22-dic-2026)
+GUION PARA GRABAR – Taller 3D #4: NPT, BSPT o BSPP, no son iguales (se publica el martes 29-dic-2026; reprogramado tras la pausa del 21 al 25-dic)
 Formato: tú en un círculo en la esquina; la animación 3D corre al lado.
 Graba CADA escena en un video aparte. 1 segundo quieto antes y 1 después. Mira al lente.
 
