@@ -236,3 +236,56 @@ Prueba de crecimiento: humor desde el 11-dic mediana 951 (meta > 300 ✅), omisi
 - Instagram: el humor de familia multiplica por 7 a las frases (mediana 951 vs 128) y retiene mejor; el mejor reel de la cuenta hasta hoy es "Papá y las lucecitas". Pero las vistas no se convierten en seguidores (−2).
 - Carrusel de pareja: 22 vistas, como todos los carruseles; se evalúa el 27-dic.
 - LinkedIn perfil y YouTube: sin datos, sin conclusiones.
+
+## Semana 2026-12-21 → 2026-12-27
+
+📸 No llegaron capturas del PERFIL personal de LinkedIn ni de YouTube (búsqueda en sasanchez00@uan.edu.co, últimos 4 días). Windsor solo tiene Instagram conectado.
+
+### LinkedIn — PERFIL PERSONAL (Samuel Sánchez C) — principal
+PENDIENTE: no llegaron capturas. Base de comparación: 7-13 dic = 2.440 impresiones, 1.393 alcanzados, 859 seguidores.
+Publicado en la semana (linkedin_registro.md): 21 Ficha #29 dos bombas en paralelo + IA por sector #1 petróleo y gas · pausa 22-25 · 26 Ficha #15 cilindro sin luz · 27 Ficha #20 incrustación + Datos que cuentan #1 café.
+
+### LinkedIn — página (secundario)
+Sin datos (desconectada de Windsor desde el 13-dic).
+
+### YouTube Shorts
+PENDIENTE: no llegaron capturas y Windsor no tiene YouTube. Comparación con Instagram: no aplica (contenidos distintos).
+
+### Instagram (@telomandoasi) — Windsor
+| Métrica | 21-27 dic | 14-20 dic |
+|---|---|---|
+| Vistas totales | 4.126 | 3.807 (+8 %) (dato actualizado; el informe pasado decía 3.504) |
+| Vistas de no seguidores | 3.593 (87 %) | 3.552 |
+| Me gusta / guardados / compartidos / comentarios | 38 / 1 / 2 / 0 | 33 / 1 / 3 / 0 |
+| Seguidores | 73 (sin cambio) | 73 |
+
+| Fecha | Tipo | Tema | Vistas | Alcance | Me gusta | Guard./Comp. | Prom. visto | Omisión |
+|---|---|---|---|---|---|---|---|---|
+| 24-dic | Reel humor | Cosas de mi mamá #4: estreno dos tallas más grande | 1.712 | 1.061 | 18 | 0/0 | 7,4 s | 37 % |
+| 25-dic | Reel pareja humor | Quince metros de cinta | 1.312 | 934 | 9 | 0/0 | 5,6 s | 39 % |
+| 26-dic | Reel humor | Papá dobla el papel de regalo | 336 | 231 | 4 | 0/0 | 6,3 s | 43 % |
+| 23-dic | Reel superación | A la tercera, juntos (librero) | 179 | 129 | 0 | 0/0 | 4,9 s | 53 % |
+| 21-dic | Reel humor | Cosas de mi mamá #3: no quiero regalos | 143 | 116 | 0 | 0/0 | 4,4 s | 47 % |
+| 22-dic | Reel corto frase | La tortuga no se compara | 139 | 113 | 4 | 1/0 | 3,4 s | 59 % |
+| 23-dic | Carrusel B | 5 planes sin plata | 71 | 25 | 0 | 0/0 | — | — |
+| 21-dic | Carrusel C | Vivir juntos | 38 | 14 | 0 | 0/0 | — | — |
+| 22-dic | Carrusel A | Persona correcta | 37 | 14 | 1 | 0/0 | — | — |
+| 26-dic | Carrusel B | Hacer las paces | 37 | 15 | 1 | 0/1 | — | — |
+| 25-dic | Carrusel A | Navidad en pareja | 34 | 14 | 1 | 0/0 | — | — |
+| 24-dic | Carrusel C | Cosas que salvan una relación | 21 | 8 | 0 | 0/0 | — | — |
+Todas las piezas de registro_frases.md (21-26 dic) aparecen en los datos. Reel del 27-dic (Cosas de mi mamá #5) aún no publicado al hacer el informe. Comentarios: 0.
+
+### Evaluación carruseles de pareja (19-26 dic)
+| | 8 carruseles | 8 reels mismos días |
+|---|---|---|
+| Mediana de vistas | 37 | 312 |
+| Total vistas | 318 | 6.511 |
+| Guardados / compartidos / seguidores | 0 / 2 / 0 | 1 / 2 / 0 |
+Veredicto: el carrusel no se reparte; se vuelve a solo reels (ya aprobado).
+
+Prueba de crecimiento: humor mediana 336 en la semana (meta > 300 ✅), omisión 37-43 % en los 3 mejores (meta < 45 % ✅), seguidores 73 (meta 100 ❌).
+
+### Conclusiones
+- Instagram: los que pasan de 1.000 tienen un remate visual absurdo (carpa, montaña de cinta); los de remate escrito o tierno se quedan en ~140. Los dos mejores salieron el mismo día de su tema (24 y 25-dic). Hipótesis sin comparar con YouTube.
+- Seguidores estancados en 73 pese a 11.400 vistas en 3 semanas.
+- LinkedIn perfil y YouTube: sin datos, sin conclusiones.
