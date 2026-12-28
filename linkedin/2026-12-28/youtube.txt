@@ -1,0 +1,13 @@
+TÍTULO:
+Desbalance de tensión en motores: por qué se calientan
+
+DESCRIPCIÓN:
+Un desbalance de tensión de 3 % entre fases calienta el devanado del motor cerca de 17 % más. En 3D: cómo se mide con multímetro en los bornes y con pinza en cada fase, cómo se calcula según NEMA MG-1 y por qué hay que reducir la carga por encima de 1 %. Valores de ejemplo: 453, 440 y 427 V; 59, 49 y 42 A.
+
+IA con Samuel · Ficha de campo #30
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #Motores #MotorEléctrico #Mantenimiento #CalidadDeEnergía
+
+ETIQUETAS:
+desbalance de tensión, motor trifásico, motor eléctrico, NEMA MG-1, pinza amperimétrica, multímetro, calentamiento del motor, aislamiento del motor, mantenimiento eléctrico, calidad de energía, IA con Samuel

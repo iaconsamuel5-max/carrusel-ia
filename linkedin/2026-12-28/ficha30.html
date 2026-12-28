@@ -1,0 +1,135 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Raj;src:url(node_modules/@fontsource/rajdhani/files/rajdhani-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Raj;src:url(node_modules/@fontsource/rajdhani/files/rajdhani-latin-700-normal.woff2);font-weight:700}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1440px;overflow:hidden;background:linear-gradient(#15181C,#2A3038);position:relative}
+#bg{position:absolute;left:0;top:236px;width:1080px;height:600px}
+#gl{position:absolute;left:0;top:236px}#hud{position:absolute;left:0;top:0}
+</style><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="bg" width="1080" height="600"></canvas><canvas id="gl" width="1080" height="600"></canvas><canvas id="hud" width="1080" height="1440"></canvas>
+<script type="module">
+// Ficha de campo #30: desbalance de tension en un motor. Escena 3D protagonista + multimetro + pinza + curva de calentamiento + repaso.
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const W=1080,GH=600,GY=236;
+const R=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,alpha:true,preserveDrawingBuffer:true});
+R.setPixelRatio(1);R.setSize(W,GH,false);R.shadowMap.enabled=true;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.1;R.localClippingEnabled=true;
+const scene=new THREE.Scene();scene.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.03).texture;
+const cam=new THREE.PerspectiveCamera(25,W/GH,.1,200);
+const key=new THREE.DirectionalLight(0xffffff,2.3);key.position.set(5,11,9);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-9,right:9,top:8,bottom:-6});scene.add(key);
+const fill=new THREE.DirectionalLight(0xffb866,.7);fill.position.set(-8,3,-3);scene.add(fill);
+const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const cP=new THREE.Plane(new THREE.Vector3(-1,0,0),0),cL=new THREE.Plane(new THREE.Vector3(1,0,0),0);
+const mt=(c,m,r,o={})=>new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:r,clippingPlanes:[cP],...o});
+const M={skid:mt(0x39444e,.6,.55),motor:mt(0x1f5fa8,.45,.42),steel:mt(0xa7b0b9,.9,.32),dark:mt(0x1a1d21,.5,.6),guard:mt(0xe8b021,.3,.5),
+ panel:mt(0x8d969f,.55,.45),L1:mt(0xf2c21b,.2,.45),L2:mt(0x2a6fdb,.2,.45),L3:mt(0xd8302f,.2,.45),clamp:mt(0xff8a1f,.3,.45),grey:mt(0x2b3036,.3,.6)};
+const lineM=new THREE.LineBasicMaterial({color:0xdcebff,transparent:true,opacity:.5,clippingPlanes:[cL]});
+const cx=(a,b,l,s=48)=>{const g=new THREE.CylinderGeometry(a,b,l,s);g.rotateZ(Math.PI/2);return g},cy=(a,b,l,s=48)=>new THREE.CylinderGeometry(a,b,l,s);
+function add(p,geo,mat,x,y,z,edge=true){const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;p.add(m);
+ if(edge)m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo,6),lineM));return m}
+// ---- motor ----
+const MX=-1.4,MY=1.35;
+add(scene,new THREE.BoxGeometry(4.4,.22,1.9),M.skid,MX+.2,-.11,0);
+add(scene,new THREE.BoxGeometry(2.6,.5,1.5),M.motor,MX,.25,0);
+const body=add(scene,cx(1.1,1.1,3.2,64),M.motor,MX,MY,0);
+for(let i=0;i<20;i++){const q=i/20*Math.PI*2;add(scene,new THREE.BoxGeometry(3.1,.07,.07),M.motor,MX,MY+1.14*Math.sin(q),1.14*Math.cos(q),false)}
+add(scene,cx(1.15,1.15,.5),M.dark,MX-1.85,MY,0);add(scene,cx(1.15,1.15,.06),M.steel,MX-1.62,MY,0);
+add(scene,cx(1.12,1.12,.12),M.steel,MX+1.62,MY,0);add(scene,cx(.16,.16,.9),M.steel,MX+2.1,MY,0);
+const cpl=new THREE.Group();cpl.position.set(MX+2.55,MY,0);scene.add(cpl);add(cpl,cx(.42,.42,.3,6),M.guard,0,0,0);
+// caja de bornes
+add(scene,new THREE.BoxGeometry(1.5,.55,1.0),M.motor,MX+.3,MY+1.35,0);add(scene,new THREE.BoxGeometry(1.55,.1,1.05),M.steel,MX+.3,MY+1.67,0);
+// tablero
+const PX=4.6,PY=3.1;add(scene,new THREE.BoxGeometry(1.9,3.0,.9),M.panel,PX,PY,-.2);add(scene,new THREE.BoxGeometry(1.5,2.4,.05),M.grey,PX,PY,.27);
+add(scene,new THREE.BoxGeometry(.7,.9,.12),M.dark,PX,PY+.5,.33);add(scene,new THREE.BoxGeometry(.18,.32,.1),M.guard,PX,PY+.5,.42);
+add(scene,cy(.08,.08,1.6),M.steel,PX,.8,-.2);
+// cables L1 L2 L3 (amarillo, azul, rojo)
+const CX=[MX-.15,MX+.3,MX+.75],CYT=4.75,CZ=[.18,0,-.18];const cabM=[M.L1,M.L2,M.L3];const segs=[];
+CX.forEach((x,i)=>{const yT=CYT+i*.22,xe=PX-.55+i*.18;const v=yT-(MY+1.72);
+ add(scene,cy(.09,.09,v),cabM[i],x,MY+1.72+v/2,CZ[i],false);add(scene,new THREE.SphereGeometry(.09,16,10),cabM[i],x,yT,CZ[i],false);
+ add(scene,cx(.09,.09,xe-x),cabM[i],(x+xe)/2,yT,CZ[i],false);add(scene,new THREE.SphereGeometry(.09,16,10),cabM[i],xe,yT,CZ[i],false);
+ add(scene,cy(.09,.09,yT-(PY+1.5)+.05),cabM[i],xe,(yT+PY+1.5)/2,CZ[i],false);segs.push({x,yT,xe,z:CZ[i]})});
+// pinza amperimetrica (anillo naranja)
+const clamp=new THREE.Group();scene.add(clamp);add(clamp,new THREE.TorusGeometry(.3,.08,14,40),M.clamp,0,0,0,false);
+add(clamp,new THREE.BoxGeometry(.32,.9,.22),M.clamp,.55,-.35,0,false);add(clamp,new THREE.BoxGeometry(.24,.22,.05),M.dark,.55,-.1,.12,false);clamp.rotation.x=Math.PI/2;
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(60,40),new THREE.ShadowMaterial({opacity:.42}));floor.rotation.x=-Math.PI/2;floor.position.y=-.23;floor.receiveShadow=true;scene.add(floor);
+// corriente: particulas por cable
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);const pG=new THREE.SphereGeometry(.06,10,8);
+const pCol=[0xfff1a6,0xa9d0ff,0xffb3ad];
+function path(pts,n,col){const c=new THREE.CurvePath();for(let i=0;i<pts.length-1;i++)c.add(new THREE.LineCurve3(pts[i],pts[i+1]));const L=c.getLength();const m=[];
+ const mat=new THREE.MeshBasicMaterial({color:col,clippingPlanes:[cP]});for(let i=0;i<n;i++){const q=new THREE.Mesh(pG,mat);scene.add(q);m.push(q)}
+ return {upd(s,vis){m.forEach((q,i)=>{q.visible=vis;if(!vis)return;const p=c.getPointAt(((s/L+i/n)%1+1)%1);q.position.set(p.x,p.y,p.z+.11)})}}}
+const PATHS=segs.map((s,i)=>path([V(s.xe,PY+1.5,s.z),V(s.xe,s.yT,s.z),V(s.x,s.yT,s.z),V(s.x,MY+1.72,s.z)],26,pCol[i]));
+// ---------- datos (ejemplo) ----------
+const VL=[453,440,427],VLN=['L1-L2','L2-L3','L3-L1'],IL=[59,49,42],ILN=['L1','L2','L3'];
+const UNB=13/440*100;                       // 2,95 %
+const T1=1.6,T2=5.4,T3=9.4,TR=13.2;
+const vIdx=t=>Math.min(2,Math.floor((t-T1-.2)/1.15)),iIdx=t=>Math.min(2,Math.floor((t-T2-.2)/1.15));
+const acc=f=>{const a=[0];for(let i=1;i<=18*60;i++)a.push(a[i-1]+f(i/60)/60);return t=>{const i=Math.min(a.length-1,Math.max(0,t*60));const j=Math.floor(i);return lerp(a[j],a[Math.min(j+1,a.length-1)],i-j)}};
+const AC=IL.map(I=>acc(t=>ez((t-1)/1)*(t<T2?50:lerp(50,I,ez((t-T2)/.8)))));
+const ROT=acc(t=>ez((t-1)/1));
+// ---------- HUD ----------
+const h=document.getElementById('hud').getContext('2d'),bg=document.getElementById('bg').getContext('2d');
+const fm=(v,d=1)=>v.toFixed(d).replace('.',',');const AM='#FF9F1C',YE='#FFD166',CY='#4CC2FF';const PH=['#F2C21B','#4C8DFF','#FF5A55'];
+function rr(x,y,w,hh,r,f,s,lw=3){h.beginPath();h.roundRect(x,y,w,hh,r);if(f){h.fillStyle=f;h.fill()}if(s){h.lineWidth=lw;h.strokeStyle=s;h.stroke()}}
+function T(s,x,y,sz,col,al='left',wt=700){h.font=`${wt} ${sz}px Raj`;h.fillStyle=col;h.textAlign=al;h.textBaseline='alphabetic';h.fillText(s,x,y)}
+const v3=new THREE.Vector3();const pr=(x,y,z)=>{v3.set(x,y,z).project(cam);return [(v3.x+1)/2*W,(1-v3.y)/2*GH+GY]};
+function tag(s,x,y,col,fg='#111',sz=27){h.font=`700 ${sz}px Raj`;const w=h.measureText(s).width+30;rr(x-w/2,y-23,w,44,10,col);T(s,x,y+9,sz,fg,'center')}
+function alpha(a,f){if(a<=0)return;h.save();h.globalAlpha=a;f();h.restore()}
+const ETAPAS=[[T1,T2-.1,'Tensión entre fases: 453, 440 y 427 V','Promedio 440 V. Mayor desviación 13 V = 2,95 %'],
+ [T2,T3-.1,'La corriente se desbalancea 6 veces más','59, 49 y 42 A: 18 % de desbalance'],
+ [T3,TR,'El devanado se calienta 17 % más','Con 80 °C de elevación son +14 °C de más']];
+function hud(t){h.clearRect(0,0,1080,1440);
+ h.save();h.beginPath();h.rect(0,0,1080,14);h.clip();h.fillStyle='#111';h.fillRect(0,0,1080,14);h.fillStyle=AM;for(let i=-1;i<26;i++){h.beginPath();h.moveTo(i*46,14);h.lineTo(i*46+23,14);h.lineTo(i*46+37,0);h.lineTo(i*46+14,0);h.fill()}h.restore();
+ rr(60,38,342,46,23,null,AM);T('FICHA DE CAMPO · MOTORES',231,70,25,AM,'center');T('Ficha #30',1020,74,42,'#fff','right');
+ T('3 % de desbalance ',60,146,72,'#fff');h.font='700 72px Raj';const w0=h.measureText('3 % de desbalance ').width;T('calienta',60+w0,146,72,AM);
+ T('Las tres fases no llegan iguales y el devanado lo paga.',60,192,36,'#D5DCE4','left',500);
+ h.strokeStyle=AM;h.lineWidth=4;h.strokeRect(2,GY,1076,GH);
+ T('Simulación 3D · valores de ejemplo',1056,GY+GH-18,24,'#C9D3DE','right',500);
+ if(t<1.7)alpha(1-ez((t-1.2)/.5),()=>T('PLANO: MOTOR TRIFÁSICO Y ALIMENTACIÓN',30,GY+42,30,'#DCEBFF'));
+ // etiquetas 3D
+ alpha(ez((t-1.8)/.4)*(1-ez((t-T2)/.3)),()=>{const p=pr(MX+.3,MY+1.3,.6);tag('MULTÍMETRO EN BORNES',p[0]-10,p[1]+70,YE)});
+ alpha(ez((t-T2)/.4)*(1-ez((t-T3)/.3)),()=>{const i=Math.max(0,iIdx(t));const s=segs[i];const p=pr(s.x,3.85,s.z);tag('PINZA · '+ILN[i]+' = '+IL[i]+' A',p[0]+150,p[1]-6,PH[i])});
+ alpha(ez((t-T3)/.4)*(1-ez((t-13)/.3)),()=>{const p=pr(MX-.4,-.2,1.2);tag('DEVANADO MÁS CALIENTE',p[0],p[1]+30,'#FF6A4D')});
+ alpha(ez((t-1.8)/.4)*(1-ez((t-13)/.3)),()=>{const p=pr(PX,PY+1.75,0);tag('TABLERO',p[0],p[1]-14,'#B9C2CC')});
+ // franja de etapa
+ ETAPAS.forEach(([a,b,s,d])=>alpha(ez((t-a)/.3)*(1-ez((t-b)/.2)),()=>{rr(30,852,1020,112,14,'#232930');h.fillStyle=AM;h.fillRect(30,852,9,112);T(s,60,898,42,AM);T(d,60,944,38,'#fff','left',500)}));
+ if(t<T1)alpha(1-ez((t-1.3)/.3),()=>{rr(30,852,1020,112,14,'#232930');h.fillStyle=AM;h.fillRect(30,852,9,112);T('Motor de 30 kW a 440 V',60,898,42,AM);T('¿Qué le hace un 3 % de desbalance de tensión?',60,944,38,'#fff','left',500)});
+ // instrumentos
+ const inst=(y,t1,lab,val,un,col,lc)=>{rr(30,y,400,158,16,'#0F1215','#4A5563');T(t1,54,y+34,25,YE);rr(50,y+46,360,96,8,'#C9D6C3');T(lab,62,y+80,26,lc||'#26352a');T(val,300,y+126,80,col,'right');T(un,312,y+122,34,'#26352a')};
+ {let lab='—',val='---',lc;if(t>=T1+.2){const i=vIdx(t);lab=VLN[i];val=String(VL[i]);lc='#26352a'}
+  if(t>=T2-.6&&t<TR){lab='DESB.';val=fm(UNB,2);inst(982,'MULTÍMETRO · TENSIÓN',lab,val,'%','#9b1c1c')}else inst(982,'MULTÍMETRO · TENSIÓN L-L',lab,val,'V','#0b3a1b',lc)}
+ {let lab='—',val='--';if(t>=T2+.2){const i=iIdx(t);lab=ILN[i];val=String(IL[i])}
+  if(t>=T3-.5){inst(1152,'PINZA · CORRIENTE','DESB.','18','%','#9b1c1c')}else inst(1152,'PINZA · CORRIENTE',lab,val,'A','#0b3a1b')}
+ // grafica: calentamiento extra = 2 x (desbalance)^2
+ const GX=520,GT=1050,GWd=490,GHt=208,sx=u=>GX+u/5*GWd,sy=v=>GT+GHt-v/50*GHt;
+ rr(446,982,604,328,16,'#FFFDF7',AM);T('Calentamiento extra (%)',462,1015,25,'#333');T('Desbalance de tensión (%)',1030,1040,23,'#333','right');
+ h.fillStyle='rgba(60,170,90,.18)';h.fillRect(sx(0),GT,sx(1)-sx(0),GHt);T('≤ 1 %',sx(.5),GT+22,22,'#2E7D46','center');
+ h.strokeStyle='#D9D4C6';h.lineWidth=1.5;[0,10,20,30,40,50].forEach(v=>{h.beginPath();h.moveTo(GX,sy(v));h.lineTo(GX+GWd,sy(v));h.stroke();if(v%20==0||v==50)T(v,GX-10,sy(v)+8,23,'#444','right')});[0,1,2,3,4,5].forEach(v=>T(v,sx(v),GT+GHt+28,23,'#444','center'));
+ h.strokeStyle='#222';h.lineWidth=3;h.beginPath();h.moveTo(GX,GT);h.lineTo(GX,GT+GHt);h.lineTo(GX+GWd,GT+GHt);h.stroke();
+ const g=ez((t-1.6)/1.2);h.strokeStyle='#C0262D';h.lineWidth=5;h.beginPath();for(let u=0;u<=5*g;u+=.05){const y=2*u*u;u==0?h.moveTo(sx(u),sy(y)):h.lineTo(sx(u),sy(y))}h.stroke();
+ if(g>.9)T('2 × (desbalance)²',sx(3.55),sy(36),24,'#C0262D','right');
+ if(t>T1+3.4){const k=ez((t-T1-3.4)/.6);const u=UNB*k,y=2*u*u;
+  if(t>T3){alpha(ez((t-T3)/.4),()=>{h.setLineDash([7,6]);h.strokeStyle='#666';h.lineWidth=3;h.beginPath();h.moveTo(sx(UNB),sy(0));h.lineTo(sx(UNB),sy(y));h.lineTo(sx(0),sy(y));h.stroke();h.setLineDash([]);T('+17 %',sx(0)+12,sy(y)-10,28,'#C0262D')})}
+  h.beginPath();h.arc(sx(u),sy(y),12+2*Math.sin(t*6),0,7);h.fillStyle='#C0262D';h.fill();h.lineWidth=3;h.strokeStyle='#fff';h.stroke()}
+ // repaso guiado
+ alpha(ez((t-TR)/.35),()=>{rr(20,846,1040,474,18,'#171B20',AM,4);T('REPASO',540,896,40,AM,'center');
+  const it=[['1','2,95 % de tensión, 18 % de corriente','la corriente se desbalancea 6 a 10 veces más'],['2','+17 % de calentamiento en el devanado','el aislamiento pierde vida con cada grado'],['3','Más de 1 %: corrige o baja la carga','a 3 %, cárgalo a unos 26,7 kW de 30 (factor 0,89)']];
+  it.forEach((q,i)=>{const t0=TR+.3+i*1.25;alpha(ez((t-t0)/.3),()=>{const y=914+i*132,on=t<t0+1.25||i==2;rr(44,y,992,120,14,on?'#343C46':'#232930',on?YE:null);T(q[0],92,y+82,66,AM,'center');T(q[1],140,y+52,43,'#fff');T(q[2],140,y+97,36,'#D5DCE4','left',500)})})});
+ T('Samuel Sánchez · ',60,1398,32,'#fff');h.font='700 32px Raj';T('IA con Samuel',60+h.measureText('Samuel Sánchez · ').width,1398,32,AM);T('Guárdala para el taller',1020,1398,32,'#fff','right')}
+function back(f){const a=[11,59,140],b=[27,33,40];const c=a.map((v,i)=>Math.round(lerp(v,b[i],f)));bg.fillStyle=`rgb(${c})`;bg.fillRect(0,0,W,GH);
+ bg.globalAlpha=1-f;bg.strokeStyle='rgba(220,235,255,.22)';bg.lineWidth=1;for(let i=0;i<W;i+=30){bg.beginPath();bg.moveTo(i,0);bg.lineTo(i,GH);bg.stroke()}for(let i=0;i<GH;i+=30){bg.beginPath();bg.moveTo(0,i);bg.lineTo(W,i);bg.stroke()}bg.globalAlpha=f;
+ const g=bg.createRadialGradient(540,260,40,540,300,700);g.addColorStop(0,'#5b6a7a');g.addColorStop(1,'rgba(20,24,30,0)');bg.fillStyle=g;bg.fillRect(0,0,W,GH);bg.globalAlpha=1}
+const cBlue=new THREE.Color(0x1f5fa8),cHot=new THREE.Color(0xc2411c);
+window.draw=t=>{const s=ez((t-.9)/1.3),x=lerp(-7,8,s);cP.constant=x;cL.constant=-x;back(s);
+ const o=.06*Math.sin(t*.35);const z=ez((t-T2)/1.5)*(1-ez((t-T3+.3)/1.2));
+ cam.position.set(1.4+19*Math.sin(.2+o)-z*.5,6.4+z*.6,17.5-z*3.2);cam.lookAt(1.0-z*.2,2.6+z*.6,0);floor.material.opacity=.42*s;
+ cpl.rotation.x=ROT(t)*14;
+ // calentamiento
+ const hk=ez((t-T3)/1.6);M.motor.color.copy(cBlue).lerp(cHot,hk*.75);M.motor.emissive=new THREE.Color(0xff3a10);M.motor.emissiveIntensity=hk*(.22+.06*Math.sin(t*5));
+ // pinza
+ const vis=t>T2-.2&&t<T3;clamp.visible=vis;if(vis){const i=Math.max(0,iIdx(t));const tgt=segs[i];const prev=segs[Math.max(0,i-1)];const k=ez((t-T2-.2-i*1.15)/.4);
+  clamp.position.set(lerp(i?prev.x:tgt.x,tgt.x,i?k:1),3.85,tgt.z)}
+ PATHS.forEach((p,i)=>p.upd(AC[i](t)*.045,t>1.2));
+ R.render(scene,cam);hud(t)};
+for(const f of ['500 30px Raj','700 30px Raj'])await document.fonts.load(f);
+window.draw(0);window.READY=true;
+</script></body></html>
