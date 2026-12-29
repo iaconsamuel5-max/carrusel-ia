@@ -1,0 +1,13 @@
+TÍTULO:
+Rosca NPT vs BSPT vs BSPP: por qué fuga aunque enrosque
+
+DESCRIPCIÓN:
+Un racor NPT de 1/2" entra en un puerto BSP de 1/2" y hasta aprieta, pero puede fugar. En 3D: BSPT cónica de 55°, NPT cónica de 60° con crestas planas y BSPP paralela con junta. Cómo identificarlas con galga de roscas y pie de rey: 20,96 mm en BSP de 1/2" y 21,34 mm en NPT de 1/2". Referencias: ASME B1.20.1, ISO 7-1 e ISO 228-1.
+
+IA con Samuel · Taller 3D #4
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #Hidráulica #Roscas #Mantenimiento #Neumática
+
+ETIQUETAS:
+rosca NPT, rosca BSP, BSPT, BSPP, roscas de tubería, galga de roscas, pie de rey, fugas en racores, hidráulica, mantenimiento industrial, IA con Samuel
