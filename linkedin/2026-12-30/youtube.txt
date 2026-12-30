@@ -1,0 +1,13 @@
+TÍTULO:
+Chiller: bajar el agua helada 2 °C sube 7 % la energía
+
+DESCRIPCIÓN:
+Bajar el setpoint del agua helada de 7 a 5 °C "por si acaso" hace que el refrigerante evapore más frío y el compresor trabaje más. Cálculo con propiedades del R-134a (CoolProp), 350 kW de carga, condensando a 40 °C, approach de 2 °C y 70 % de eficiencia isentrópica: 68,6 kW a 9 °C, 73,9 kW a 7 °C y 79,4 kW a 5 °C. Unos 22.000 kWh al año con 4.000 h de operación. Valores de ejemplo: usa los datos de tu fabricante.
+
+IA con Samuel · Ficha de campo #19
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #Chiller #HVAC #EficienciaEnergética #Refrigeración
+
+ETIQUETAS:
+chiller, agua helada, setpoint chiller, eficiencia energética, HVAC, refrigeración industrial, R-134a, compresor, approach evaporador, kW por TR, mantenimiento industrial, IA con Samuel
