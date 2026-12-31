@@ -1,0 +1,13 @@
+TÍTULO:
+Turbina eólica: doble viento da 8 veces la potencia
+
+DESCRIPCIÓN:
+La potencia del viento crece con el cubo de la velocidad: P = 1/2 × densidad × área × v³ × Cp. Rotor de 3 m, aire de Medellín (≈ 1,0 kg/m³) y Cp 0,35 supuesto: 33 W a 3 m/s, 267 W a 6 m/s y 903 W a 9 m/s. Límite de Betz: 59,3 %. A nivel del mar el aire es más denso y la misma turbina da cerca de 22 % más. Valores de ejemplo: mide el viento del sitio antes de comprar.
+
+IA con Samuel · Ficha de campo #24
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #EnergíaEólica #EnergíasRenovables #Ingeniería #Física
+
+ETIQUETAS:
+energía eólica, turbina eólica, potencia del viento, límite de Betz, anemómetro, velocidad del viento, densidad del aire, energías renovables, ingeniería, física, IA con Samuel
