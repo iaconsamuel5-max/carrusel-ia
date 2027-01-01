@@ -1,0 +1,14 @@
+TÍTULO:
+¿La IA puede predecir la falla de tu bomba? Generativa vs predictiva
+
+DESCRIPCIÓN:
+Un chat responde aunque no tenga un solo dato de tu equipo. La IA generativa redacta, resume y explica; la IA predictiva aprende del historial de vibración, temperatura y fallas de TUS equipos y entrega una fecha probable con su rango. Ejemplo con datos ficticios: bomba B-101, tendencia de vibración RMS y alarma de 4,5 mm/s (valor de ejemplo).
+
+La IA sin datos no actúa.
+
+IA con Samuel
+Suscríbete: mantenimiento explicado en 3D
+#Shorts #InteligenciaArtificial #MantenimientoPredictivo #Vibraciones
+
+ETIQUETAS:
+IA generativa, IA predictiva, mantenimiento predictivo, análisis de vibraciones, bomba centrífuga, confiabilidad, ciencia de datos, inteligencia artificial en mantenimiento, pronóstico de fallas, monitoreo de condición

@@ -1,0 +1,86 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:In;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:In;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:In;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:In;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2);font-weight:900}
+body{margin:0;background:#EEF4FA}
+</style></head><body><canvas id="c" width="1080" height="1440"></canvas><script>
+const C=document.getElementById('c'),g=C.getContext('2d');
+const cl=v=>Math.max(0,Math.min(1,v)),ez=v=>{v=cl(v);return v*v*(3-2*v)},lerp=(a,b,k)=>a+(b-a)*k;
+const BG='#EEF4FA',PAN='rgba(255,255,255,.86)',LINE='#D5DFEA',TX='#0F1B2D',MUT='#5B6B80',ACC='#00A8E8',ORG='#FF6A1F',RED='#E5484D',GRN='#1FA56B',PUR='#7C5CFF';
+function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+function txt(s,x,y,size,col,wt='800',al='left'){g.font=`${wt} ${size}px In`;g.fillStyle=col;g.textAlign=al;g.textBaseline='middle';g.fillText(s,x,y)}
+function wrap(s,x,y,maxw,size,lh,col,wt='700'){g.font=`${wt} ${size}px In`;const w=s.split(' ');let line='',yy=y;for(const p of w){const t=line?line+' '+p:p;if(g.measureText(t).width>maxw&&line){txt(line,x,yy,size,col,wt);line=p;yy+=lh}else line=t}txt(line,x,yy,size,col,wt);return yy}
+function bg(t){g.fillStyle=BG;g.fillRect(0,0,1080,1440);
+ const gr=g.createRadialGradient(850,250,10,850,250,600);gr.addColorStop(0,'rgba(0,168,232,.16)');gr.addColorStop(1,'rgba(0,168,232,0)');g.fillStyle=gr;g.fillRect(0,0,1080,1440);
+ const gr2=g.createRadialGradient(150,1200,10,150,1200,560);gr2.addColorStop(0,'rgba(255,106,31,.10)');gr2.addColorStop(1,'rgba(255,106,31,0)');g.fillStyle=gr2;g.fillRect(0,0,1080,1440);
+ // red neuronal tenue
+ g.strokeStyle='rgba(15,27,45,.06)';g.lineWidth=1.5;const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+ const P=[];for(let i=0;i<22;i++)P.push([R(i)*1080+Math.sin(t*.3+i)*8,R(i+40)*1440+Math.cos(t*.25+i)*8]);
+ for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const d=Math.hypot(P[i][0]-P[j][0],P[i][1]-P[j][1]);if(d<260){g.beginPath();g.moveTo(...P[i]);g.lineTo(...P[j]);g.stroke()}}
+ g.fillStyle='rgba(15,27,45,.10)';P.forEach(p=>{g.beginPath();g.arc(p[0],p[1],4,0,7);g.fill()})}
+function header(t){txt('IA PROFESIONAL #1',60,70,26,ACC,'900');
+ g.globalAlpha=1;txt('Generativa vs predictiva',60,122,52,TX,'900');txt('no es la misma IA',60,180,40,MUT,'800')}
+// ---------- escena 1: gancho ----------
+function hook(t){const a=ez(t/.5),o=1-ez((t-2.1)/.35);if(o<=0)return;g.globalAlpha=o;
+ rr(60,420,960,520,34);g.fillStyle=PAN;g.fill();g.strokeStyle=LINE;g.lineWidth=2;g.stroke();
+ g.globalAlpha=o*a;txt('Un chat no predice',110,540,70,TX,'900');txt('la falla de tu bomba',110,625,70,TX,'900');
+ g.globalAlpha=o*ez((t-.6)/.4);rr(110,700,470,70,35);g.fillStyle=ORG;g.fill();txt('si no le das sus datos',140,735,36,'#fff','900');
+ g.globalAlpha=o*ez((t-1.1)/.4);txt('Te responde igual. Con seguridad. Y sin base.',110,845,32,MUT,'700');g.globalAlpha=1}
+// ---------- escena 2: dos tarjetas ----------
+function card(x,y,w,h,col,title,sub,rows,io,a){g.globalAlpha=a;const dy=(1-a)*40;y+=dy;
+ rr(x,y,w,h,28);g.fillStyle=PAN;g.fill();g.strokeStyle=col;g.lineWidth=4;g.stroke();
+ rr(x,y,w,86,28);g.fillStyle=col;g.fill();g.fillRect(x,y+50,w,36);txt(title,x+30,y+45,36,'#fff','900');
+ wrap(sub,x+30,y+130,w-60,28,36,TX,'800');
+ rows.forEach((r,i)=>{const yy=y+215+i*100;g.fillStyle=col;g.beginPath();g.arc(x+42,yy,9,0,7);g.fill();wrap(r,x+66,yy,w-96,28,34,TX,'700')});
+ rr(x+20,y+h-190,w-40,170,18);g.fillStyle='rgba(15,27,45,.05)';g.fill();
+ txt('ENTRA',x+40,y+h-160,20,MUT,'900');txt(io[0],x+40,y+h-128,24,TX,'700');
+ txt('SALE',x+40,y+h-84,20,MUT,'900');txt(io[1],x+40,y+h-52,24,col,'900');g.globalAlpha=1}
+function cards(t){const o=1-ez((t-7.0)/.35);if(t<2.1||o<=0)return;g.globalAlpha=o;
+ card(50,260,480,760,ACC,'GENERATIVA','Trabaja con lo que tú le das',['Redacta la orden de trabajo','Resume un manual de 300 páginas','Explica una alarma o una norma'],['texto, fotos, documentos','texto, tablas, resúmenes'],o*ez((t-2.3)/.5));
+ card(550,260,480,760,ORG,'PREDICTIVA','Aprende del historial de TUS equipos',['Vibración, temperatura, presión','Horas de operación y fallas pasadas','Detecta la tendencia antes de la falla'],['series de datos con fecha','probabilidad y fecha probable'],o*ez((t-3.3)/.5));
+ const k=ez((t-4.6)/.5);g.globalAlpha=o*k;rr(50,1060,980,110,24);g.fillStyle=TX;g.fill();
+ txt('La IA sin datos no actúa',540,1115,44,'#fff','900','center');g.globalAlpha=1}
+// ---------- escena 3: tablero de pronóstico ----------
+const W=[];for(let w=1;w<=30;w++){const f=1.8+0.004*w*w;const n=w<=20?(Math.sin(w*2.3)*.11+Math.sin(w*5.1)*.06):0;W.push({w,v:f+n,f,b:w>20?0.06*(w-20):0})}W[19].v=W[19].f;
+function dash(t){const a=ez((t-7.0)/.5),o=1-ez((t-12.6)/.35);if(t<6.9||o<=0)return;g.globalAlpha=a*o;
+ rr(40,250,1000,980,28);g.fillStyle=PAN;g.fill();g.strokeStyle=LINE;g.lineWidth=2;g.stroke();
+ txt('Bomba B-101 · vibración RMS (mm/s)',80,305,32,TX,'900');rr(760,282,240,46,23);g.fillStyle='rgba(255,106,31,.14)';g.fill();txt('Datos de ejemplo',880,305,22,ORG,'900','center');
+ const x0=130,x1=990,y0=1060,y1=400,vm=1,vM=6;const X=w=>lerp(x0,x1,(w-1)/29),Y=v=>lerp(y0,y1,(v-vm)/(vM-vm));
+ g.strokeStyle=LINE;g.lineWidth=1.5;for(let v=1;v<=6;v++){g.beginPath();g.moveTo(x0,Y(v));g.lineTo(x1,Y(v));g.stroke();txt(String(v),x0-20,Y(v),22,MUT,'800','right')}
+ [1,5,10,15,20,25,30].forEach(w=>txt('S'+w,X(w),y0+32,20,MUT,'800','center'));txt('semanas',x1,y0+66,20,MUT,'800','right');
+ // umbral
+ const ka=ez((t-7.4)/.4);g.globalAlpha=a*o*ka;g.strokeStyle=RED;g.lineWidth=3;g.setLineDash([14,10]);g.beginPath();g.moveTo(x0,Y(4.5));g.lineTo(x1,Y(4.5));g.stroke();g.setLineDash([]);
+ txt('Alarma 4,5 mm/s (ejemplo)',x0+10,Y(4.5)-24,22,RED,'900');g.globalAlpha=a*o;
+ // historico
+ const kh=ez((t-7.5)/1.8),nh=Math.max(1,Math.floor(1+kh*19));g.strokeStyle=ACC;g.lineWidth=6;g.beginPath();
+ for(let i=0;i<nh;i++){const p=W[i];i?g.lineTo(X(p.w),Y(p.v)):g.moveTo(X(p.w),Y(p.v))}g.stroke();
+ for(let i=0;i<nh;i++){g.fillStyle='#fff';g.beginPath();g.arc(X(W[i].w),Y(W[i].v),6,0,7);g.fill();g.strokeStyle=ACC;g.lineWidth=3;g.stroke()}
+ if(t>7.5&&t<9.6){txt('Historial real del equipo',X(2),Y(W[nh-1].v)-60,24,ACC,'900')}
+ // pronostico + banda
+ const kf=ez((t-9.4)/1.4);if(kf>0){const last=20+kf*10;const pts=W.filter(p=>p.w>=20&&p.w<=last+.001);
+  g.fillStyle='rgba(255,106,31,.16)';g.beginPath();pts.forEach((p,i)=>{i?g.lineTo(X(p.w),Y(p.f+p.b)):g.moveTo(X(p.w),Y(p.f+p.b))});for(let i=pts.length-1;i>=0;i--)g.lineTo(X(pts[i].w),Y(pts[i].f-pts[i].b));g.closePath();g.fill();
+  g.strokeStyle=ORG;g.lineWidth=5;g.setLineDash([12,10]);g.beginPath();g.moveTo(X(20),Y(W[19].v));pts.forEach(p=>g.lineTo(X(p.w),Y(p.f)));g.stroke();g.setLineDash([]);
+  txt('Pronóstico',X(21),Y(3.0)+30,24,ORG,'900');txt('+ banda de confianza',X(21),Y(3.0)+60,22,ORG,'700')}
+ // fecha probable
+ const kd=ez((t-10.9)/.5);if(kd>0){g.globalAlpha=a*o*kd;const xs=X(26);g.strokeStyle=TX;g.lineWidth=3;g.beginPath();g.moveTo(xs,Y(4.5));g.lineTo(xs,445);g.stroke();
+  g.fillStyle=TX;g.beginPath();g.arc(xs,Y(4.5),11,0,7);g.fill();
+  rr(xs-430,345,450,100,20);g.fillStyle=TX;g.fill();txt('Fecha probable de intervención',xs-410,375,21,'#BFE9FF','800');txt('semana 26 (rango 25 a 28)',xs-410,415,28,'#fff','900')}
+ g.globalAlpha=a*o*ez((t-11.3)/.4);rr(40,1245,1000,80,20);g.fillStyle='rgba(255,106,31,.14)';g.fill();txt('Sale de los datos, no de la conversación',540,1285,32,ORG,'900','center');g.globalAlpha=1}
+// ---------- escena 4: antes / despues ----------
+const BL=[['ROL',PUR,'Actúa como analista de confiabilidad.'],['DATOS',ACC,'Adjunto 20 semanas de vibración RMS de la B-101 (CSV).'],['TAREA',ORG,'Ajusta la tendencia y estima cuándo cruza 4,5 mm/s.'],['VERIFICA',GRN,'Dame el rango de incertidumbre y qué datos faltan.']];
+function prompt(t){if(t<12.6)return;const a=ez((t-12.6)/.4);g.globalAlpha=a;
+ txt('ANTES',60,290,26,RED,'900');rr(60,315,960,120,22);g.fillStyle=PAN;g.fill();txt('"¿Cuándo se va a dañar mi bomba?"',90,375,36,TX,'800');
+ const ks=ez((t-13.2)/.4);if(ks>0){g.strokeStyle=RED;g.lineWidth=6;g.beginPath();g.moveTo(90,378);g.lineTo(90+ks*690,372);g.stroke();
+  g.globalAlpha=a*ks;txt('Sin datos: la respuesta es una suposición',60,470,28,RED,'900')}
+ g.globalAlpha=a;txt('DESPUÉS',60,545,26,GRN,'900');
+ BL.forEach(([k,col,s],i)=>{const kb=ez((t-13.6-i*.45)/.4);if(kb<=0)return;g.globalAlpha=kb;const y=575+i*150+(1-kb)*30;
+  rr(60,y,960,132,22);g.fillStyle=PAN;g.fill();g.fillStyle=col;rr(60,y,16,132,8);g.fill();
+  rr(100,y+20,170,44,22);g.fillStyle=col;g.fill();txt(k,185,y+42,22,'#fff','900','center');wrap(s,100,y+92,880,27,34,TX,'700')});
+ const kc=ez((t-15.9)/.5);if(kc>0){g.globalAlpha=kc;rr(60,1195,960,140,26);g.fillStyle=TX;g.fill();
+  txt('La IA sin datos no actúa',540,1245,44,'#fff','900','center');txt('Primero el historial, después el pronóstico',540,1298,27,'#BFE9FF','700','center')}
+ g.globalAlpha=1}
+function footer(){txt('Samuel Sánchez C · IA con Samuel',60,1395,22,MUT,'800')}
+window.draw=function(t){bg(t);header(t);hook(t);cards(t);dash(t);prompt(t);footer()};
+document.fonts.load('900 40px In').then(()=>document.fonts.load('700 40px In')).then(()=>document.fonts.load('800 40px In')).then(()=>{window.READY=true});
+</script></body></html>

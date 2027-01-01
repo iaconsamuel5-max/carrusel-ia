@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@fontsource/inter": "^6.0.3",
+    "@fontsource/montserrat": "^6.0.2",
+    "flag-icons": "^7.10.0"
+  }
+}
