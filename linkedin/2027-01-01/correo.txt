@@ -1,0 +1,162 @@
+TU PASO DE 2 MINUTOS: descarga el video video_linkedin.mp4 → app LinkedIn (cuenta Samuel Sánchez C) → + Publicar → verifica Cualquiera 🌐 → pega el texto → agrega el video → Publicar. Espera a que diga 'Publicado' antes de cerrar la app. Mejor entre 6:30 y 8:30 a. m. Responde CADA comentario en la primera hora.
+
+Hoy, 1 de enero, toca la Serie IA profesional #1 (viernes sin COLA). La página IA con Samuel NO salió sola: Windsor sigue sin la cuenta de LinkedIn conectada, así que también va a mano (pasos abajo).
+
+========================================
+MAÑANA · IA profesional #1: Generativa vs predictiva
+========================================
+Video (adjunto, 2,2 MB): https://raw.githubusercontent.com/iaconsamuel5-max/carrusel-ia/main/linkedin/2027-01-01/video_linkedin.mp4
+Imagen (adjunta): https://raw.githubusercontent.com/iaconsamuel5-max/carrusel-ia/main/linkedin/2027-01-01/imagen_linkedin.jpg
+
+TEXTO PARA TU PERFIL (cópialo tal cual):
+
+Si le preguntas a un chat cuándo se va a dañar tu bomba, te va a responder, aunque no haya visto un solo dato de ella.
+
+IA profesional #1: generativa y predictiva no son la misma IA
+
+La IA generativa (ChatGPT, Claude, Gemini, Copilot) trabaja con lo que le das: redacta la orden de trabajo, resume un manual, explica una alarma. Pero no conoce tu equipo.
+
+La IA predictiva aprende del historial de TUS equipos: vibración, temperatura, presión, horas y fallas, todo con fecha. Entrega una tendencia, una probabilidad y una fecha probable con su rango.
+
+En el video, con datos de ejemplo, la bomba B-101 pasa de 1,8 a 3,4 mm/s RMS en 20 semanas. El pronóstico cruza una alarma de 4,5 mm/s (ejemplo) hacia la semana 26, rango 25 a 28. Ese número sale de los datos, no de la conversación.
+
+En mi especialización en Ciencia de Datos hice un modelo predictivo que proyectaba un producto de un negocio a 3 a 5 meses. En mantenimiento es la misma lógica con la variable del equipo.
+
+Pídele a tu IA: "Actúa como analista de confiabilidad. Adjunto 20 semanas de vibración RMS en CSV. Ajusta la tendencia, estima cuándo cruza 4,5 mm/s y dime la incertidumbre y qué datos faltan".
+
+La IA sin datos no actúa. Guárdalo.
+
+Para quienes hacen monitoreo de condición: ¿cuántas semanas de historial exigen antes de confiar en una fecha?
+
+Sigue la página IA con Samuel.
+
+#InteligenciaArtificial #MantenimientoPredictivo #Confiabilidad #CienciaDeDatos
+
+COMENTARIO INICIAL (pégalo en tu publicación apenas salga y fíjalo: tres puntos del comentario → Fijar):
+
+Cómo preparar los datos antes de pedir un pronóstico:
+
+1. Una fila por lectura: fecha, equipo, punto de medición, variable, valor y unidad. Sin celdas combinadas.
+2. Misma condición de operación: velocidad y carga parecidas, o anótalas en otra columna.
+3. Marca los mantenimientos (alineación, cambio de rodamiento): después de una intervención la tendencia arranca de nuevo.
+4. Define el umbral con tu criterio o la norma que aplique a esa máquina, no con el que sugiera la IA.
+
+Como referencia, ISO 13381-1 (edición 2025) da los lineamientos generales para pronóstico en monitoreo de condición.
+
+Para llevar el registro, en Claude sirve un artefacto tipo Sheets; en otras IA, una hoja o un lienzo. Prompt: "Crea una hoja para registrar vibración RMS por semana con fecha, equipo, punto, valor y observación, y una gráfica de tendencia con línea de alarma".
+
+Pregunta técnica: ¿ustedes pronostican con la tendencia global o con bandas de frecuencia?
+
+Fuentes y notas: la tendencia de vibración, la alarma de 4,5 mm/s y la fecha probable son DATOS DE EJEMPLO (rotulados así en el video). ISO 13381-1:2025, lineamientos generales de pronóstico (iso.org/standard/88029.html). La credencial de tu especialización está escrita como la contaste (modelo predictivo a 3-5 meses), sin cifras.
+
+PÁGINA IA CON SAMUEL (a mano): descarga la imagen → tu foto → Páginas que administras → IA con Samuel → + Crear (autor = logo de la página) → pega este texto → agrega la imagen → Publicar.
+
+Un chat te da una fecha de falla aunque nunca haya visto los datos de tu bomba. Esa fecha no sirve.
+
+IA profesional #1: generativa y predictiva no son la misma IA.
+
+La generativa redacta órdenes de trabajo, resume manuales y explica alarmas con lo que tú le entregas. La predictiva aprende del historial con fecha de cada equipo (vibración, temperatura, horas, fallas) y entrega una tendencia con fecha probable y rango de incertidumbre.
+
+En el ejemplo de la imagen (datos ficticios), la vibración de una bomba sube de 1,8 a 3,4 mm/s en 20 semanas y el pronóstico cruza la alarma de 4,5 mm/s hacia la semana 26.
+
+Primero el historial, después el pronóstico. ¿Cuántas semanas de datos exiges antes de confiar en una tendencia?
+
+#MantenimientoPredictivo #InteligenciaArtificial #Confiabilidad
+
+========================================
+PARA LA TARDE (≈ 5 p. m.) · Datos que cuentan #2: Las 10 economías más grandes de América Latina 2005-2026
+========================================
+Video (adjunto, 4,0 MB, carrera de barras 16,5 s): https://raw.githubusercontent.com/iaconsamuel5-max/carrusel-ia/main/linkedin/2027-01-01/tarde_datos_2/video_linkedin.mp4
+Imagen (adjunta): https://raw.githubusercontent.com/iaconsamuel5-max/carrusel-ia/main/linkedin/2027-01-01/tarde_datos_2/imagen_linkedin.jpg
+Pasos: igual que la mañana (perfil con el video) y la página con la imagen.
+
+TEXTO PARA TU PERFIL:
+
+En 2005 la economía de Colombia medía US$ 145.600 millones. Para 2026 el FMI la estima en US$ 572.700 millones: casi cuatro veces más, y sigue en el mismo puesto, cuarta de América Latina.
+
+Datos que cuentan #2: las 10 economías más grandes de América Latina, 2005 a 2026
+
+El video muestra el PIB de cada país en dólares corrientes, año por año. Algunas cosas que se ven en la carrera:
+
+México arranca primero en 2005 y Brasil lo pasa desde 2006. En 2026 Brasil cierra con US$ 2,65 billones y México con US$ 2,18 billones.
+Perú es el que más crece entre los grandes: multiplica su PIB en dólares por 5,3 y casi alcanza a Chile (US$ 400.000 millones frente a US$ 402.000 millones).
+Venezuela pasa del quinto puesto en 2005 al décimo en 2026.
+
+Un detalle técnico: es PIB nominal en dólares. Por eso también refleja la tasa de cambio, y no solo lo que produce cada país. Para comparar crecimiento real se usa el PIB a precios constantes.
+
+Fuentes: Banco Mundial (PIB a US$ corrientes, 2005-2025) y estimación del FMI para 2026 (Perspectivas de la Economía Mundial, octubre de 2026). Cuba no aparece por falta de datos.
+
+Guárdala si trabajas con datos de la región.
+
+¿Qué otro indicador te gustaría ver en carrera: inflación, salario mínimo o producción de energía?
+
+Sigue la página IA con Samuel.
+
+#DatosQueCuentan #AmericaLatina #Economia #Colombia #AnaliticaDeDatos
+
+COMENTARIO INICIAL (pégalo apenas salga y fíjalo):
+
+Tres cosas para leer bien esta carrera:
+
+1. El valor de 2026 es una estimación del FMI (octubre de 2026). El dato cerrado del año sale a mediados de 2027 y puede cambiar.
+2. En dólares corrientes, una moneda local que se fortalece sube el PIB aunque la producción crezca poco, y una devaluación lo baja. Por eso hay saltos de un año a otro.
+3. Para comparar tamaño de economías con el costo de vida se usa el PIB en paridad de poder adquisitivo (PPA); ahí el orden cambia.
+
+Si quieres armar tu propia carrera de barras, pídele a tu IA: "Con esta tabla de PIB por país y año en CSV, calcula cuántas veces creció cada país entre el primer y el último año, ordénalos y dime qué años tienen saltos mayores al 15 % y a qué se deben, citando la fuente de cada explicación".
+
+Para economistas e ingenieros de la región: ¿prefieren comparar en dólares corrientes o en PPA?
+
+PÁGINA IA CON SAMUEL:
+
+Colombia multiplicó casi por cuatro su PIB en dólares entre 2005 y 2026, y sigue cuarta en América Latina.
+
+Datos que cuentan #2: las 10 economías más grandes de la región, año por año. Brasil pasa a México desde 2006, Perú multiplica su PIB por 5,3 y queda a un paso de Chile, y Venezuela baja del quinto al décimo puesto.
+
+Es PIB nominal en dólares corrientes, así que también refleja la tasa de cambio.
+
+Fuentes: Banco Mundial 2005-2025 y estimación del FMI para 2026 (octubre de 2026).
+
+¿Qué indicador quieres ver después en carrera?
+
+#DatosQueCuentan #AmericaLatina #Economia
+
+Fuentes: Banco Mundial, PIB a US$ corrientes 2005-2025; FMI, Perspectivas de la Economía Mundial, octubre de 2026 (estimación 2026), cifras confirmadas hoy con Bloomberg Línea (28-dic-2026): Brasil 2,65 billones, México 2,18 billones, Argentina 768.210, Colombia 572.740, Chile 402.240, Perú 399.590 millones de US$.
+
+========================================
+YOUTUBE (1 minuto): sube youtube_short.mp4, NO el de LinkedIn
+========================================
+Short de la mañana: https://raw.githubusercontent.com/iaconsamuel5-max/carrusel-ia/main/linkedin/2027-01-01/youtube_short.mp4
+
+TÍTULO:
+¿La IA puede predecir la falla de tu bomba? Generativa vs predictiva
+
+DESCRIPCIÓN:
+Un chat responde aunque no tenga un solo dato de tu equipo. La IA generativa redacta, resume y explica; la IA predictiva aprende del historial de vibración, temperatura y fallas de TUS equipos y entrega una fecha probable con su rango. Ejemplo con datos ficticios: bomba B-101, tendencia de vibración RMS y alarma de 4,5 mm/s (valor de ejemplo).
+
+La IA sin datos no actúa.
+
+IA con Samuel
+Suscríbete: mantenimiento explicado en 3D
+#Shorts #InteligenciaArtificial #MantenimientoPredictivo #Vibraciones
+
+ETIQUETAS:
+IA generativa, IA predictiva, mantenimiento predictivo, análisis de vibraciones, bomba centrífuga, confiabilidad, ciencia de datos, inteligencia artificial en mantenimiento, pronóstico de fallas, monitoreo de condición
+
+Short de la tarde: https://raw.githubusercontent.com/iaconsamuel5-max/carrusel-ia/main/linkedin/2027-01-01/tarde_datos_2/youtube_short.mp4
+
+TÍTULO:
+Las 10 economías más grandes de América Latina 2005-2026
+
+DESCRIPCIÓN:
+Carrera de barras del PIB en dólares corrientes de 2005 a 2026. Colombia multiplica casi por cuatro su economía y sigue cuarta de la región. Fuentes: Banco Mundial (2005-2025) y estimación del FMI para 2026 (Perspectivas de la Economía Mundial, oct-2026). PIB nominal: también refleja la tasa de cambio.
+
+IA con Samuel
+Suscríbete: mantenimiento explicado en 3D
+#Shorts #AmericaLatina #Economia #Colombia
+
+ETIQUETAS:
+economías de América Latina, PIB América Latina 2026, PIB Colombia, Brasil, México, carrera de barras, FMI, Banco Mundial, datos que cuentan, ranking de países
+
+Pasos: app YouTube, canal IA con Samuel → + → Crear un Short → Subir → título → descripción → "No, no es para niños" → Pública → Subir.
+
+Para que la página vuelva a salir sola: en Windsor.ai (https://onboard.windsor.ai?datasource=linkedin_organic) selecciona la página IA con Samuel.
