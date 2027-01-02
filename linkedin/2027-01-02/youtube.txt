@@ -1,0 +1,13 @@
+TÍTULO:
+Chiller: el límite de eficiencia con 2 manómetros (COP de Carnot)
+
+DESCRIPCIÓN:
+Con la presión de succión y la de descarga puedes calcular el techo de eficiencia de tu chiller. COP de Carnot = T fría / (T caliente - T fría), en kelvin. Con R-134a evaporando a 3 °C: 8,63 a 35 °C de condensación, 7,46 a 40 °C y 5,88 a 50 °C. Un condensador sucio baja el techo.
+
+IA con Samuel · Ficha de campo #25
+Suscríbete: mantenimiento explicado en 3D
+
+#Shorts #Chiller #Refrigeración #HVAC #Mantenimiento
+
+ETIQUETAS:
+chiller, COP, Carnot, refrigeración, HVAC, R-134a, eficiencia energética, manómetros, condensador, mantenimiento industrial, termodinámica

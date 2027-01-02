@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url(node_modules/@fontsource/inter/400.css);@import url(node_modules/@fontsource/inter/600.css);@import url(node_modules/@fontsource/inter/700.css);@import url(node_modules/@fontsource/inter/900.css);
+*{margin:0;box-sizing:border-box}html{background:#EEF4FA}body{width:1080px;height:1350px;color:#0F1B2D;font-family:Inter;padding:48px 56px;position:relative;overflow:hidden}
+#nb{position:absolute;left:0;top:0;z-index:-1}
+.k{font:700 22px Inter;letter-spacing:3px;color:#00A8E8}
+h1{font:900 52px/1.08 Inter;margin:12px 0 8px}h1 span{background:#00A8E8;color:#fff;border-radius:14px;padding:0 14px}
+.sub{font:400 25px/1.35 Inter;color:#4A5B70;margin-bottom:22px}
+.tl{position:relative;padding-left:150px}
+.tl:before{content:"";position:absolute;left:62px;top:20px;bottom:30px;width:6px;border-radius:3px;background:linear-gradient(#00A8E8,#2F7BF5,#F28C28)}
+.c{position:relative;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);border-radius:20px;padding:16px 22px;margin-bottom:16px;box-shadow:0 4px 14px rgba(15,27,45,.07);border-left:10px solid var(--a)}
+.y{position:absolute;left:-150px;top:8px;width:128px;text-align:center}
+.y b{display:block;width:88px;height:88px;margin:0 auto;border-radius:50%;background:var(--a);color:#fff;font:900 27px/88px Inter;box-shadow:0 0 0 6px #EEF4FA}
+.y i{display:inline-block;font:700 19px Inter;font-style:normal;color:#4A5B70;margin-top:6px;background:#EEF4FA;border-radius:10px;padding:2px 8px}
+.big{font:900 32px/1.16 Inter}.big em{font-style:normal;color:var(--a)}
+.d{font:400 23px/1.38 Inter;color:#22324A;margin-top:6px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}.pills span{background:#0F1B2D;color:#fff;border-radius:30px;padding:5px 14px;font:700 19px Inter}
+.s{font:600 17px Inter;color:#7A8899;margin-top:7px}
+.w{background:#FFF4E5;border-left:10px solid #F28C28;border-radius:14px;padding:14px 20px;font:600 22px/1.35 Inter;margin-top:4px}
+.f{position:absolute;bottom:26px;left:56px;right:56px;display:flex;justify-content:space-between;font:700 19px Inter;color:#7A8899}
+</style></head><body><canvas id="nb" width="1080" height="1350"></canvas><script>
+(function(){const g=document.getElementById('nb').getContext('2d');[[160,260,420,'#00A8E8'],[960,820,460,'#2F7BF5'],[260,1240,380,'#F2A33A']].forEach(([X,Y,r,c])=>{const q=g.createRadialGradient(X,Y,0,X,Y,r);q.addColorStop(0,c+'40');q.addColorStop(1,c+'00');g.fillStyle=q;g.fillRect(0,0,1080,1350)});
+const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};const N=[];for(let i=0;i<30;i++)N.push([R(i*3)*1080,R(i*3+1)*1350]);g.strokeStyle='#00A8E8';
+N.forEach((a,i)=>N.forEach((b,j)=>{if(j<=i)return;const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<230){g.globalAlpha=.2*(1-d/230);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()}}));g.globalAlpha=.35;g.fillStyle='#00A8E8';N.forEach(a=>{g.beginPath();g.arc(a[0],a[1],3,0,7);g.fill()})})();
+</script>
+<div class="k">EL FUTURO DEL TRABAJO · #2</div>
+<h1>Se buscan técnicos: energía e industria hasta <span>2035</span></h1>
+<div class="sub">Cuatro cifras recientes sobre quién se va a necesitar.</div>
+<div class="tl">
+<div class="c" style="--a:#00A8E8"><div class="y"><b>HOY</b><i>2025-26</i></div>
+ <div class="big">Casi <em>60 %</em> del sector energético reporta falta de personal calificado</div>
+ <div class="d">750 empresas y expertos consultados. El empleo eléctrico creció casi 6 % en 2025, el triple del promedio.</div>
+ <div class="s">AIE (IEA), World Energy Employment, dic-2026</div></div>
+<div class="c" style="--a:#2F7BF5"><div class="y"><b>1</b><i>año · 2027</i></div>
+ <div class="big">En Colombia, <em>48 %</em> de las empresas planea contratar</div>
+ <div class="d">Tendencia neta ene-mar: energía y servicios públicos 39 %, manufactura 29 %. Son planes, no empleos creados.</div>
+ <div class="s">ManpowerGroup, Encuesta de Expectativas de Empleo, dic-2026 (513 empleadores)</div></div>
+<div class="c" style="--a:#7A5CF0"><div class="y"><b>4</b><i>años · 2030</i></div>
+ <div class="big">Ingenieros en <em>energías renovables</em> y ambientales, en el top 15 que más crece</div>
+ <div class="pills"><span>IA y big data</span><span>Ciberseguridad</span><span>Vehículos eléctricos y autónomos</span></div>
+ <div class="d">Los que más caen: cajeros, asistentes administrativos, contadores.</div>
+ <div class="s">Foro Económico Mundial, Future of Jobs 2025</div></div>
+<div class="c" style="--a:#F28C28"><div class="y"><b>9</b><i>años · 2035</i></div>
+ <div class="big"><em>7,4 millones</em> de trabajadores más para el sector eléctrico</div>
+ <div class="d">9,2 millones si se suman más políticas frente a la crisis energética.</div>
+ <div class="s">AIE (IEA), World Energy Employment, dic-2026 · proyección mundial</div></div>
+</div>
+<div class="w">Desde 2019, electricistas y otros oficios sumaron más de 2 millones de empleos en energía, más que cualquier otro grupo (AIE).</div>
+<div class="f"><span>Samuel Sánchez C · IA con Samuel · revisado 2-ene-2027</span></div>
+</body></html>
